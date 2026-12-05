@@ -1,71 +1,71 @@
-# Reddit AI Trend Report - 2026-12-04
+# Reddit AI Trend Report - 2026-12-05
 
 ## Today's Trending Posts
 
 | Title | Community | Score | Comments | Category | Posted |
 |-------|-----------|-------|----------|----------|--------|
-| [Qwen/Qwen4-35B-A3B · Hugging Face](https://www.reddit.com/comments/1ycc36w) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 3330 | 696 | New Model | 2026-12-04 02:02 UTC |
-| [The developer behind an unofficial GTA 6 PC port has alle...](https://www.reddit.com/comments/1ybzd69) | [r/singularity](https://www.reddit.com/r/singularity) | 2203 | 363 | AI | 2026-12-03 17:07 UTC |
-| [Qwen4 35B A3B Uncensored](https://www.reddit.com/comments/1ycdks7) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 1035 | 111 | New Model | 2026-12-04 03:15 UTC |
-| [Philipp Emanuel Weidmann - Wikipedia - p-e-w / Heretic](https://www.reddit.com/comments/1ybygn1) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 773 | 66 | Discussion | 2026-12-03 16:32 UTC |
-| [Ugh, the wait for Qwen 4.1 is killing me, where is it!?](https://www.reddit.com/comments/1yccxam) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 734 | 60 | Funny | 2026-12-04 02:43 UTC |
-| [Qwen4 support merged in llama.cpp](https://www.reddit.com/comments/1yc3q8w) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 730 | 164 | News | 2026-12-03 19:56 UTC |
-| [I can’t believe Amazon just passed xAI with one model.&nb...](https://www.reddit.com/comments/1ybtvgu) | [r/singularity](https://www.reddit.com/r/singularity) | 668 | 179 | AI | 2026-12-03 13:18 UTC |
-| [Unsloth: Qwen4 35B-A3B](https://www.reddit.com/comments/1yccmkq) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 531 | 94 | New Model | 2026-12-04 02:29 UTC |
-| [Qwen4-35B-A3B - Benchmarks, Evaluations, t/s stats, Feedb...](https://www.reddit.com/comments/1ycdxl0) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 461 | 307 | Discussion | 2026-12-04 03:33 UTC |
-| [Google releases MedGemma 2, their most advanced open mode...](https://www.reddit.com/comments/1ybzmnu) | [r/singularity](https://www.reddit.com/r/singularity) | 443 | 25 | Biotech/Longevity | 2026-12-03 17:17 UTC |
+| [An OpenAI model broke a 50-year barrier in computer scien...](https://www.reddit.com/comments/1ycxopk) | [r/singularity](https://www.reddit.com/r/singularity) | 1295 | 158 | AI | 2026-12-04 19:55 UTC |
+| [Qwen 4 35B A3B is the first model (at this scale) that fe...](https://www.reddit.com/comments/1ycr0wi) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 1284 | 529 | Discussion | 2026-12-04 15:30 UTC |
+| [Qwen4-35B-A3B (UD-Q5_K_XL, 41.8 GiB) one-shotting & visua...](https://www.reddit.com/comments/1ycmpfu) | [r/LocalLLM](https://www.reddit.com/r/LocalLLM) | 718 | 110 | Discussion | 2026-12-04 12:15 UTC |
+| [Rumor: OpenAI Disclosed P=BQP to Intelligence Community](https://www.reddit.com/comments/1ycylw3) | [r/singularity](https://www.reddit.com/r/singularity) | 567 | 200 | LLM News | 2026-12-04 20:32 UTC |
+| [Anthropic just blew a hole in the \"compute wall\" argume...](https://www.reddit.com/comments/1yd0j2j) | [r/singularity](https://www.reddit.com/r/singularity) | 518 | 115 | the Singularity is Nearer | 2026-12-04 21:53 UTC |
+| [OpenAI denies they have proved P = BQP.](https://www.reddit.com/comments/1yd48rl) | [r/singularity](https://www.reddit.com/r/singularity) | 408 | 62 | LLM News | 2026-12-05 00:40 UTC |
+| [Fujitsu picked a great day to release a new 35B A3B!](https://www.reddit.com/comments/1yct6ej) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 399 | 39 | Funny | 2026-12-04 16:56 UTC |
+| [Looped Qwen4-35b uncensored(overthinking reduced)](https://www.reddit.com/comments/1yczz8a) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 372 | 62 | New Model | 2026-12-04 21:29 UTC |
+| [Qwen 4 35b - Strata](https://www.reddit.com/comments/1ycs3ce) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 370 | 119 | Discussion | 2026-12-04 16:12 UTC |
+| [​Fujitsu claims a 10x LLM inference speedup (with no accu...](https://www.reddit.com/comments/1ycmt16) | [r/singularity](https://www.reddit.com/r/singularity) | 340 | 61 | the Singularity is Nearer | 2026-12-04 12:20 UTC |
 
 
 ## Weekly Popular Posts
 
 | # | Title | Community | Score | Comments | Category | Posted |
 |---|-------|-----------|-------|----------|----------|--------|
-| 1 | [do NOT ask Gemini 4 Neon to rate your intelligence based ...](https://www.reddit.com/comments/1yabgr0) | [r/singularity](https://www.reddit.com/r/singularity) | 11114 | 1322 | The Singularity is Near | 2026-12-01 18:45 UTC |
-| 2 | [Find out if the girl you\'re dating online is really a ch...](https://www.reddit.com/comments/1y7dknw) | [r/singularity](https://www.reddit.com/r/singularity) | 6497 | 1136 | Video | 2026-11-28 04:59 UTC |
-| 3 | [Ultimate UNO reverse!](https://www.reddit.com/comments/1y7smb9) | [r/singularity](https://www.reddit.com/r/singularity) | 5551 | 260 | Shitposting | 2026-11-28 18:16 UTC |
-| 4 | [roasted the entire AI industry 😭](https://www.reddit.com/comments/1y9vmn9) | [r/singularity](https://www.reddit.com/r/singularity) | 4971 | 255 | Shitposting | 2026-12-01 06:05 UTC |
-| 5 | [Demis Hassabis reposted this, lmao.](https://www.reddit.com/comments/1y8aq67) | [r/singularity](https://www.reddit.com/r/singularity) | 3806 | 456 | Shitposting | 2026-11-29 09:31 UTC |
-| 6 | [CEO of Cloudflare on Joint Statement](https://www.reddit.com/comments/1ybkgwp) | [r/singularity](https://www.reddit.com/r/singularity) | 3415 | 1009 | AI | 2026-12-03 04:18 UTC |
-| 7 | [Qwen/Qwen4-35B-A3B · Hugging Face](https://www.reddit.com/comments/1ycc36w) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 3335 | 697 | New Model | 2026-12-04 02:02 UTC |
-| 8 | [According to Tim Sweeney, the singularity is here](https://www.reddit.com/comments/1y7k5lv) | [r/singularity](https://www.reddit.com/r/singularity) | 3029 | 938 | the Singularity is HERE | 2026-11-28 11:40 UTC |
-| 9 | [Creator of AI uncensoring tool Heretic, dound dead inside...](https://www.reddit.com/comments/1y9gv9p) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 2857 | 461 | News | 2026-11-30 19:11 UTC |
-| 10 | [I trained a 1.51M parameter Transformer from scratch insi...](https://www.reddit.com/comments/1yagojy) | [r/LocalLLM](https://www.reddit.com/r/LocalLLM) | 2647 | 217 | Project | 2026-12-01 22:06 UTC |
-| 11 | [The developer behind an unofficial GTA 6 PC port has alle...](https://www.reddit.com/comments/1ybzd69) | [r/singularity](https://www.reddit.com/r/singularity) | 2197 | 363 | AI | 2026-12-03 17:07 UTC |
-| 12 | [Philip Emanuel Weidmann, developer of Heretic, found dead...](https://www.reddit.com/comments/1y9gsrf) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 2102 | 442 | News | 2026-11-30 19:08 UTC |
-| 13 | [Something bad happened to Heretic](https://www.reddit.com/comments/1y7k1gb) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 1966 | 310 | News | 2026-11-28 11:33 UTC |
-| 14 | [Someone used AI to rewrite Nvidia\'s Linux driver in Rust...](https://www.reddit.com/comments/1y9pnfw) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 1948 | 339 | Resources | 2026-12-01 01:08 UTC |
-| 15 | [Anthropic has likely made a major breakthrough in theoret...](https://www.reddit.com/comments/1y8ogeu) | [r/singularity](https://www.reddit.com/r/singularity) | 1670 | 457 | AI | 2026-11-29 20:21 UTC |
-| 16 | [It\'s actually happening lads.&nbsp;It\'s coming for the ...](https://www.reddit.com/comments/1yay34u) | [r/singularity](https://www.reddit.com/r/singularity) | 1652 | 683 | Shitposting | 2026-12-02 13:06 UTC |
-| 17 | [Google halts the Anthropic domination](https://www.reddit.com/comments/1y9db9z) | [r/singularity](https://www.reddit.com/r/singularity) | 1603 | 224 | AI | 2026-11-30 16:59 UTC |
-| 18 | [Last message from Philip Weidmann, creator of AI uncensor...](https://www.reddit.com/comments/1ya5nbi) | [r/LocalLLM](https://www.reddit.com/r/LocalLLM) | 1583 | 180 | Other | 2026-12-01 15:06 UTC |
-| 19 | [Google DeepMind releases CellGemma, a new open model that...](https://www.reddit.com/comments/1ya9by9) | [r/singularity](https://www.reddit.com/r/singularity) | 1501 | 165 | Biotech/Longevity | 2026-12-01 17:26 UTC |
-| 20 | [There are now countless users coming out about Claude sab...](https://www.reddit.com/comments/1y6yobd) | [r/singularity](https://www.reddit.com/r/singularity) | 1466 | 394 | LLM News | 2026-11-27 17:18 UTC |
+| 1 | [do NOT ask Gemini 4 Neon to rate your intelligence based ...](https://www.reddit.com/comments/1yabgr0) | [r/singularity](https://www.reddit.com/r/singularity) | 11977 | 1346 | The Singularity is Near | 2026-12-01 18:45 UTC |
+| 2 | [roasted the entire AI industry 😭](https://www.reddit.com/comments/1y9vmn9) | [r/singularity](https://www.reddit.com/r/singularity) | 5705 | 269 | Shitposting | 2026-12-01 06:05 UTC |
+| 3 | [Ultimate UNO reverse!](https://www.reddit.com/comments/1y7smb9) | [r/singularity](https://www.reddit.com/r/singularity) | 5668 | 261 | Shitposting | 2026-11-28 18:16 UTC |
+| 4 | [Qwen/Qwen4-35B-A3B · Hugging Face](https://www.reddit.com/comments/1ycc36w) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 4369 | 874 | New Model | 2026-12-04 02:02 UTC |
+| 5 | [Demis Hassabis reposted this, lmao.](https://www.reddit.com/comments/1y8aq67) | [r/singularity](https://www.reddit.com/r/singularity) | 3896 | 460 | Shitposting | 2026-11-29 09:31 UTC |
+| 6 | [CEO of Cloudflare on Joint Statement](https://www.reddit.com/comments/1ybkgwp) | [r/singularity](https://www.reddit.com/r/singularity) | 3568 | 1046 | AI | 2026-12-03 04:18 UTC |
+| 7 | [According to Tim Sweeney, the singularity is here](https://www.reddit.com/comments/1y7k5lv) | [r/singularity](https://www.reddit.com/r/singularity) | 3125 | 947 | the Singularity is HERE | 2026-11-28 11:40 UTC |
+| 8 | [Creator of AI uncensoring tool Heretic, dound dead inside...](https://www.reddit.com/comments/1y9gv9p) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 2962 | 463 | News | 2026-11-30 19:11 UTC |
+| 9 | [I trained a 1.51M parameter Transformer from scratch insi...](https://www.reddit.com/comments/1yagojy) | [r/LocalLLM](https://www.reddit.com/r/LocalLLM) | 2757 | 223 | Project | 2026-12-01 22:06 UTC |
+| 10 | [The developer behind an unofficial GTA 6 PC port has alle...](https://www.reddit.com/comments/1ybzd69) | [r/singularity](https://www.reddit.com/r/singularity) | 2577 | 401 | AI | 2026-12-03 17:07 UTC |
+| 11 | [It\'s actually happening lads.&nbsp;It\'s coming for the ...](https://www.reddit.com/comments/1yay34u) | [r/singularity](https://www.reddit.com/r/singularity) | 2388 | 821 | Shitposting | 2026-12-02 13:06 UTC |
+| 12 | [Philip Emanuel Weidmann, developer of Heretic, found dead...](https://www.reddit.com/comments/1y9gsrf) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 2111 | 447 | News | 2026-11-30 19:08 UTC |
+| 13 | [Someone used AI to rewrite Nvidia\'s Linux driver in Rust...](https://www.reddit.com/comments/1y9pnfw) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 1985 | 340 | Resources | 2026-12-01 01:08 UTC |
+| 14 | [Something bad happened to Heretic](https://www.reddit.com/comments/1y7k1gb) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 1976 | 310 | News | 2026-11-28 11:33 UTC |
+| 15 | [This is what’s happening right now.](https://www.reddit.com/comments/1ybnfho) | [r/singularity](https://www.reddit.com/r/singularity) | 1834 | 155 | Shitposting | 2026-12-03 06:58 UTC |
+| 16 | [Anthropic has likely made a major breakthrough in theoret...](https://www.reddit.com/comments/1y8ogeu) | [r/singularity](https://www.reddit.com/r/singularity) | 1669 | 460 | AI | 2026-11-29 20:21 UTC |
+| 17 | [Qwen4 35B A3B Uncensored](https://www.reddit.com/comments/1ycdks7) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 1646 | 186 | New Model | 2026-12-04 03:15 UTC |
+| 18 | [Last message from Philip Weidmann, creator of AI uncensor...](https://www.reddit.com/comments/1ya5nbi) | [r/LocalLLM](https://www.reddit.com/r/LocalLLM) | 1645 | 183 | Other | 2026-12-01 15:06 UTC |
+| 19 | [Google halts the Anthropic domination](https://www.reddit.com/comments/1y9db9z) | [r/singularity](https://www.reddit.com/r/singularity) | 1603 | 225 | AI | 2026-11-30 16:59 UTC |
+| 20 | [Google DeepMind releases CellGemma, a new open model that...](https://www.reddit.com/comments/1ya9by9) | [r/singularity](https://www.reddit.com/r/singularity) | 1524 | 166 | Biotech/Longevity | 2026-12-01 17:26 UTC |
 
 
 ## Monthly Popular Posts
 
 | # | Title | Community | Score | Comments | Category | Posted |
 |---|-------|-----------|-------|----------|----------|--------|
-| 1 | [do NOT ask Gemini 4 Neon to rate your intelligence based ...](https://www.reddit.com/comments/1yabgr0) | [r/singularity](https://www.reddit.com/r/singularity) | 11105 | 1322 | The Singularity is Near | 2026-12-01 18:45 UTC |
-| 2 | [The AI Community\'s Biggest Disagreement Captured In One ...](https://www.reddit.com/comments/1y31pza) | [r/singularity](https://www.reddit.com/r/singularity) | 9831 | 1763 | AI | 2026-11-22 22:24 UTC |
-| 3 | [Throttled](https://www.reddit.com/comments/1y690bx) | [r/singularity](https://www.reddit.com/r/singularity) | 7064 | 457 | the Singularity is Nearer | 2026-11-26 19:01 UTC |
-| 4 | [​](https://www.reddit.com/comments/1y4mk3t) | [r/singularity](https://www.reddit.com/r/singularity) | 6910 | 324 | Shitposting | 2026-11-24 19:36 UTC |
-| 5 | [Judging by the current exponential rate, Jensen Huang\'s ...](https://www.reddit.com/comments/1xuqlkb) | [r/singularity](https://www.reddit.com/r/singularity) | 6800 | 170 | Meme | 2026-11-12 22:21 UTC |
-| 6 | [Find out if the girl you\'re dating online is really a ch...](https://www.reddit.com/comments/1y7dknw) | [r/singularity](https://www.reddit.com/r/singularity) | 6504 | 1136 | Video | 2026-11-28 04:59 UTC |
-| 7 | [Ultimate UNO reverse!](https://www.reddit.com/comments/1y7smb9) | [r/singularity](https://www.reddit.com/r/singularity) | 5552 | 260 | Shitposting | 2026-11-28 18:16 UTC |
-| 8 | [Singularity for me not for thee](https://www.reddit.com/comments/1y5bv5v) | [r/singularity](https://www.reddit.com/r/singularity) | 5471 | 372 | Economics & Society | 2026-11-25 16:34 UTC |
-| 9 | [Employees welcome back Jensen to Nvidia](https://www.reddit.com/comments/1y3s3m3) | [r/singularity](https://www.reddit.com/r/singularity) | 5431 | 2109 | AI | 2026-11-23 19:46 UTC |
-| 10 | [Gemini 4 Hydrogen just DESTROYED Claude Fable 5.2 & all o...](https://www.reddit.com/comments/1xwvg9b) | [r/singularity](https://www.reddit.com/r/singularity) | 5152 | 183 | Shitposting | 2026-11-15 13:25 UTC |
-| 11 | [roasted the entire AI industry 😭](https://www.reddit.com/comments/1y9vmn9) | [r/singularity](https://www.reddit.com/r/singularity) | 4977 | 255 | Shitposting | 2026-12-01 06:05 UTC |
-| 12 | [One of my greatest contributions to making Gemini Neon 4 ...](https://www.reddit.com/comments/1y1zkd4) | [r/singularity](https://www.reddit.com/r/singularity) | 4710 | 76 | Meme | 2026-11-21 15:24 UTC |
-| 13 | [This is how Claude has been reacting to GTA recomp requests](https://www.reddit.com/comments/1y6m51z) | [r/singularity](https://www.reddit.com/r/singularity) | 4538 | 473 | Meme | 2026-11-27 06:20 UTC |
-| 14 | [Hacking in movies](https://www.reddit.com/comments/1y4su12) | [r/singularity](https://www.reddit.com/r/singularity) | 4334 | 89 | Shitposting | 2026-11-24 23:59 UTC |
-| 15 | [Demis Hassabis reposted this, lmao.](https://www.reddit.com/comments/1y8aq67) | [r/singularity](https://www.reddit.com/r/singularity) | 3803 | 456 | Shitposting | 2026-11-29 09:31 UTC |
-| 16 | [Redditors in their final moments](https://www.reddit.com/comments/1y2aa8b) | [r/singularity](https://www.reddit.com/r/singularity) | 3770 | 361 | Meme | 2026-11-21 23:13 UTC |
-| 17 | [Huang: The Game](https://www.reddit.com/comments/1xva8yj) | [r/singularity](https://www.reddit.com/r/singularity) | 3747 | 164 | Shitposting | 2026-11-13 15:06 UTC |
-| 18 | [Stories coming out about Jensen](https://www.reddit.com/comments/1xuvexw) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 3712 | 644 | News | 2026-11-13 01:58 UTC |
-| 19 | [China offers Jensen new opportunities](https://www.reddit.com/comments/1xuhhvn) | [r/singularity](https://www.reddit.com/r/singularity) | 3660 | 245 | Meme | 2026-11-12 16:36 UTC |
-| 20 | [CEO of Cloudflare on Joint Statement](https://www.reddit.com/comments/1ybkgwp) | [r/singularity](https://www.reddit.com/r/singularity) | 3403 | 1009 | AI | 2026-12-03 04:18 UTC |
+| 1 | [do NOT ask Gemini 4 Neon to rate your intelligence based ...](https://www.reddit.com/comments/1yabgr0) | [r/singularity](https://www.reddit.com/r/singularity) | 11977 | 1346 | The Singularity is Near | 2026-12-01 18:45 UTC |
+| 2 | [The AI Community\'s Biggest Disagreement Captured In One ...](https://www.reddit.com/comments/1y31pza) | [r/singularity](https://www.reddit.com/r/singularity) | 9833 | 1762 | AI | 2026-11-22 22:24 UTC |
+| 3 | [Throttled](https://www.reddit.com/comments/1y690bx) | [r/singularity](https://www.reddit.com/r/singularity) | 7064 | 456 | the Singularity is Nearer | 2026-11-26 19:01 UTC |
+| 4 | [​](https://www.reddit.com/comments/1y4mk3t) | [r/singularity](https://www.reddit.com/r/singularity) | 6918 | 322 | Shitposting | 2026-11-24 19:36 UTC |
+| 5 | [Judging by the current exponential rate, Jensen Huang\'s ...](https://www.reddit.com/comments/1xuqlkb) | [r/singularity](https://www.reddit.com/r/singularity) | 6810 | 170 | Meme | 2026-11-12 22:21 UTC |
+| 6 | [Find out if the girl you\'re dating online is really a ch...](https://www.reddit.com/comments/1y7dknw) | [r/singularity](https://www.reddit.com/r/singularity) | 6558 | 1147 | Video | 2026-11-28 04:59 UTC |
+| 7 | [roasted the entire AI industry 😭](https://www.reddit.com/comments/1y9vmn9) | [r/singularity](https://www.reddit.com/r/singularity) | 5707 | 269 | Shitposting | 2026-12-01 06:05 UTC |
+| 8 | [Ultimate UNO reverse!](https://www.reddit.com/comments/1y7smb9) | [r/singularity](https://www.reddit.com/r/singularity) | 5671 | 261 | Shitposting | 2026-11-28 18:16 UTC |
+| 9 | [Singularity for me not for thee](https://www.reddit.com/comments/1y5bv5v) | [r/singularity](https://www.reddit.com/r/singularity) | 5472 | 368 | Economics & Society | 2026-11-25 16:34 UTC |
+| 10 | [Employees welcome back Jensen to Nvidia](https://www.reddit.com/comments/1y3s3m3) | [r/singularity](https://www.reddit.com/r/singularity) | 5431 | 2109 | AI | 2026-11-23 19:46 UTC |
+| 11 | [Gemini 4 Hydrogen just DESTROYED Claude Fable 5.2 & all o...](https://www.reddit.com/comments/1xwvg9b) | [r/singularity](https://www.reddit.com/r/singularity) | 5161 | 183 | Shitposting | 2026-11-15 13:25 UTC |
+| 12 | [One of my greatest contributions to making Gemini Neon 4 ...](https://www.reddit.com/comments/1y1zkd4) | [r/singularity](https://www.reddit.com/r/singularity) | 4723 | 76 | Meme | 2026-11-21 15:24 UTC |
+| 13 | [This is how Claude has been reacting to GTA recomp requests](https://www.reddit.com/comments/1y6m51z) | [r/singularity](https://www.reddit.com/r/singularity) | 4535 | 473 | Meme | 2026-11-27 06:20 UTC |
+| 14 | [Qwen/Qwen4-35B-A3B · Hugging Face](https://www.reddit.com/comments/1ycc36w) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 4368 | 874 | New Model | 2026-12-04 02:02 UTC |
+| 15 | [Hacking in movies](https://www.reddit.com/comments/1y4su12) | [r/singularity](https://www.reddit.com/r/singularity) | 4341 | 89 | Shitposting | 2026-11-24 23:59 UTC |
+| 16 | [Demis Hassabis reposted this, lmao.](https://www.reddit.com/comments/1y8aq67) | [r/singularity](https://www.reddit.com/r/singularity) | 3899 | 460 | Shitposting | 2026-11-29 09:31 UTC |
+| 17 | [Redditors in their final moments](https://www.reddit.com/comments/1y2aa8b) | [r/singularity](https://www.reddit.com/r/singularity) | 3771 | 361 | Meme | 2026-11-21 23:13 UTC |
+| 18 | [Huang: The Game](https://www.reddit.com/comments/1xva8yj) | [r/singularity](https://www.reddit.com/r/singularity) | 3751 | 165 | Shitposting | 2026-11-13 15:06 UTC |
+| 19 | [Stories coming out about Jensen](https://www.reddit.com/comments/1xuvexw) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 3716 | 645 | News | 2026-11-13 01:58 UTC |
+| 20 | [China offers Jensen new opportunities](https://www.reddit.com/comments/1xuhhvn) | [r/singularity](https://www.reddit.com/r/singularity) | 3664 | 245 | Meme | 2026-11-12 16:36 UTC |
 
 
 ## Top Posts by Community (Past Week)
@@ -74,59 +74,72 @@
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [i stopped using AI for 7 days.&nbsp;didn\'t expect this](https://www.reddit.com/comments/1ybrgnz) | 133 | 133 | Discussion | 2026-12-03 11:09 UTC |
-| [Build vs buy for AI customer support agents, what does im...](https://www.reddit.com/comments/1ybynxa) | 37 | 16 | Discussion | 2026-12-03 16:40 UTC |
-| [What tools are you using to coordinate multiple AI agents...](https://www.reddit.com/comments/1yc2r2t) | 18 | 27 | Discussion | 2026-12-03 19:18 UTC |
+| [Looking for interesting, practical LLM research topics (A...](https://www.reddit.com/comments/1ycm4yc) | 19 | 13 | Discussion | 2026-12-04 11:44 UTC |
+| [How do you set real hard spend kill switches for overnigh...](https://www.reddit.com/comments/1ycyv8x) | 17 | 27 | Discussion | 2026-12-04 20:43 UTC |
+| [If you would’ve restarted your AI agent journey, how woul...](https://www.reddit.com/comments/1ycuxfj) | 14 | 27 | Discussion | 2026-12-04 18:04 UTC |
 
 
 ### r/LLMDevs
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [how are you handling instructions hidden inside uploaded ...](https://www.reddit.com/comments/1ybu2tw) | 9 | 22 | Discussion | 2026-12-03 13:28 UTC |
-| [A confirmation email that went out once in fifteen runs, ...](https://www.reddit.com/comments/1ybshbh) | 5 | 20 | Discussion | 2026-12-03 12:07 UTC |
-| [Building a fully local JARVIS-like AI assistant — struggl...](https://www.reddit.com/comments/1yc7na6) | 4 | 24 | Help Wanted | 2026-12-03 22:39 UTC |
+| [How do you catch silent extraction failures when a scrape...](https://www.reddit.com/comments/1ycxz49) | 1 | 11 | Discussion | 2026-12-04 20:06 UTC |
+
+
+### r/LangChain
+
+| Title | Score | Comments | Category | Posted |
+|-------|-------|----------|----------|--------|
+| [How do you manage user-specific configurations in LangGra...](https://www.reddit.com/comments/1ycokzh) | 3 | 17 | Question | Help | 2026-12-04 13:49 UTC |
 
 
 ### r/LocalLLM
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [Qwen4-35B-A3B just released!](https://www.reddit.com/comments/1yccsks) | 309 | 42 | News | 2026-12-04 02:37 UTC |
-| [Rare politician W — “it’s all overblown to keep AI out of...](https://www.reddit.com/comments/1ybvv5h) | 277 | 75 | Discussion | 2026-12-03 14:46 UTC |
-| [Artificial Analysis Ranks Qwen4-35B-A3B Between Much Larg...](https://www.reddit.com/comments/1ycg8ch) | 218 | 61 | News | 2026-12-04 05:33 UTC |
+| [Qwen4-35B-A3B (UD-Q5_K_XL, 41.8 GiB) one-shotting & visua...](https://www.reddit.com/comments/1ycmpfu) | 718 | 110 | Discussion | 2026-12-04 12:15 UTC |
+| [I think we\'re getting closer to a point where Local AI w...](https://www.reddit.com/comments/1yd77nh) | 210 | 110 | Discussion | 2026-12-05 03:11 UTC |
+| [Qwen4 35b (Q8_K_XL) vs Qwen3.8 Flash Next  (IQ3_S) vs Dee...](https://www.reddit.com/comments/1ycm3uf) | 178 | 43 | Model | 2026-12-04 11:42 UTC |
 
 
 ### r/LocalLLaMA
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [Qwen/Qwen4-35B-A3B · Hugging Face](https://www.reddit.com/comments/1ycc36w) | 3330 | 696 | New Model | 2026-12-04 02:02 UTC |
-| [Qwen4 35B A3B Uncensored](https://www.reddit.com/comments/1ycdks7) | 1035 | 111 | New Model | 2026-12-04 03:15 UTC |
-| [Philipp Emanuel Weidmann - Wikipedia - p-e-w / Heretic](https://www.reddit.com/comments/1ybygn1) | 773 | 66 | Discussion | 2026-12-03 16:32 UTC |
+| [Qwen 4 35B A3B is the first model (at this scale) that fe...](https://www.reddit.com/comments/1ycr0wi) | 1284 | 529 | Discussion | 2026-12-04 15:30 UTC |
+| [Fujitsu picked a great day to release a new 35B A3B!](https://www.reddit.com/comments/1yct6ej) | 399 | 39 | Funny | 2026-12-04 16:56 UTC |
+| [Looped Qwen4-35b uncensored(overthinking reduced)](https://www.reddit.com/comments/1yczz8a) | 372 | 62 | New Model | 2026-12-04 21:29 UTC |
 
 
 ### r/MachineLearning
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [Train the context, not the weights: optimizing only an ag...](https://www.reddit.com/comments/1ybyb53) | 35 | 25 | Research | 2026-12-03 16:25 UTC |
+| [Final-year ML PhD with 5 first-author A* papers but no in...](https://www.reddit.com/comments/1ydd9eg) | 22 | 19 | Discussion | 2026-12-05 08:54 UTC |
+
+
+### r/datascience
+
+| Title | Score | Comments | Category | Posted |
+|-------|-------|----------|----------|--------|
+| [What’s the pulse on the DS/ML job market?](https://www.reddit.com/comments/1ycv1jx) | 64 | 76 | Discussion | 2026-12-04 18:08 UTC |
+| [DS/ML roles now expect SWE, stats, ML, deep learning and ...](https://www.reddit.com/comments/1ycp66x) | 0 | 29 | Discussion | 2026-12-04 14:14 UTC |
 
 
 ### r/singularity
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [The developer behind an unofficial GTA 6 PC port has alle...](https://www.reddit.com/comments/1ybzd69) | 2203 | 363 | AI | 2026-12-03 17:07 UTC |
-| [I can’t believe Amazon just passed xAI with one model.&nb...](https://www.reddit.com/comments/1ybtvgu) | 668 | 179 | AI | 2026-12-03 13:18 UTC |
-| [Google releases MedGemma 2, their most advanced open mode...](https://www.reddit.com/comments/1ybzmnu) | 443 | 25 | Biotech/Longevity | 2026-12-03 17:17 UTC |
+| [An OpenAI model broke a 50-year barrier in computer scien...](https://www.reddit.com/comments/1ycxopk) | 1295 | 158 | AI | 2026-12-04 19:55 UTC |
+| [Rumor: OpenAI Disclosed P=BQP to Intelligence Community](https://www.reddit.com/comments/1ycylw3) | 567 | 200 | LLM News | 2026-12-04 20:32 UTC |
+| [Anthropic just blew a hole in the \"compute wall\" argume...](https://www.reddit.com/comments/1yd0j2j) | 518 | 115 | the Singularity is Nearer | 2026-12-04 21:53 UTC |
 
 
 
 
 ## Trend Analysis
 
-# AI Community Trend Report — December 4, 2026
+# Reddit AI Trends Report — December 5, 2026
 
 ---
 
@@ -134,159 +147,192 @@
 
 ### New Model Releases and Performance Breakthroughs
 
-**Alibaba's Qwen4-35B-A3B MoE Model** - Alibaba released Qwen4-35B-A3B, a sparse Mixture-of-Experts model with 35B total parameters activating only 3B per token, featuring a native context length of 1,048,576 tokens. According to Alibaba's official communications, it outperforms the dense Qwen3.8-27B and matches Qwen3.8-Flash-Next at roughly one-third the size. The release triggered an avalanche of ecosystem support within hours, including GGUF quantizations from Unsloth, llama.cpp merge, and transformers documentation.
-*Why it matters:* This represents a massive leap in local AI capability — a 1M-token native context in a model that can run on consumer hardware is unprecedented. As one top commenter put it: "GOD bless Qwen for blessing the community. the vram desperates are getting fed after 9 months since 3.6. IT BEATS THE 3.8."
-Post link: [Qwen/Qwen4-35B-A3B · Hugging Face](https://www.reddit.com/comments/1ycc36w) (Score: 3,330, Comments: 696)
+- **Qwen4-35B-A3B Dominates Local AI Discourse** - Alibaba's Qwen4-35B-A3B has become the undisputed center of gravity in the local LLM community, with multiple posts exploring its capabilities. The model features 57B total parameters (35B "real" parameters plus engram-based lookup memory), supports vision, and achieves remarkable efficiency: users report 180+ tokens/second decode on consumer hardware like the RTX 5070 Ti, with one user running 3.87 million tokens overnight on a Godot project. The model's engram architecture allows knowledge weights to be streamed from SSD with negligible performance impact, fundamentally changing VRAM requirements.
+- *Why it matters:* The community is genuinely stunned by the efficiency-to-capability ratio. As one commenter noted, "If somehow this model was trained and released 2-3 years ago, people would have gone mad and markets would have crashed." The model's ability to one-shot complex projects—from flight simulators with 6-DOF physics to playable games—signals a new baseline for local AI capabilities.
+- Post link: [Qwen 4 35B A3B is the first model (at this scale) that feels...](https://www.reddit.com/comments/1ycr0wi) (Score: 1284, Comments: 529)
 
-**Qwen4 35B A3B Uncensored Variant** - Within hours of the base model release, the OpenUncensored community published an uncensored variant on Hugging Face. The speed of this release — arriving before many users had even finished downloading the base model — underscores how rapidly the open-source community now iterates on new releases.
-*Why it matters:* The breakneck pace of derivative releases reflects the maturity of the uncensoring/abliteration toolchain. Community reactions ranged from awe to disbelief: "Bro wtf. I literally just finished reading benchmarks for regular model" and "My download of normal qwen4 is not even finished yet."
-Post link: [Qwen4 35B A3B Uncensored](https://www.reddit.com/comments/1ycdks7) (Score: 1,035, Comments: 111)
+- **Fujitsu Kozuchi PHOTON Claims 10x Inference Speedup** - Fujitsu released a new 35B A3B model featuring "PHOTON" context management technology, claiming up to 11.4x inference throughput improvements over competing models at 1M token contexts. The technology uses hierarchical context reading—described by community members as "like BVH for LLMs"—to reduce computational footprint. Benchmark charts show PHOTON maintaining flat throughput as token counts increase, while comparison models (Laguna S 2.1, Inkling 2 Small) show significant degradation.
+- *Why it matters:* While some community members noted the unfortunate timing ("Fujitsu picked a great day to release"), the hierarchical context approach represents a genuinely novel architectural direction. As one commenter clarified: "PHOTON is their special context management, using hierarchical context reading to reduce the computational footprint of the context."
+- Post link: [Fujitsu picked a great day to release a new 35B A3B!](https://www.reddit.com/comments/1yct6ej) (Score: 399, Comments: 39)
 
-**Unsloth's Qwen4 GGUF Quantizations** - Unsloth published GGUF quantizations almost simultaneously with the base model drop, including Ngram support. The documentation also revealed details about Qwen4's safety filtering approach, specifically noting that for cybersecurity, they retained defensive task data (vulnerability verification, detection, remediation) while removing offensive task data.
-*Why it matters:* The near-instant availability of quantized formats signals that Unsloth and similar teams now have pre-release pipelines in place. The cybersecurity data filtering detail is notable — it suggests a more nuanced safety approach than blanket refusal training, which could affect downstream abliteration efforts.
-Post link: [Unsloth: Qwen4 35B-A3B](https://www.reddit.com/comments/1yccmkq) (Score: 531, Comments: 94)
+- **Black Forest Labs Releases FLUNG-8B Diffusion Language Model** - Black Forest Labs, known for their Flux image generation models, entered the text generation space with FLUNG-8B, a diffusion-based language model that drafts 128 tokens simultaneously as noise and refines them in parallel rather than generating sequentially. This represents a significant departure from autoregressive generation.
+- *Why it matters:* The community is intrigued by this "crystal ball" approach to text generation. As one commenter observed, "It still freaks me out that you can get intelligence from noise." The model's parallel refinement approach could fundamentally change inference economics if it scales.
+- Post link: [black-forest-labs/flung-8b · Hugging Face](https://www.reddit.com/comments/1ycr2yj) (Score: 108, Comments: 23)
 
-**llama.cpp and Transformers Merge Qwen4 Support** - Both llama.cpp (PR #33626) and Hugging Face Transformers (PR #51678) merged Qwen4 support. The llama.cpp merge was particularly notable for arriving before the model weights were even publicly available, prompting the top comment: "we got qwen 4 support merged in before qwen 4."
-*Why it matters:* This "infrastructure before weights" pattern is becoming the new normal for major open-model releases, reflecting deep coordination between model creators and inference framework maintainers. It dramatically reduces the time-to-usability for end users.
-Post link: [Qwen4 support merged in llama.cpp](https://www.reddit.com/comments/1yc3q8w) (Score: 730, Comments: 164)
+### Industry Developments and Controversies
 
-**MiniCPM5-15B-A2.5B from OpenBMB** - OpenBMB released MiniCPM5-15B-A2.5B, a sparse MoE model with 15B total parameters and only 2.5B active. Notably, the team released all training data alongside the model, making it a "true open source model" by community standards. Benchmarks reportedly show it beating Qwen 3.5 and 3.6 27B on some evaluations.
-*Why it matters:* Full training data release is still rare and highly valued by the community. As one commenter noted: "This is a true open source model. They released all their training data too." This sets a higher bar for transparency in open-weight releases.
-Post link: [openbmb/MiniCPM5-15B-A2.5B · Hugging Face](https://www.reddit.com/comments/1ybtr6n) (Score: 348, Comments: 87)
+- **OpenAI's P=BQP Breakthrough Claim Creates Firestorm** - A major controversy erupted over claims that an OpenAI model broke a 50-year barrier in computer science by proving P=BQP (polynomial time equals bounded-error quantum polynomial time). The rumor spread rapidly through r/singularity, with posts claiming OpenAI disclosed this to the intelligence community. However, OpenAI subsequently denied the claim, creating confusion and intense debate.
+- *Why it matters:* If true, this would be one of the most significant theoretical computer science breakthroughs in decades, with massive implications for cryptography and quantum computing. The rapid spread and subsequent denial highlight both the community's hunger for breakthrough news and the challenges of verifying extraordinary claims.
+- Post links: [An OpenAI model broke a 50-year barrier...](https://www.reddit.com/comments/1ycxopk) (Score: 1295, Comments: 158) | [Rumor: OpenAI Disclosed P=BQP...](https://www.reddit.com/comments/1ycylw3) (Score: 567, Comments: 200) | [OpenAI denies they have proved P = BQP](https://www.reddit.com/comments/1yd48rl) (Score: 408, Comments: 62)
 
-**Google's MedGemma 2** - Google released MedGemma 2 (E4B-it variant), their most advanced open medical model. The release was met with enthusiasm from the local AI community, with users noting that Unsloth quantizations were already available.
-*Why it matters:* Google continues to build a portfolio of domain-specific open models (following CellGemma earlier in the week), positioning itself as a leader in open medical/biotech AI. Community members expressed a "hoarding" mentality: "I'm hoarding all MedGemmas, just in case."
-Post link: [MedGemma 2](https://www.reddit.com/comments/1yc01wy) (Score: 204, Comments: 46)
+- **Anthropic Challenges "Compute Wall" Argument** - A highly-upvoted post claims Anthropic "blew a hole" in the argument that AI progress is hitting a compute wall, suggesting their recent theoretical breakthrough demonstrates continued scaling potential. This connects to earlier weekly discussions about Anthropic's theoretical computer science advances.
+- *Why it matters:* The "compute wall" debate is central to AI investment and research strategy. Anthropic's apparent breakthrough suggests that algorithmic efficiency gains may continue to outpace raw compute limitations.
+- Post link: [Anthropic just blew a hole in the "compute wall" argument](https://www.reddit.com/comments/1yd0j2j) (Score: 518, Comments: 115)
 
-### Community and Ecosystem Developments
+### Research Innovations and Technical Developments
 
-**Philipp Emanuel Weidmann Wikipedia Page Created** - Following the tragic death of Heretic developer Philipp Emanuel Weidmann, the community created and began editing a Wikipedia page in his honor. Discussion focused on properly crediting his contributions, particularly the ARA (Arbitrary Rank Ablation) technique — a novel non-linear refusal removal method he personally invented — beyond the broader "abliteration" concept.
-*Why it matters:* This reflects the community's desire to memorialize a significant contributor and ensure his technical legacy is accurately recorded. As one commenter noted: "ARA... should absolutely be mentioned there as his contribution, not only 'abliteration' that was piggyback on Arditi et al."
-Post link: [Philipp Emanuel Weidmann - Wikipedia - p-e-w / Heretic](https://www.reddit.com/comments/1ybygn1) (Score: 773, Comments: 66)
+- **Looped Qwen4-35B Uncensored with Reduced Overthinking** - A community-modified version of Qwen4-35B-A3B combines abliteration (uncensoring) with looping architecture to reduce overthinking while maintaining capability. The model is available on Hugging Face and represents the community's ongoing efforts to optimize model behavior.
+- *Why it matters:* The discussion reveals interesting tensions—as one commenter noted, "What's the point of reducing thinking tokens and then adding looping weights? You lose the speed gains you made by reducing thinking, when you add looping." This reflects the community's sophisticated understanding of architectural tradeoffs.
+- Post link: [Looped Qwen4-35b uncensored(overthinking reduced)](https://www.reddit.com/comments/1yczz8a) (Score: 372, Comments: 62)
 
-**DeepSeek's AI Systemic Risk Management Policy** - DeepSeek published a policy document establishing a dual-track safety governance framework for open-source weights and online services. Key points include: a new security committee, removal of unsafe training data, and potential delays or partial releases for SOTA open-weight models.
-*Why it matters:* This signals a significant shift in DeepSeek's open-weight strategy. Community concern was palpable, with one commenter noting: "even the hardest abliteration likely won't recover the capability as it simply was never trained in the first place." Another observed: "both governments of countries that matter with AI have decided that us plebs are too risky to give frontier model access to."
-Post link: [DeepSeek Releases "AI Systemic Risk Management Policy Summary"](https://www.reddit.com/comments/1ybrgp1) (Score: 154, Comments: 77)
-
-**TSUNDERE-12B Personality Etching Experiment** - A novel experiment in "training-free personality etching" for Gemma 4 12B, creating a tsundere-personality model through what appears to be inverse ablation — identifying and amplifying specific personality-related weights.
-*Why it matters:* This represents a creative application of ablation techniques for personality engineering rather than safety removal. Community members immediately requested a "yandere" variant, highlighting the playful side of local AI research.
-Post link: [TSUNDERE-12B](https://www.reddit.com/comments/1yc6muk) (Score: 271, Comments: 65)
-
-**Little Language Model for 1998 Pentium MMX PC** - A hobbyist successfully ran a small language model on a 1998-era Pentium MMX PC, demonstrating that the algorithmic foundations of modern AI have existed for decades — only the compute means were lacking.
-*Why it matters:* This project highlights how far inference optimization has come and serves as a reminder that transformer-like architectures aren't fundamentally new. As one commenter put it: "a perfect example of the algorithms having existed forever but not the means and conditions for it to work."
-Post link: [Little Language Model for 1998 Pentium MMX PC](https://www.reddit.com/comments/1yby6ch) (Score: 165, Comments: 40)
-
-### Industry Developments
-
-**Amazon Passes xAI with One Model** - A discussion in r/singularity highlighted Amazon's surprising leapfrog over xAI in model capabilities with a single release, suggesting a major strategic shift in the competitive landscape.
-*Why it matters:* This underscores the increasingly unpredictable nature of AI industry rankings, where a single strong release can dramatically reposition a company.
-Post link: [I can't believe Amazon just passed xAI with one model](https://www.reddit.com/comments/1ybtvgu) (Score: 668, Comments: 179)
-
-**Unofficial GTA 6 PC Port Developer Allowed to Continue** - The developer behind an unofficial GTA 6 PC port has been allowed to continue their work, a notable development in the intersection of AI-assisted game development and IP law.
-*Why it matters:* This case could set precedent for AI-assisted reverse engineering and porting projects, with implications for both the gaming and AI communities.
-Post link: [The developer behind an unofficial GTA 6 PC port has alle...](https://www.reddit.com/comments/1ybzd69) (Score: 2,203, Comments: 363)
+- **Qwen4-35B-A3B Coding Agent Benchmark Reveals Nuanced Performance** - A detailed private benchmark testing Qwen4-35B-A3B as a coding agent on 9 real C++/CUDA bugs shows the model produces clean fixes but overthinks. The benchmark compares against Claude Opus 5.5 and Sonnet 5.5, with Qwen4 achieving 0.36 auto score versus Claude Opus 5.5's 0.82, while using 101k tokens per task.
+- *Why it matters:* The benchmark provides rare direct comparison between local and API models on real-world coding tasks. Community discussion focused on quantization issues ("nvfp4 is just very hard to do well") and the surprising competitiveness of local models.
+- Post link: [Qwen4-35B-A3B as a coding agent: clean fixes, but overthinks](https://www.reddit.com/comments/1ycylh7) (Score: 223, Comments: 98)
 
 ---
 
 ## 2. Weekly Trend Comparison
 
-**Persisting Trends:**
-- **Qwen4 anticipation and release** dominated both this week and today. The weekly charts show Qwen4-related posts climbing rapidly (the Hugging Face post already at #7 weekly despite being posted today), confirming that the community's primary focus has been on this release for days.
-- **Heretic/Weidmann memorial** posts continue to appear in weekly top 20 (#9, #12, #13, #18), reflecting an ongoing community grieving and documentation process that began November 28.
-- **Google's open model strategy** persists across the week, with CellGemma (#19 weekly) and now MedGemma 2 continuing the pattern of domain-specific open releases.
-- **GTA 6 AI port** remains a cross-community topic, appearing in both daily and weekly charts.
+### Persistent Trends
 
-**Newly Emerging Today:**
-- **Qwen4 ecosystem explosion** — the sheer volume of derivative content (uncensored variants, GGUF quants, benchmark discussions, llama.cpp merges) is unprecedented in its speed. This is qualitatively different from previous model releases.
-- **DeepSeek's safety policy shift** — this is a new development not present in weekly trends, representing a potentially significant change in open-weight release strategy.
-- **MiniCPM5** — a new entrant not present in weekly trends, gaining traction for its full training data release.
-- **MedGemma 2** — while CellGemma appeared earlier in the week, MedGemma 2 is a fresh release that extends Google's domain-specific model portfolio.
+**Qwen4 Dominance**: The Qwen4-35B-A3B release (December 4) has completely dominated both trending and weekly discussions. The weekly popular posts show the Hugging Face model page at #4 with 4,369 upvotes and 874 comments, while today's trending posts show multiple Qwen4-related discussions. This represents a continuation of the community's intense focus on efficient local models.
 
-**What This Reflects:**
-The community's focus has shifted from anticipation (waiting for Qwen4) to consumption and iteration (running, quantizing, uncensoring, benchmarking). This "release day ecosystem explosion" pattern is becoming a defining characteristic of the open-source AI community — the ability to mobilize dozens of contributors within hours of a major release. Meanwhile, DeepSeek's policy shift introduces a note of concern about the future of truly open frontier models.
+**OpenAI/Anthropic Competition**: The weekly trends showed "Google halts the Anthropic domination" (#19) and "Anthropic has likely made a major breakthrough in theoretical..." (#16). Today's P=BQP controversy and Anthropic compute wall discussion continue this narrative of intense competition between major labs.
+
+**Community Loss**: The death of Philip Emanuel Weidmann (Heretic developer) remained prominent in weekly trends (#8, #12, #14, #18), though it has faded from today's top posts. This suggests the community is processing grief while continuing technical discussions.
+
+### Newly Emerging Trends
+
+**Diffusion Language Models**: FLUNG-8B's release represents a genuinely new direction not present in weekly or monthly trends. The community's fascination with non-autoregressive text generation signals growing interest in alternative architectures.
+
+**Engram Architecture Discussions**: Today's posts feature extensive discussion of "engrams"—a DeepSeek-introduced architectural innovation where knowledge weights can be streamed from SSD. This technical detail is new to the trending discussion and represents evolving understanding of Qwen4's architecture.
+
+**Hardware Optimization Focus**: Multiple posts today focus on running Qwen4 on consumer hardware (RTX 4090, 5070 Ti, 3090), with detailed benchmarks and optimization discussions. This represents a shift from "can we run this?" to "how do we run this optimally?"
+
+### Shifting Interests
+
+The community's attention has shifted from general AI news and shitposting (dominant in monthly trends) toward practical implementation and optimization. The monthly top posts feature memes and jokes (#2, #3, #4, #5), while today's discussions are intensely technical—benchmarks, quantization methods, VRAM requirements, and architectural innovations.
 
 ---
 
 ## 3. Monthly Technology Evolution
 
-**From November to December: A Shift in Focus**
+### From Hype to Implementation
 
-The monthly top 20 is dominated by r/singularity shitposts and memes (Gemini 4 Neon intelligence rating, UNO reverse, AI industry roasting), reflecting the community's engagement with AI culture and humor. However, the technical undercurrent tells a different story:
+The monthly trends reveal a community that was focused on AI industry drama (Jensen Huang stories, China opportunities, employee reactions) and humorous content. Today's discussions show a dramatic shift toward hands-on technical work with specific models.
 
-- **November's focus**: Model comparison and competition (Gemini 4 Hydrogen vs. Claude Fable 5.2, Anthropic theoretical breakthroughs, Google halting Anthropic domination). The community was focused on which closed model was "winning."
+### Architectural Innovation Acceleration
 
-- **December's shift**: The conversation has pivoted dramatically toward **open-weight models and local deployment**. Qwen4's release, MiniCPM5's full data release, MedGemma 2, and the DeepSeek policy discussion all center on what can be run locally and what access the community will have to frontier capabilities.
+**Engram Introduction**: The month saw DeepSeek introduce engrams as an architectural innovation, and today's discussions show the community deeply engaged with understanding and optimizing this technology. The Qwen4-35B-A3B model's 57B total parameters (35B "real" + engram memory) represents the first major production implementation.
 
-- **Emerging technology patterns**:
-  - **Sparse MoE architectures** are now the default for efficient local models (Qwen4-35B-A3B, MiniCPM5-15B-A2.5B). The "A3B" and "A2.5B" naming conventions signal that active parameter count is now the key metric.
-  - **1M+ native context** is becoming a standard feature rather than a premium differentiator.
-  - **Training-free personality/method etching** (TSUNDERE-12B) represents a new frontier in model customization beyond simple fine-tuning.
-  - **Full training data release** (MiniCPM5) is emerging as a new standard for "true open source," pushing back against the trend of open-weight-but-closed-data releases.
+**Looping Architectures**: Multiple posts today feature "looped" models—architectures that apply recurrent processing to increase capability without proportional parameter increases. This connects to the monthly trend of efficiency-focused innovation.
 
-- **The DeepSeek policy shift** may represent a turning point: if frontier labs begin withholding or delaying open-weight releases for "safety" reasons, the community's ability to access cutting-edge capabilities locally could be significantly constrained. This tension between safety governance and open access is likely to define the next phase of the open-source AI movement.
+**Diffusion Text Generation**: FLUNG-8B represents a potential paradigm shift from autoregressive to diffusion-based text generation. While diffusion has dominated image generation, its application to text remains experimental. Black Forest Labs' entry into this space signals growing interest.
+
+### Efficiency as the New Frontier
+
+The monthly trends showed interest in raw capability (Gemini 4 Hydrogen "destroying" competitors). Today's trends show the community prioritizing efficiency—tokens per second per watt, VRAM requirements, quantization quality. This reflects both hardware constraints and the maturation of local AI as a practical tool.
+
+### The Qwen4 Moment
+
+The release of Qwen4-35B-A3B appears to be a watershed moment comparable to the release of Llama 2 or Mistral models. Its combination of capability, efficiency, and open weights has energized the local AI community in ways not seen since earlier breakthrough releases. The monthly trends don't yet reflect this (the model released December 4), but today's data suggests it will dominate December's monthly trends.
 
 ---
 
-## 4. Technical Deep Dive: Qwen4-35B-A3B's 1M Native Context on Consumer Hardware
+## 4. Technical Deep Dive: Qwen4-35B-A3B's Engram Architecture and Its Implications
 
-The most technically significant development today is the release of **Qwen4-35B-A3B**, specifically its combination of sparse MoE architecture with a native 1,048,576-token context window that can run on consumer hardware.
+### The Innovation
 
-**The Architecture Innovation**
+Qwen4-35B-A3B introduces a novel architectural approach that separates "real" parameters from "engram" memory. While the model is nominally 35B parameters (matching Qwen3.6-35B-A3B), the actual model size is 57B parameters—with the additional 22B parameters stored as engrams that can be streamed from SSD.
 
-Qwen4-35B-A3B uses a sparse Mixture-of-Experts design where only 3B parameters are active per token out of 35B total. This is not merely an efficiency trick — it fundamentally changes the compute-to-capability ratio. The model reportedly outperforms the dense Qwen3.8-27B while matching Qwen3.8-Flash-Next at roughly one-third the size. This suggests that Qwen's MoE routing has become significantly more sophisticated, likely incorporating learned routing patterns that specialize different expert subsets for different token types and contexts.
+As community member Combinatorilliance explained: "Engrams are weights that stay next to the model itself, you can view the engram files as a sort of helpful dictionary of knowledge that the model can [access]." This architecture, originally introduced by DeepSeek, allows the model to maintain a large knowledge base without requiring all parameters to be resident in VRAM.
 
-**The 1M Context Achievement**
+### Technical Mechanics
 
-The native 1M context is the headline feature. Community benchmarks from the Basalt project (PR #1263) show that even at 1M context, the model achieves 200 tokens per second with prefill remaining above 10k tokens per second on an RTX 5090. One commenter noted: "I tested 1M context and still got 200tps. prefill remained above 10k. Unbelievable."
+The engram system works through a lookup mechanism: when the model needs specific knowledge, it queries the engram table (stored on SSD or RAM), retrieves relevant weights, and integrates them into the computation. This is conceptually similar to retrieval-augmented generation (RAG) but operates at the weight level rather than the context level.
 
-This is technically remarkable because attention mechanisms scale quadratically with context length. Achieving 200 tps at 1M context implies either a highly optimized attention implementation (likely a variant of FlashAttention or a novel sparse attention pattern) or that the MoE architecture naturally reduces the effective attention compute per token. The fact that this runs on a single consumer GPU (RTX 5090) rather than a datacenter cluster represents a step-change in accessibility.
+Community member banana_slurp_jug noted: "Engrams don't really count, since it can be streamed from SSD with negligible performance reduction." This suggests the engram lookup is highly optimized, with minimal latency impact.
 
-**Why This Matters Now**
+### Performance Implications
 
-The timing is significant for several reasons:
+The architecture enables remarkable efficiency:
 
-1. **The "VRAM desperates" have been waiting**: As the top comment noted, it's been "9 months since 3.6" — a long drought for local AI enthusiasts. Qwen4 delivers not just an incremental improvement but a generational leap in context length and efficiency.
+- **VRAM Requirements**: Users report running Qwen4-35B-A3B Q4 quantization with only 3.4 GB of VRAM when experts are in RAM, achieving 34 tok/s. With full model in VRAM, speeds reach 180+ tok/s on RTX 5070 Ti.
+- **Context Scaling**: The model supports 128K context with vision capabilities, with users reporting 111K actual context in overnight runs.
+- **Throughput**: Median decode of 180.2 t/s and prefill of 928.9 t/s on consumer hardware (RTX 5070 Ti).
 
-2. **The ecosystem is ready**: llama.cpp support merged before the model was even available. Unsloth had GGUF quants ready on day one. This level of preparation means the model is immediately usable by the community, not just announceable.
+### Why This Matters Now
 
-3. **It changes what's possible locally**: With 1M context and 200 tps on consumer hardware, use cases that were previously cloud-only — long document analysis, entire codebase understanding, extended conversation memory — become feasible on a local machine. This has significant implications for privacy, cost, and latency-sensitive applications.
+The engram architecture addresses the fundamental tension in local AI: users want large, capable models but have limited VRAM. By separating knowledge storage from active computation, Qwen4-35B-A3B achieves a new efficiency frontier.
 
-**Community Debate and Caveats**
+This has immediate practical implications:
 
-Not all reactions were positive. One commenter with experience using GLM 5.3 Flash as their main model reported: "There is absolutely concretely no way it's anywhere close to GLM 5.3 flash. This new qwen has been hallucinating all over my codebase. I'm scared to let it touch anything." This highlights an important caveat: benchmark performance doesn't always translate to real-world reliability, particularly for code generation tasks where hallucinations can be costly.
+1. **Democratization**: Users with 8-12 GB VRAM can now run a 35B-class model at usable speeds.
+2. **Cost Efficiency**: The architecture reduces the need for expensive high-VRAM GPUs.
+3. **Scalability**: The approach could theoretically scale to much larger models by expanding engram storage.
 
-Another commenter raised a philosophical point: "What matters most is that you can run this locally. Luna or not, it's not really relevant, as long as it's API only and can be changed / deprecated / priced out at any point with 0 control." This captures the core value proposition of the local AI movement — sovereignty over one's tools.
+### Community Debates and Concerns
 
-**Implications for the Ecosystem**
+The community has raised several technical concerns:
 
-The Qwen4 release sets a new baseline for what the community expects from open-weight models:
-- 1M context is now table stakes for flagship releases
-- Sparse MoE with ~10% active parameters is the expected efficiency profile
-- Day-one ecosystem support (llama.cpp, GGUF, transformers) is mandatory
-- Uncensored variants will appear within hours, regardless of safety training
+**Quantization Quality**: Finanzamt_Endgegner warned: "You are running nvfp4, i can nearly assure you the quant you use is dogshit, either it needs qat or very good quantization method." This highlights the sensitivity of the architecture to quantization.
 
-The DeepSeek policy shift, announced the same day, creates an interesting contrast: while Qwen (Alibaba) is pushing the boundaries of what's openly available, DeepSeek is signaling potential retrenchment. This divergence within the Chinese AI ecosystem will be worth watching closely.
+**Overthinking**: Multiple users report the model overthinks, with one benchmark showing 81% of output tokens were reasoning tokens. The "Looped Qwen4-35b uncensored(overthinking reduced)" post addresses this directly.
+
+**Hardware Compatibility**: The Hugging Face compatibility chart shows most quantizations don't fit in 24 GB VRAM, but community members note this doesn't account for engram offloading: "Huggingface's estimate doesn't account for engrams, offloading, etc."
+
+### Future Directions
+
+The engram architecture represents a potential paradigm shift in model design. If successful, it could lead to:
+
+- **Hybrid Models**: Combining dense parameters for reasoning with engram storage for knowledge.
+- **Dynamic Loading**: Models that load different engram sets for different tasks.
+- **Edge Deployment**: Capable models running on devices with limited memory.
+
+The community's rapid adoption and optimization of Qwen4-35B-A3B suggests this architecture will be widely copied and improved upon. As one user noted about the broader implications: "I think Engrams and Loops should be the next default with dated delta nets and GQA. That is really great advancements."
 
 ---
 
 ## 5. Community Highlights
 
-**r/LocalLLaMA** remains the epicenter of open-model activity, with today's feed almost entirely dominated by Qwen4-related posts. The community's focus is intensely practical: benchmarks, quantization, uncensoring, and deployment. The top comments reveal a community that is technically sophisticated, deeply engaged, and quick to both celebrate and critique. The Heretic/Weidmann memorial posts show a strong sense of community and respect for contributors.
+### r/LocalLLaMA: The Epicenter of Technical Innovation
 
-**r/singularity** continues its dual identity as both a serious AI discussion forum and a meme/shitpost hub. Today's top posts include the GTA 6 port development (serious) and Amazon passing xAI (industry analysis), but the weekly and monthly charts are dominated by humor and cultural commentary. This community serves as the "front page" of AI enthusiasm, where technical developments are translated into broader cultural narratives.
+r/LocalLLaMA dominates today's technical discussions, with 8 of the top 15 trending posts. The community is intensely focused on:
 
-**r/LocalLLM** is emerging as a distinct community from r/LocalLLaMA, with a focus on the practical deployment and use of local models rather than development. Today's top posts include Qwen4 release news and a discussion about AI regulation ("Rare politician W"). The Artificial Analysis ranking post (Qwen4-35B-A3B between much larger models) shows this community values independent benchmarking.
+- **Qwen4 Optimization**: Multiple posts on quantization, VRAM requirements, and performance tuning
+- **Hardware Benchmarks**: Detailed comparisons across RTX 3090, 4090, 5070 Ti, and V100
+- **Model Modifications**: Abliteration, looping, and uncensoring efforts
 
-**r/AI_Agents** is focused on the practical challenges of building with AI agents. Today's top post — "i stopped using AI for 7 days. didn't expect this" — suggests a community grappling with the real-world integration challenges of agentic AI. The discussion about build vs. buy for customer support agents and tools for coordinating multiple agents reveals a community in the "implementation trough" after the initial hype.
+The community's sophistication is evident in discussions about engram offloading, quantization quality (KL divergence metrics), and architectural tradeoffs. As one user noted about the overnight coding run: "Getting 180 t/s is great, but getting those tokens to actually do useful work seems to be the much harder problem."
 
-**r/LLMDevs** is dealing with the nitty-gritty of production LLM systems: prompt injection via uploaded files, flaky confirmation emails, and building local JARVIS-like assistants. This is the "ops" layer of the AI stack, where the challenges are less about model capabilities and more about reliability, security, and integration.
+### r/singularity: News, Controversy, and Speculation
 
-**r/MachineLearning** is notably quiet today, with only one research post in the top 3 — "Train the context, not the weights: optimizing only an agent's context." This suggests a community that is either between conference cycles or increasingly focused on the theoretical foundations rather than the day-to-day model releases.
+r/singularity remains the hub for AI news and industry drama:
 
-**Cross-Cutting Themes:**
-- **The Qwen4 release** appears across r/LocalLLaMA, r/LocalLLM, and r/singularity, demonstrating its broad impact.
-- **The Heretic/Weidmann story** appears in both r/LocalLLaMA and r/LocalLLM, showing cross-community recognition of a significant contributor.
-- **AI safety and governance** appears in r/LocalLLaMA (DeepSeek policy), r/singularity (Cloudflare joint statement), and r/LocalLLM (politician discussion), indicating growing community awareness of regulatory pressures.
-- **The tension between open and closed AI** is a unifying thread across all communities, from the practical (can I run this locally?) to the philosophical (should frontier models be openly available?).
+- **P=BQP Controversy**: The OpenAI breakthrough claim and denial generated intense discussion
+- **Anthropic's Theoretical Advances**: The "compute wall" discussion connects to ongoing interest in fundamental AI research
+- **Fujitsu Coverage**: The PHOTON release received attention, though overshadowed by Qwen4
 
-The smaller communities (r/AI_Agents, r/LLMDevs, r/MachineLearning) provide valuable ground-level perspective on the challenges of actually building with AI, while the larger communities (r/LocalLLaMA, r/singularity) drive the narrative around new releases and industry developments. Together, they paint a picture of a community that is simultaneously celebrating unprecedented access to powerful AI tools and bracing for potential restrictions on that access.
+The community's reaction to the P=BQP rumor reveals both excitement about potential breakthroughs and skepticism about unverified claims.
+
+### r/LocalLLM: Practical Implementation Focus
+
+r/LocalLLM features more practical discussions:
+
+- **Qwen4 Benchmarks**: Detailed performance comparisons across quantizations
+- **Hardware Questions**: "I think we're getting closer to a point where Local AI will..."
+- **Model Comparisons**: Qwen4 vs. Qwen3.8 Flash vs. DeepSeek variants
+
+### Smaller Communities: Specialized Discussions
+
+**r/AI_Agents**: Focused on practical agent deployment, with discussions about spend kill switches and research topics. The community is smaller but highly focused on production concerns.
+
+**r/LLMDevs**: Technical discussions about extraction failures and scraping reliability—the unglamorous but essential work of production LLM systems.
+
+**r/MachineLearning**: A poignant post about a final-year ML PhD with 5 first-author A* papers but no industry interest highlights the disconnect between academic achievement and industry hiring.
+
+**r/datascience**: Discussions about the DS/ML job market and expanding role requirements reflect broader industry trends.
+
+### Cross-Cutting Themes
+
+**Efficiency Obsession**: Across all communities, the focus is on doing more with less—less VRAM, less compute, less cost.
+
+**Open Weights Momentum**: The success of Qwen4 and other open models continues to validate the open-weights approach.
+
+**Hardware Constraints**: The community is acutely aware of hardware limitations and actively works to overcome them through software optimization.
+
+**Practical vs. Theoretical**: There's a healthy tension between communities focused on practical implementation (r/LocalLLaMA) and those interested in fundamental research (r/singularity).
+
+---
+
+*Report generated December 5, 2026. Data reflects Reddit activity from the preceding 24 hours, with weekly and monthly comparisons based on aggregated post metrics.*
