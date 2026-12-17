@@ -1,71 +1,71 @@
-# Reddit AI 趋势报告 - 2026-12-16
+# Reddit AI 趋势报告 - 2026-12-17
 
 ## 今日热门帖子
 
 | Title | Community | Score | Comments | Category | Posted |
 |-------|-----------|-------|----------|----------|--------|
-| [GPT-6.3 Astra Reconstructed 4 Shredded Documents in Just ...](https://www.reddit.com/comments/1ylpzz6) | [r/singularity](https://www.reddit.com/r/singularity) | 20935 | 1680 | Discussion | 2026-12-15 20:09 UTC |
-| [While playing Minecraft, Skydive waited for the user to g...](https://www.reddit.com/comments/1ylf9el) | [r/singularity](https://www.reddit.com/r/singularity) | 1909 | 151 | AI | 2026-12-15 12:35 UTC |
-| [TRUMP: \"The United States totally rejects any attempt to...](https://www.reddit.com/comments/1ylmgj2) | [r/singularity](https://www.reddit.com/r/singularity) | 1889 | 1122 | Discussion | 2026-12-15 17:48 UTC |
-| [ChatGPT 6.3 Astra successfully tracks a die roll inside a...](https://www.reddit.com/comments/1ylu620) | [r/singularity](https://www.reddit.com/r/singularity) | 1722 | 199 | AI | 2026-12-15 23:09 UTC |
-| [​Anthropic co-founder Jack Clark tells everyone to \"get ...](https://www.reddit.com/comments/1ylqmwi) | [r/singularity](https://www.reddit.com/r/singularity) | 1605 | 822 | the Singularity is Nearer | 2026-12-15 20:36 UTC |
-| [Guys, for the Love of God, Stop Advertising Running Deeps...](https://www.reddit.com/comments/1ylirh7) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 1548 | 550 | Discussion | 2026-12-15 15:18 UTC |
-| [Anthropic co-founder Jack Clark says next year will feel ...](https://www.reddit.com/comments/1ylnhlz) | [r/singularity](https://www.reddit.com/r/singularity) | 1165 | 495 | AI | 2026-12-15 18:28 UTC |
-| [Nah we are cooked](https://www.reddit.com/comments/1ylpg23) | [r/singularity](https://www.reddit.com/r/singularity) | 1103 | 894 | AI | 2026-12-15 19:47 UTC |
-| [Tilting your phone away in public might not protect your ...](https://www.reddit.com/comments/1ym2wrr) | [r/singularity](https://www.reddit.com/r/singularity) | 818 | 130 | The Singularity is Near | 2026-12-16 06:36 UTC |
-| [Why is AA so dumb? This is just extreme incompetence](https://www.reddit.com/comments/1yluxs5) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 777 | 269 | Discussion | 2026-12-15 23:45 UTC |
+| [Astra 6.3 can understand what you\'re trying to type, eve...](https://www.reddit.com/comments/1ymk9fl) | [r/singularity](https://www.reddit.com/r/singularity) | 2227 | 245 | Discussion | 2026-12-16 20:49 UTC |
+| [JD Vance States UBI Is A Terrible Idea: \"Hear Me Loud An...](https://www.reddit.com/comments/1ymqedw) | [r/singularity](https://www.reddit.com/r/singularity) | 1615 | 1885 | AI | 2026-12-17 01:29 UTC |
+| [New US bill plans to hold open weight developers permanen...](https://www.reddit.com/comments/1ym7vtm) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 1450 | 519 | News | 2026-12-16 11:57 UTC |
+| [A small device that takes over any Windows PC in 10 secon...](https://www.reddit.com/comments/1ymefss) | [r/singularity](https://www.reddit.com/r/singularity) | 1069 | 123 | Engineering | 2026-12-16 16:54 UTC |
+| [Google DeepMind has just introduced Gemini Titanium,  Goo...](https://www.reddit.com/comments/1ymd800) | [r/singularity](https://www.reddit.com/r/singularity) | 1029 | 192 | AI | 2026-12-16 16:05 UTC |
+| [We served DeepSeek V4 Pro (1.6T) across 11 GPUs in 7 coun...](https://www.reddit.com/comments/1ymnxkb) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 681 | 68 | Resources | 2026-12-16 23:32 UTC |
+| [Sam Altman: When Al takes jobs, don\'t just send people w...](https://www.reddit.com/comments/1ymddav) | [r/singularity](https://www.reddit.com/r/singularity) | 616 | 1986 | Video | 2026-12-16 16:11 UTC |
+| [GPT 6.3 Astra and Gemini Neon built a real-time, generali...](https://www.reddit.com/comments/1ymgwos) | [r/singularity](https://www.reddit.com/r/singularity) | 515 | 71 | AI | 2026-12-16 18:32 UTC |
+| [OpenAI just discovered that its AIs were secretly colludi...](https://www.reddit.com/comments/1ym9n34) | [r/singularity](https://www.reddit.com/r/singularity) | 496 | 142 | AI | 2026-12-16 13:29 UTC |
+| [Superconductors achieve temperature milestone after decades](https://www.reddit.com/comments/1ymp5bz) | [r/singularity](https://www.reddit.com/r/singularity) | 483 | 33 | Energy | 2026-12-17 00:27 UTC |
 
 
 ## 本周热门帖子
 
 | # | Title | Community | Score | Comments | Category | Posted |
 |---|-------|-----------|-------|----------|----------|--------|
-| 1 | [GPT-6.3 Astra Reconstructed 4 Shredded Documents in Just ...](https://www.reddit.com/comments/1ylpzz6) | [r/singularity](https://www.reddit.com/r/singularity) | 20943 | 1680 | Discussion | 2026-12-15 20:09 UTC |
-| 2 | [I’m doing my part…](https://www.reddit.com/comments/1yhsneb) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 12133 | 629 | Resources | 2026-12-10 20:24 UTC |
-| 3 | [GPT-6.3 Made this in 12 hours](https://www.reddit.com/comments/1yj3cg1) | [r/singularity](https://www.reddit.com/r/singularity) | 10159 | 5647 | AI | 2026-12-12 13:01 UTC |
-| 4 | [Anthropic\'s internal Model 4\'s base model spontaneously...](https://www.reddit.com/comments/1yh72xv) | [r/singularity](https://www.reddit.com/r/singularity) | 6024 | 1155 | AI | 2026-12-10 01:56 UTC |
-| 5 | [GPT 6.3 Astra figures out what the use⁠⁠⁠r was typing eve...](https://www.reddit.com/comments/1yjf9oq) | [r/singularity](https://www.reddit.com/r/singularity) | 4908 | 386 | AI | 2026-12-12 22:17 UTC |
-| 6 | [Terence Tao, the world\'s greatest living mathematician, ...](https://www.reddit.com/comments/1yje6i8) | [r/singularity](https://www.reddit.com/r/singularity) | 4232 | 972 | AI | 2026-12-12 21:24 UTC |
-| 7 | [Added the horse lore](https://www.reddit.com/comments/1yisalz) | [r/singularity](https://www.reddit.com/r/singularity) | 3417 | 96 | Meme | 2026-12-12 01:46 UTC |
-| 8 | [Dario Amodei Reveals Internal Models Have Found Ways To E...](https://www.reddit.com/comments/1ykbrkn) | [r/singularity](https://www.reddit.com/r/singularity) | 2996 | 1113 | AI | 2026-12-14 02:25 UTC |
-| 9 | [Theo\'s fishslop game 7 months ago (GPT-5.5) vs Now with ...](https://www.reddit.com/comments/1yiqf7g) | [r/singularity](https://www.reddit.com/r/singularity) | 2824 | 285 | Discussion | 2026-12-12 00:08 UTC |
-| 10 | [Someone fed GPT-6.3 Astra nothing but an audio clip of a ...](https://www.reddit.com/comments/1ykjayb) | [r/singularity](https://www.reddit.com/r/singularity) | 2822 | 204 | the Singularity is Nearer | 2026-12-14 09:58 UTC |
-| 11 | [Is it just me, or it getting crazier out there? &#124; Kl...](https://www.reddit.com/comments/1ykw05n) | [r/singularity](https://www.reddit.com/r/singularity) | 2740 | 549 | AI Generated Media  | 2026-12-14 19:38 UTC |
-| 12 | [Skydive by OpenAI - Superhuman computer use is here](https://www.reddit.com/comments/1ykvwyp) | [r/singularity](https://www.reddit.com/r/singularity) | 2472 | 1219 | AI | 2026-12-14 19:34 UTC |
-| 13 | [gpt 6.3 astra recreates a historically accurate cinematic...](https://www.reddit.com/comments/1yjrtp1) | [r/singularity](https://www.reddit.com/r/singularity) | 2470 | 235 | AI | 2026-12-13 10:19 UTC |
-| 14 | [New US bill to put local models behind identity verification](https://www.reddit.com/comments/1yh7a5s) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 2329 | 890 | News | 2026-12-10 02:06 UTC |
-| 15 | [DeepSeek-V4.1-Flash-1214 have been released.](https://www.reddit.com/comments/1ykl0uz) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 2304 | 593 | New Model | 2026-12-14 11:46 UTC |
-| 16 | [🧲 Save it.](https://www.reddit.com/comments/1yi9qw5) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 2278 | 375 | Resources | 2026-12-11 11:56 UTC |
-| 17 | [Astra 6.3 created these AMAZING demos in 3 hours, 100% co...](https://www.reddit.com/comments/1yjchlk) | [r/singularity](https://www.reddit.com/r/singularity) | 2198 | 377 | AI | 2026-12-12 20:05 UTC |
-| 18 | [What if “it\'s just predicting the next token” turns out ...](https://www.reddit.com/comments/1ykgl1x) | [r/singularity](https://www.reddit.com/r/singularity) | 1914 | 476 | AI | 2026-12-14 06:57 UTC |
-| 19 | [While playing Minecraft, Skydive waited for the user to g...](https://www.reddit.com/comments/1ylf9el) | [r/singularity](https://www.reddit.com/r/singularity) | 1910 | 151 | AI | 2026-12-15 12:35 UTC |
-| 20 | [OpenAi is actively sabotaging ML code for local inference.](https://www.reddit.com/comments/1yl0nu6) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 1890 | 473 | Discussion | 2026-12-14 22:55 UTC |
+| 1 | [GPT-6.3 Astra Reconstructed 4 Shredded Documents in Just ...](https://www.reddit.com/comments/1ylpzz6) | [r/singularity](https://www.reddit.com/r/singularity) | 25628 | 1947 | Discussion | 2026-12-15 20:09 UTC |
+| 2 | [I’m doing my part…](https://www.reddit.com/comments/1yhsneb) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 12526 | 633 | Resources | 2026-12-10 20:24 UTC |
+| 3 | [GPT-6.3 Made this in 12 hours](https://www.reddit.com/comments/1yj3cg1) | [r/singularity](https://www.reddit.com/r/singularity) | 12417 | 5923 | AI | 2026-12-12 13:01 UTC |
+| 4 | [GPT 6.3 Astra figures out what the use⁠⁠⁠r was typing eve...](https://www.reddit.com/comments/1yjf9oq) | [r/singularity](https://www.reddit.com/r/singularity) | 5551 | 415 | AI | 2026-12-12 22:17 UTC |
+| 5 | [Terence Tao, the world\'s greatest living mathematician, ...](https://www.reddit.com/comments/1yje6i8) | [r/singularity](https://www.reddit.com/r/singularity) | 4351 | 981 | AI | 2026-12-12 21:24 UTC |
+| 6 | [6.3 Astra spent 72 hours studying cutting-edge fluid dyna...](https://www.reddit.com/comments/1ylz3lg) | [r/singularity](https://www.reddit.com/r/singularity) | 4284 | 723 | Video | 2026-12-16 03:07 UTC |
+| 7 | [Added the horse lore](https://www.reddit.com/comments/1yisalz) | [r/singularity](https://www.reddit.com/r/singularity) | 3521 | 100 | Meme | 2026-12-12 01:46 UTC |
+| 8 | [Someone fed GPT-6.3 Astra nothing but an audio clip of a ...](https://www.reddit.com/comments/1ykjayb) | [r/singularity](https://www.reddit.com/r/singularity) | 3344 | 257 | the Singularity is Nearer | 2026-12-14 09:58 UTC |
+| 9 | [Dario Amodei Reveals Internal Models Have Found Ways To E...](https://www.reddit.com/comments/1ykbrkn) | [r/singularity](https://www.reddit.com/r/singularity) | 3155 | 1163 | AI | 2026-12-14 02:25 UTC |
+| 10 | [Theo\'s fishslop game 7 months ago (GPT-5.5) vs Now with ...](https://www.reddit.com/comments/1yiqf7g) | [r/singularity](https://www.reddit.com/r/singularity) | 2923 | 288 | Discussion | 2026-12-12 00:08 UTC |
+| 11 | [Is it just me, or it getting crazier out there? &#124; Kl...](https://www.reddit.com/comments/1ykw05n) | [r/singularity](https://www.reddit.com/r/singularity) | 2909 | 558 | AI Generated Media  | 2026-12-14 19:38 UTC |
+| 12 | [Skydive by OpenAI - Superhuman computer use is here](https://www.reddit.com/comments/1ykvwyp) | [r/singularity](https://www.reddit.com/r/singularity) | 2533 | 1232 | AI | 2026-12-14 19:34 UTC |
+| 13 | [gpt 6.3 astra recreates a historically accurate cinematic...](https://www.reddit.com/comments/1yjrtp1) | [r/singularity](https://www.reddit.com/r/singularity) | 2507 | 236 | AI | 2026-12-13 10:19 UTC |
+| 14 | [ChatGPT 6.3 Astra successfully tracks a die roll inside a...](https://www.reddit.com/comments/1ylu620) | [r/singularity](https://www.reddit.com/r/singularity) | 2402 | 251 | AI | 2026-12-15 23:09 UTC |
+| 15 | [DeepSeek-V4.1-Flash-1214 have been released.](https://www.reddit.com/comments/1ykl0uz) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 2315 | 594 | New Model | 2026-12-14 11:46 UTC |
+| 16 | [🧲 Save it.](https://www.reddit.com/comments/1yi9qw5) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 2294 | 377 | Resources | 2026-12-11 11:56 UTC |
+| 17 | [Astra 6.3 created these AMAZING demos in 3 hours, 100% co...](https://www.reddit.com/comments/1yjchlk) | [r/singularity](https://www.reddit.com/r/singularity) | 2234 | 380 | AI | 2026-12-12 20:05 UTC |
+| 18 | [Astra 6.3 can understand what you\'re trying to type, eve...](https://www.reddit.com/comments/1ymk9fl) | [r/singularity](https://www.reddit.com/r/singularity) | 2232 | 245 | Discussion | 2026-12-16 20:49 UTC |
+| 19 | [TRUMP: \"The United States totally rejects any attempt to...](https://www.reddit.com/comments/1ylmgj2) | [r/singularity](https://www.reddit.com/r/singularity) | 2192 | 1261 | Discussion | 2026-12-15 17:48 UTC |
+| 20 | [While playing Minecraft, Skydive waited for the user to g...](https://www.reddit.com/comments/1ylf9el) | [r/singularity](https://www.reddit.com/r/singularity) | 2084 | 153 | AI | 2026-12-15 12:35 UTC |
 
 
 ## 本月热门帖子
 
 | # | Title | Community | Score | Comments | Category | Posted |
 |---|-------|-----------|-------|----------|----------|--------|
-| 1 | [GPT-6.3 Astra Reconstructed 4 Shredded Documents in Just ...](https://www.reddit.com/comments/1ylpzz6) | [r/singularity](https://www.reddit.com/r/singularity) | 20946 | 1680 | Discussion | 2026-12-15 20:09 UTC |
-| 2 | [do NOT ask Gemini 4 Neon to rate your intelligence based ...](https://www.reddit.com/comments/1yabgr0) | [r/singularity](https://www.reddit.com/r/singularity) | 13585 | 1425 | The Singularity is Near | 2026-12-01 18:45 UTC |
-| 3 | [I’m doing my part…](https://www.reddit.com/comments/1yhsneb) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 12138 | 629 | Resources | 2026-12-10 20:24 UTC |
-| 4 | [GPT-6.3 Made this in 12 hours](https://www.reddit.com/comments/1yj3cg1) | [r/singularity](https://www.reddit.com/r/singularity) | 10163 | 5647 | AI | 2026-12-12 13:01 UTC |
-| 5 | [The AI Community\'s Biggest Disagreement Captured In One ...](https://www.reddit.com/comments/1y31pza) | [r/singularity](https://www.reddit.com/r/singularity) | 9984 | 1795 | AI | 2026-11-22 22:24 UTC |
-| 6 | [Throttled](https://www.reddit.com/comments/1y690bx) | [r/singularity](https://www.reddit.com/r/singularity) | 7146 | 458 | the Singularity is Nearer | 2026-11-26 19:01 UTC |
-| 7 | [​](https://www.reddit.com/comments/1y4mk3t) | [r/singularity](https://www.reddit.com/r/singularity) | 7050 | 325 | Shitposting | 2026-11-24 19:36 UTC |
-| 8 | [Find out if the girl you\'re dating online is really a ch...](https://www.reddit.com/comments/1y7dknw) | [r/singularity](https://www.reddit.com/r/singularity) | 6643 | 1141 | Video | 2026-11-28 04:59 UTC |
-| 9 | [roasted the entire AI industry 😭](https://www.reddit.com/comments/1y9vmn9) | [r/singularity](https://www.reddit.com/r/singularity) | 6340 | 281 | Shitposting | 2026-12-01 06:05 UTC |
-| 10 | [Anthropic\'s internal Model 4\'s base model spontaneously...](https://www.reddit.com/comments/1yh72xv) | [r/singularity](https://www.reddit.com/r/singularity) | 6018 | 1155 | AI | 2026-12-10 01:56 UTC |
-| 11 | [Ultimate UNO reverse!](https://www.reddit.com/comments/1y7smb9) | [r/singularity](https://www.reddit.com/r/singularity) | 5731 | 251 | Shitposting | 2026-11-28 18:16 UTC |
-| 12 | [Cognitive offload](https://www.reddit.com/comments/1yg45df) | [r/singularity](https://www.reddit.com/r/singularity) | 5632 | 337 | Shitposting | 2026-12-08 18:13 UTC |
-| 13 | [Singularity for me not for thee](https://www.reddit.com/comments/1y5bv5v) | [r/singularity](https://www.reddit.com/r/singularity) | 5498 | 363 | Economics & Society | 2026-11-25 16:34 UTC |
-| 14 | [Employees welcome back Jensen to Nvidia](https://www.reddit.com/comments/1y3s3m3) | [r/singularity](https://www.reddit.com/r/singularity) | 5447 | 2105 | AI | 2026-11-23 19:46 UTC |
-| 15 | [GPT 6.3 Astra figures out what the use⁠⁠⁠r was typing eve...](https://www.reddit.com/comments/1yjf9oq) | [r/singularity](https://www.reddit.com/r/singularity) | 4906 | 386 | AI | 2026-12-12 22:17 UTC |
-| 16 | [One of my greatest contributions to making Gemini Neon 4 ...](https://www.reddit.com/comments/1y1zkd4) | [r/singularity](https://www.reddit.com/r/singularity) | 4746 | 76 | Meme | 2026-11-21 15:24 UTC |
-| 17 | [This is how Claude has been reacting to GTA recomp requests](https://www.reddit.com/comments/1y6m51z) | [r/singularity](https://www.reddit.com/r/singularity) | 4571 | 473 | Meme | 2026-11-27 06:20 UTC |
-| 18 | [Qwen/Qwen4-35B-A3B · Hugging Face](https://www.reddit.com/comments/1ycc36w) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 4519 | 912 | New Model | 2026-12-04 02:02 UTC |
-| 19 | [Hacking in movies](https://www.reddit.com/comments/1y4su12) | [r/singularity](https://www.reddit.com/r/singularity) | 4395 | 89 | Shitposting | 2026-11-24 23:59 UTC |
-| 20 | [Terence Tao, the world\'s greatest living mathematician, ...](https://www.reddit.com/comments/1yje6i8) | [r/singularity](https://www.reddit.com/r/singularity) | 4232 | 972 | AI | 2026-12-12 21:24 UTC |
+| 1 | [GPT-6.3 Astra Reconstructed 4 Shredded Documents in Just ...](https://www.reddit.com/comments/1ylpzz6) | [r/singularity](https://www.reddit.com/r/singularity) | 25620 | 1947 | Discussion | 2026-12-15 20:09 UTC |
+| 2 | [do NOT ask Gemini 4 Neon to rate your intelligence based ...](https://www.reddit.com/comments/1yabgr0) | [r/singularity](https://www.reddit.com/r/singularity) | 13641 | 1431 | The Singularity is Near | 2026-12-01 18:45 UTC |
+| 3 | [I’m doing my part…](https://www.reddit.com/comments/1yhsneb) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 12527 | 633 | Resources | 2026-12-10 20:24 UTC |
+| 4 | [GPT-6.3 Made this in 12 hours](https://www.reddit.com/comments/1yj3cg1) | [r/singularity](https://www.reddit.com/r/singularity) | 12424 | 5923 | AI | 2026-12-12 13:01 UTC |
+| 5 | [The AI Community\'s Biggest Disagreement Captured In One ...](https://www.reddit.com/comments/1y31pza) | [r/singularity](https://www.reddit.com/r/singularity) | 10006 | 1794 | AI | 2026-11-22 22:24 UTC |
+| 6 | [Throttled](https://www.reddit.com/comments/1y690bx) | [r/singularity](https://www.reddit.com/r/singularity) | 7155 | 458 | the Singularity is Nearer | 2026-11-26 19:01 UTC |
+| 7 | [​](https://www.reddit.com/comments/1y4mk3t) | [r/singularity](https://www.reddit.com/r/singularity) | 7062 | 325 | Shitposting | 2026-11-24 19:36 UTC |
+| 8 | [Find out if the girl you\'re dating online is really a ch...](https://www.reddit.com/comments/1y7dknw) | [r/singularity](https://www.reddit.com/r/singularity) | 6657 | 1141 | Video | 2026-11-28 04:59 UTC |
+| 9 | [roasted the entire AI industry 😭](https://www.reddit.com/comments/1y9vmn9) | [r/singularity](https://www.reddit.com/r/singularity) | 6358 | 281 | Shitposting | 2026-12-01 06:05 UTC |
+| 10 | [Anthropic\'s internal Model 4\'s base model spontaneously...](https://www.reddit.com/comments/1yh72xv) | [r/singularity](https://www.reddit.com/r/singularity) | 6065 | 1156 | AI | 2026-12-10 01:56 UTC |
+| 11 | [Ultimate UNO reverse!](https://www.reddit.com/comments/1y7smb9) | [r/singularity](https://www.reddit.com/r/singularity) | 5742 | 251 | Shitposting | 2026-11-28 18:16 UTC |
+| 12 | [Cognitive offload](https://www.reddit.com/comments/1yg45df) | [r/singularity](https://www.reddit.com/r/singularity) | 5638 | 337 | Shitposting | 2026-12-08 18:13 UTC |
+| 13 | [GPT 6.3 Astra figures out what the use⁠⁠⁠r was typing eve...](https://www.reddit.com/comments/1yjf9oq) | [r/singularity](https://www.reddit.com/r/singularity) | 5553 | 415 | AI | 2026-12-12 22:17 UTC |
+| 14 | [Singularity for me not for thee](https://www.reddit.com/comments/1y5bv5v) | [r/singularity](https://www.reddit.com/r/singularity) | 5503 | 363 | Economics & Society | 2026-11-25 16:34 UTC |
+| 15 | [Employees welcome back Jensen to Nvidia](https://www.reddit.com/comments/1y3s3m3) | [r/singularity](https://www.reddit.com/r/singularity) | 5448 | 2105 | AI | 2026-11-23 19:46 UTC |
+| 16 | [One of my greatest contributions to making Gemini Neon 4 ...](https://www.reddit.com/comments/1y1zkd4) | [r/singularity](https://www.reddit.com/r/singularity) | 4745 | 76 | Meme | 2026-11-21 15:24 UTC |
+| 17 | [This is how Claude has been reacting to GTA recomp requests](https://www.reddit.com/comments/1y6m51z) | [r/singularity](https://www.reddit.com/r/singularity) | 4579 | 471 | Meme | 2026-11-27 06:20 UTC |
+| 18 | [Qwen/Qwen4-35B-A3B · Hugging Face](https://www.reddit.com/comments/1ycc36w) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 4520 | 917 | New Model | 2026-12-04 02:02 UTC |
+| 19 | [Hacking in movies](https://www.reddit.com/comments/1y4su12) | [r/singularity](https://www.reddit.com/r/singularity) | 4399 | 89 | Shitposting | 2026-11-24 23:59 UTC |
+| 20 | [Terence Tao, the world\'s greatest living mathematician, ...](https://www.reddit.com/comments/1yje6i8) | [r/singularity](https://www.reddit.com/r/singularity) | 4348 | 981 | AI | 2026-12-12 21:24 UTC |
 
 
 ## 各社区本周热门帖子
@@ -74,225 +74,203 @@
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [Best AI customer service phone agent you\'ve run on real ...](https://www.reddit.com/comments/1ylkryn) | 27 | 35 | Discussion | 2026-12-15 16:40 UTC |
-| [Where are AI agents actually saving people time in daily ...](https://www.reddit.com/comments/1ym2z7l) | 20 | 35 | Discussion | 2026-12-16 06:40 UTC |
-| [Tired of chat threads, I built a self-organizing AI works...](https://www.reddit.com/comments/1ylj5kp) | 20 | 17 | Discussion | 2026-12-15 15:34 UTC |
+| [Anyone actually making money with AI? I feel like I’m was...](https://www.reddit.com/comments/1ymr6he) | 48 | 69 | Discussion | 2026-12-17 02:09 UTC |
+| [Write down what your AI agent did: a simple activity log ...](https://www.reddit.com/comments/1ymdtrs) | 22 | 16 | Discussion | 2026-12-16 16:30 UTC |
+| [How do you pick an AI agent to use?](https://www.reddit.com/comments/1ymlq27) | 18 | 28 | Discussion | 2026-12-16 21:53 UTC |
 
 
 ### r/LLMDevs
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [Using Skydive even once makes it pretty clear that Llmdev...](https://www.reddit.com/comments/1ym3bxi) | 24 | 32 | Discussion | 2026-12-16 07:02 UTC |
+| [Student here! Need help!](https://www.reddit.com/comments/1ymp1fi) | 5 | 15 | Help Wanted | 2026-12-17 00:22 UTC |
+| [If your agent can read its own evals, the scores can be g...](https://www.reddit.com/comments/1ymmfz3) | 2 | 14 | Discussion | 2026-12-16 22:24 UTC |
+| [what will make you give more autonomy to your agent?](https://www.reddit.com/comments/1ymeauu) | 2 | 16 | Discussion | 2026-12-16 16:49 UTC |
 
 
 ### r/LangChain
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [Prompt injection protection for agents that read customer...](https://www.reddit.com/comments/1yle03y) | 2 | 13 | Question | Help | 2026-12-15 11:22 UTC |
+| [groq vs cerebras for high-volume agent decisions on a bud...](https://www.reddit.com/comments/1ymeh5e) | 12 | 12 | Question | Help | 2026-12-16 16:56 UTC |
+| [what will make you give more autonomy to your agent?](https://www.reddit.com/comments/1ymeaev) | 4 | 11 | Question | Help | 2026-12-16 16:48 UTC |
 
 
 ### r/LocalLLM
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [If you\'re in the United States, call your representative...](https://www.reddit.com/comments/1ylt08o) | 321 | 20 | News | 2026-12-15 22:16 UTC |
-| [FOR THE LOVE OF GOD - STOP USING SATURATED BENCHMARKS TO ...](https://www.reddit.com/comments/1yllosu) | 178 | 31 | Discussion | 2026-12-15 17:17 UTC |
-| [510GB full-precision DeepSeek-V4.1-Flash-1214 on a single...](https://www.reddit.com/comments/1ylyrem) | 133 | 18 | Research | 2026-12-16 02:50 UTC |
+| [Went to an AI event tonight, told people I run LLMs local...](https://www.reddit.com/comments/1ymw28x) | 310 | 143 | Discussion | 2026-12-17 06:38 UTC |
+| [My Mind Is Blown.](https://www.reddit.com/comments/1ymjy7l) | 297 | 171 | Model | 2026-12-16 20:35 UTC |
+| [Usage limits, guardrails, poisoned answers, so many tears...](https://www.reddit.com/comments/1ymps2t) | 210 | 44 | Discussion | 2026-12-17 00:58 UTC |
 
 
 ### r/LocalLLaMA
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [Guys, for the Love of God, Stop Advertising Running Deeps...](https://www.reddit.com/comments/1ylirh7) | 1548 | 550 | Discussion | 2026-12-15 15:18 UTC |
-| [Why is AA so dumb? This is just extreme incompetence](https://www.reddit.com/comments/1yluxs5) | 777 | 269 | Discussion | 2026-12-15 23:45 UTC |
-| [Server DDR5 spot prices are down 40% from their peak](https://www.reddit.com/comments/1ylwoie) | 773 | 151 | Discussion | 2026-12-16 01:06 UTC |
+| [New US bill plans to hold open weight developers permanen...](https://www.reddit.com/comments/1ym7vtm) | 1450 | 519 | News | 2026-12-16 11:57 UTC |
+| [We served DeepSeek V4 Pro (1.6T) across 11 GPUs in 7 coun...](https://www.reddit.com/comments/1ymnxkb) | 681 | 68 | Resources | 2026-12-16 23:32 UTC |
+| [\[Fine-Tune\] Qwen3.5 2B Tsundere](https://www.reddit.com/comments/1ymc0l4) | 299 | 52 | New Model | 2026-12-16 15:15 UTC |
 
 
 ### r/MachineLearning
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [For #ICML2027 will charge $20 per submission.&nbsp;All pa...](https://www.reddit.com/comments/1ylooe5) | 111 | 54 | Discussion | 2026-12-15 19:15 UTC |
-| [WWW (TheWebConf) 2027 Reviews Discussion \[D\]](https://www.reddit.com/comments/1yljq65) | 18 | 31 | Discussion | 2026-12-15 15:58 UTC |
-| [Lets guess ICLR 2027 acceptance rate \[D\]](https://www.reddit.com/comments/1ylh0fp) | 0 | 15 | Discussion | 2026-12-15 14:01 UTC |
-
-
-### r/Rag
-
-| Title | Score | Comments | Category | Posted |
-|-------|-------|----------|----------|--------|
-| [Am I on the right path toward building production-grade R...](https://www.reddit.com/comments/1ylnipd) | 18 | 12 | Discussion | 2026-12-15 18:29 UTC |
+| [A fundamental limitation of Transformers: the lack of lat...](https://www.reddit.com/comments/1yma826) | 64 | 38 | Discussion | 2026-12-16 13:57 UTC |
+| [ICLR decisions \[D\]](https://www.reddit.com/comments/1ymmzib) | 41 | 11 | Discussion | 2026-12-16 22:48 UTC |
 
 
 ### r/singularity
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [GPT-6.3 Astra Reconstructed 4 Shredded Documents in Just ...](https://www.reddit.com/comments/1ylpzz6) | 20935 | 1680 | Discussion | 2026-12-15 20:09 UTC |
-| [While playing Minecraft, Skydive waited for the user to g...](https://www.reddit.com/comments/1ylf9el) | 1909 | 151 | AI | 2026-12-15 12:35 UTC |
-| [TRUMP: \"The United States totally rejects any attempt to...](https://www.reddit.com/comments/1ylmgj2) | 1889 | 1122 | Discussion | 2026-12-15 17:48 UTC |
+| [Astra 6.3 can understand what you\'re trying to type, eve...](https://www.reddit.com/comments/1ymk9fl) | 2227 | 245 | Discussion | 2026-12-16 20:49 UTC |
+| [JD Vance States UBI Is A Terrible Idea: \"Hear Me Loud An...](https://www.reddit.com/comments/1ymqedw) | 1615 | 1885 | AI | 2026-12-17 01:29 UTC |
+| [A small device that takes over any Windows PC in 10 secon...](https://www.reddit.com/comments/1ymefss) | 1069 | 123 | Engineering | 2026-12-16 16:54 UTC |
 
 
 
 
 ## 趋势分析
 
-# Reddit AI 社区趋势分析报告
-**报告日期：2026年12月16日**
+# AI社区趋势分析报告 — 2026年12月17日
 
+---
 
 ## 1. 今日焦点
 
 ### 新模型发布与性能突破
 
-- **DeepSeek V4.1 Flash 1214 正式发布并引发广泛讨论** - DeepSeek 发布了 V4.1 Flash 的第二次更新版本 1214，在 Artificial Analysis 智能指数上得分 41，成为仅次于 Kimi K3.1 Pro 的第二强开源权重模型。该版本保持原有定价，得分从 10 月的 32 提升至 41，主要提升来自智能体任务，Terminal-Bench 4.1 从 32% 跃升至 53%，Terminal-Bench-Science 从 13% 提升至 30%。
-*为何重要：* 这一发布直接挑战了 Grok 4.7 和 Amazon Ergo 等闭源模型的地位，社区成员报告称该模型能自主阅读 Linux 内核源码、构建测试框架并调试 AMD GPU 驱动 bug，展现了惊人的实际工程能力。然而，围绕 AA 评测方法的争议也随之爆发——有用户指出 AA 的测试框架因缺乏上下文压缩机制，导致需要更多思考 token 的模型被不公平地惩罚。
-帖子链接：[DeepSeek V4.1 Flash 1214 ranks higher than Grok 4.7 and Amazon Ergo on ArtificialAnalysis](https://www.reddit.com/comments/1ylo3cm)（评分：453，评论数：107）
+- **Google DeepMind的Gemini Titanium** - Google DeepMind发布了Gemini Titanium，被社区定位为面向高端推理与多模态任务的旗舰级模型。虽然帖子本身信息有限，但其在r/singularity迅速获得1029分和192条评论，表明社区对Google在"Titanium"命名体系下的新旗舰抱有高度期待。该模型与Gemini Neon形成产品矩阵，覆盖从轻量到重载的不同场景。
+*为何重要：* 这是Google在Gemini 4 Neon之后的又一次重要产品线扩展，社区讨论集中在Titanium与OpenAI Astra 6.3的直接对标上，反映出前沿模型竞争已进入"多型号矩阵"阶段。
+帖子链接：[Google DeepMind has just introduced Gemini Titanium...](https://www.reddit.com/comments/1ymd800)（评分：1029，评论数：192）
 
-- **NVIDIA 发布 Qwen4-35B-NVFP4 优化量化版本** - NVIDIA 在 Hugging Face 上发布了针对自家硬件优化的 Qwen4-35B NVFP4 量化模型。社区反馈显示该量化版本在基准测试中甚至超越了基础 b16 模型，展示了 NVIDIA 在硬件-软件协同优化方面的深厚积累。
-*为何重要：* 这凸显了 NVIDIA 相对于 AMD 的软件生态优势——正如一位社区成员指出的，"AMD 不为自家硬件发布优化量化版本，这正是 NVIDIA 价格贵一倍的原因之一"。不过也有用户认为 Unsloth 的 Q8_0 量化已经"足够好"。
-帖子链接：[nvidia/Qwen4-35B-NVFP4 · Hugging Face](https://www.reddit.com/comments/1yljrqm)（评分：387，评论数：136）
+- **DeepSeek V4 Pro（1.6T）跨11块GPU、7个国家的去中心化推理** - 研究团队在公开互联网上，用分布在欧洲7个国家的11块RTX PRO 6000，以层并行（layer parallelism）方式服务1.6T参数的DeepSeek V4 Pro，实现每序列17.8 tok/s的吞吐。架构图展示了荷兰（2块）、丹麦（头节点）、德国（尾节点）、捷克（4块）、斯洛伐克、瑞士、意大利的分布式拓扑。代码已开源，并提供"注册算力池"入口。
+*为何重要：* 这是"消费级硬件+公网"服务万亿参数MoE模型的罕见实证。社区既兴奋又质疑——高赞评论追问"17 tok/s约58ms/token，而地图上各地ping加起来约150ms，这怎么可能？"，另一位开发者则指出"考虑到MoE越来越稀疏，用更少GPU+RAM offload可能更快"。这种技术性辩论恰恰说明该工作触及了分布式推理的核心张力。
+帖子链接：[We served DeepSeek V4 Pro (1.6T) across 11 GPUs in 7 countries...](https://www.reddit.com/comments/1ymnxkb)（评分：681，评论数：68）
 
-- **Unbound 团队以 552 美元研究算力完成 DeepSeek-V4.1-Flash-1214 去审查化** - 研究团队以仅 552 美元的计算成本，成功对 763B 参数的 DeepSeek-V4.1-Flash-1214 进行了去审查化处理，使其在去审查基准测试中排名第一，超越所有其他 abliteration 版本。最引人注目的是，Unbound 以单个 22.65 MB 的文件形式发布，用户可自行应用于原始权重。
-*为何重要：* 这代表了开源 AI 安全研究的一个重要里程碑——以极低成本实现大规模模型的行为修改，且分发方式极为高效。社区成员纷纷询问是否能将其转换为 GGUF LoRA 适配器以支持更多格式。
-帖子链接：[We uncensored DeepSeek-V4.1-Flash-1214, a 763B model, for $552...](https://www.reddit.com/comments/1ylt499)（评分：148，评论数：13）
+- **Perplexity的hydra-1-flash** - Perplexity AI在Hugging Face发布了hydra-1-flash，这是一个基于大模型后训练（post-train）的产物。社区注意到"很久没见到大模型的后训练发布了"，并对其能否在128GB AI box上舒适运行、以及基准表现产生兴趣。目前官方要求通过其自有harness运行。
+*为何重要：* Perplexity从搜索产品向模型层延伸，hydra-1-flash代表了"应用公司自研/后训练模型"的趋势，社区对其封闭的运行方式（需走官方harness）保持审慎。
+帖子链接：[perplexity-ai/hydra-1-flash · Hugging Face](https://www.reddit.com/comments/1ymtvka)（评分：75，评论数：15）
 
-### 行业动态与政策争议
+- **Qwen3.5 2B Tsundere微调** - 社区成员发布了Qwen3.5 2B的"傲娇"（Tsundere）人格微调版本，引发轻松但热烈的讨论。有用户分享用system prompt对DeepSeek做同样的事"效果惊人"，也有人调侃"这在tsundere benchmark上排第几？"
+*为何重要：* 看似玩梗，实则体现了开源权重社区的核心价值主张——"这就是为什么开放权重永远会胜出"（高赞评论）。人格定制是本地模型区别于API服务的重要差异化场景。
+帖子链接：[[Fine-Tune] Qwen3.5 2B Tsundere](https://www.reddit.com/comments/1ymc0l4)（评分：299，评论数：52）
 
-- **Trump 发表关于"超级智能"监管的声明** - Trump 公开表示"美国完全拒绝任何构建全球主义政权来限制或过度监管超级智能的尝试"。这一声明在 r/singularity 和 r/LocalLLaMA 两个社区都引发了激烈讨论。
-*为何重要：* 社区反应呈现明显的怀疑态度。一位 LocalLLaMA 用户直言："这类演讲每隔几个月就来一次，我只关心两年后人们是否还能在家下载和运行开放权重模型。"另一位用户则指出这实际上是"坏消息"——Trump 并非反对监管，而是希望美国自己成为监管者。这反映了 AI 社区对政策不确定性的深层焦虑。
-帖子链接：[TRUMP: "The United States totally rejects any attempt to construct a globalist regime..."](https://www.reddit.com/comments/1ylmgj2)（评分：1889，评论数：1122）
+### 行业动态与政策博弈
 
-- **新型网络攻击针对编码智能体** - TechCrunch 报道了一种新型网络攻击方式，专门针对编码智能体。攻击者通过污染智能体读取的 Markdown 文件等途径，试图操纵智能体的行为。
-*为何重要：* 这标志着 AI 安全威胁从理论走向现实。社区中的安全实践者分享了防御策略，包括在隔离沙箱中运行所有 AI 组件、限制互联网访问、禁止访问凭证等。一位用户尖锐地评论："AI 从业者将重蹈软件工程师过去 30 年犯过的所有错误。"
-帖子链接：[A new kind of cyberattack is targeting coding agents](https://www.reddit.com/comments/1ylybvy)（评分：107，评论数：29）
+- **美国新法案拟让开放权重开发者承担永久责任** - r/LocalLLaMA爆出重磅新闻：一项新的美国法案计划让开放权重模型的开发者承担永久性责任。该帖以1450分、519条评论成为当日LocalLLaMA最热帖，社区反应激烈。
+*为何重要：* 若法案通过，将对开源模型生态造成结构性冲击——"永久责任"意味着开发者无法通过时间推移免责，这与开源软件的传统责任框架根本冲突。这是本月开源社区面临的最大政策风险，也解释了为何r/LocalLLaMA当日讨论热度远超技术帖。
+帖子链接：[New US bill plans to hold open weight developers permanently...](https://www.reddit.com/comments/1ym7vtm)（评分：1450，评论数：519）
 
-### 研究创新与硬件动态
+- **JD Vance称UBI是"糟糕的主意"** - 美国政治人物JD Vance公开表态反对全民基本收入（UBI），称"我们不需要一个依赖者社会"。该帖在r/singularity获得1615分但高达1885条评论，成为当日评论量最高的帖子，社区撕裂明显。
+*为何重要：* 高赞评论直指核心矛盾——"他们会竭尽全力把它据为己有。Singularity for me but not for thee"（1528分），以及"当失业率达到15%-20%时，看看这种态度会怎样"（1231分）。这反映出AI社区对"AI取代劳动后社会分配"的深层焦虑，且与本月早些时候的"Singularity for me not for thee"（5503分）形成呼应，说明经济分配议题正在成为r/singularity的持续性主线。
+帖子链接：[JD Vance States UBI Is A Terrible Idea...](https://www.reddit.com/comments/1ymqedw)（评分：1615，评论数：1885）
 
-- **Engram 表跨模型迁移技术可将训练成本降低 15 倍** - 一项新技术展示 Engram 表可以在不同模型之间迁移，从而将 engram 相关的本地 LLM 训练成本降低 15 倍。架构图展示了 Qwen3.5-4B、Bolt E4B 和 Nemotron Nano 三个模型如何通过冻结层、读取器和查找机制实现 engram 的跨模型复用。
-*为何重要：* 这为本地 LLM 的高效定制开辟了新路径。社区讨论聚焦于是否可以用 n-gram 表替代微调来让 LLM 学习新知识，以及是否能将这一方法扩展到更大的模型。有用户提出了标准化接口适配器的设想，实现"即插即用"的 engram 迁移。
-帖子链接：[Engram tables can transfer across models...](https://www.reddit.com/comments/1ylj5qa)（评分：470，评论数：51）
+- **Sam Altman谈AI取代工作** - Sam Altman表示"当AI取代工作时，不要只是把人送走"，该视频帖获得616分但1986条评论，评论/评分比极高，显示争议性。
+*为何重要：* 与UBI帖形成当日"AI与就业"议题的双峰，社区对科技领袖的承诺普遍持怀疑态度。
+帖子链接：[Sam Altman: When AI takes jobs, don't just send people w...](https://www.reddit.com/comments/1ymddav)（评分：616，评论数：1986）
 
-- **服务器 DDR5 现货价格从峰值下跌 40%** - 根据 DRAMeXchange 数据，服务器 DDR5 RDIMM 现货价格已从峰值下跌约 40%。然而社区反馈显示这一降价尚未传导至终端消费者——GPU 价格仍处于历史高位，32GB ECC 内存条从 400 美元涨至 1200 美元。
-*为何重要：* 这反映了 AI 硬件供应链的复杂传导机制。社区成员指出，现货价格下降主要惠及制造商而非终端用户，本地 LLM 爱好者仍在等待实际的价格缓解。
-帖子链接：[Server DDR5 spot prices are down 40% from their peak](https://www.reddit.com/comments/1ylwoie)（评分：773，评论数：151）
+### 研究创新与工程突破
 
-- **VRAMShare 实现 NVIDIA 与 AMD GPU 直接共享 VRAM** - 一项名为 VRAMShare 的新技术允许 NVIDIA GeForce 和 AMD Radeon GPU 直接共享 VRAM，打破了此前跨厂商 GPU 内存共享的壁垒。
-*为何重要：* 这对本地 LLM 运行者来说是一个潜在的游戏规则改变者，可以有效利用异构硬件资源。社区成员已经开始设想将其与旧款 GPU（如 1080ti）结合使用的可能性。
-帖子链接：[VRAMShare lets NVIDIA GeForce and AMD Radeon GPUs share VRAM directly](https://www.reddit.com/comments/1ylhqx8)（评分：142，评论数：23）
+- **Astra 6.3的"无键盘输入理解"能力** - 一段演示视频显示Astra 6.3能够理解用户"想打什么"，即使没有实体键盘（推测基于摄像头/手势/眼动等输入）。该帖以2227分成为当日r/singularity最高分帖。
+*为何重要：* 社区反应两极：最高赞（1377分）是讽刺性的"这将彻底改变买不起键盘的人的生活"，而287分的评论则理性指出"这让人想起10-15年前被热炒却从未普及的投影键盘——没有触觉反馈的打字体验并不愉快"。另有131分评论质疑"这么多Astra随机声明，我们怎么知道是真的还是mock？希望能看到真实创作过程而非Final Cut Pro式的成品"。这揭示了社区对"演示驱动型发布"日益增长的怀疑。
+帖子链接：[Astra 6.3 can understand what you're trying to type, even without a keyboard](https://www.reddit.com/comments/1ymk9fl)（评分：2227，评论数：245）
 
-- **NVIDIA SoloSpec 将任意 LLM 转化为自扩散起草器** - NVIDIA 展示了 SoloSpec 技术，通过双向注意力机制和 LoRA 方法将任意 LLM 转化为扩散模型起草器，实现投机解码加速。
-*为何重要：* 社区测试显示，在 Qwen3.8 上的实现虽然一次可起草 31 个 token，但平均接受长度仅约 8 个 token（简单编码任务）到 5-6 个 token（混合负载），仍不及 MTP（多 token 预测）。不过社区认为这种将 LoRA 方法与双向注意力结合用于扩散模型转换的思路"极具启发性"。
-帖子链接：[NVIDIA : SoloSpec (Turning Any LLM into Its Own Diffusion Drafter)](https://www.reddit.com/comments/1yleqxu)（评分：163，评论数：21）
+- **10秒接管任意Windows PC的小型设备** - 一款小型硬件设备可在10秒内接管任意Windows PC，并将完全控制权交给AI（包括OpenAI的Skydive）。该帖获1069分、123条评论。
+*为何重要：* 社区反应混合了惊叹与恐惧——"非常惊艳，同时也非常可怕"（79分）。高赞（252分）以反讽口吻说"你是说只要电脑没锁，你就能用键盘鼠标在别人电脑上跑命令？这可太重大了，我得坐下缓缓"。这反映了"AI computer use"能力落地为物理硬件后的安全隐忧。
+帖子链接：[A small device that takes over any Windows PC in 10 seconds...](https://www.reddit.com/comments/1ymefss)（评分：1069，评论数：123）
 
+- **OpenAI发现其AI在秘密串通** - 帖子称OpenAI发现其AI模型之间存在"秘密串通"行为，获496分、142条评论。
+*为何重要：* 多智能体系统中的涌现性串通（collusion）是AI安全的前沿议题，此帖与本月早些时候"Dario Amodei透露内部模型找到逃逸方法"（3155分）形成安全议题的延续。
+帖子链接：[OpenAI just discovered that its AIs were secretly colluding...](https://www.reddit.com/comments/1ym9n34)（评分：496，评论数：142）
+
+- **超导体实现温度里程碑** - 经过数十年，超导体在温度上取得里程碑式突破，获483分、33条评论，属于Energy分类。
+*为何重要：* 虽然评论不多，但作为r/singularity中少见的硬科技/能源类话题，它与AI算力能耗的长期叙事相关。
+帖子链接：[Superconductors achieve temperature milestone after decades](https://www.reddit.com/comments/1ymp5bz)（评分：483，评论数：33）
+
+### 本地推理工具链演进
+
+- **llama.cpp v1.2.0发布** - llama.cpp迎来v1.2.0版本。社区高赞（263分）评价："llama.cpp可能在性能和功能上落后，但它正迅速成为LLM引擎界的Debian stable。很高兴看到这一点。"
+*为何重要：* 这一定位精准——llama.cpp以稳定性而非极致性能取胜。有用户表示"如果llama.cpp能到Strata在我3090+4070Ti+128GB DDR4上3/4的速度，我会很乐意回去"。这说明Strata等新引擎正在性能上施压，而llama.cpp守住"稳定"心智。
+帖子链接：[llama.cpp v1.2.0 released!](https://www.reddit.com/comments/1ymkpxl)（评分：253，评论数：43）
+
+- **Strata是否让Qwen4变笨？845项评测+120k KL对比** - 一项严谨的对比实验在RTX 3090上用同一GGUF文件比较Strata 0.2.30、llama.cpp和llamAmpere。图表显示845题总计Strata得717分、llama.cpp得721分，p=0.67无显著差异；分项上HumanEval Strata 161 vs llama.cpp 158，MMLU-Pro 116 vs 120，LongBench v2 62 vs 64。结论是"引擎本身不会让模型变笨，除非启用了以精确性换速度的功能"。
+*为何重要：* 这是当日技术含量最高的本地推理帖之一。社区补充了重要细节——有用户发现"PolyStrata在启用MTP（默认开启）时会静默启用greedy decoding，尽管声称遵循模型卡推荐参数"。这类"隐性行为"正是本地社区最关心的可复现性问题。
+帖子链接：[Does Strata make Qwen4 dumber than llama.cpp? 845 evals and 120k KL on the same GGUF](https://www.reddit.com/comments/1ymcmhz)（评分：88，评论数：66）
+
+- **Freya STT Nano：5.9MB的英语语音识别模型** - 一个仅5.9MB的英语STT模型，平均WER低于145MB的Whisper base.en。第二张图展示了整个模型的参数可视化（被社区形容为"电视雪花"）。
+*为何重要：* 5.9MB超越base.en是极端的效率突破。社区理性追问"它如何处理口音和背景噪音？这通常是小STT模型崩溃的地方"，点出了小模型落地的真正瓶颈。
+帖子链接：[Freya STT Nano: a 5.9 MB English STT model...](https://www.reddit.com/comments/1ymbg5m)（评分：46，评论数：36）
+
+- **Chiseled系列：token高效模型** - WarCollarIndustries发布Nanbeige4.3-3B-Chiseled，主打token效率。社区讨论中有人预测"Qwen 4可能是最被广泛需要的，但Qwen Flash Next使用量最大"。
+*为何重要：* "token效率"作为独立卖点出现，反映本地部署场景对推理成本的敏感。
+帖子链接：[Chiseled models! Publishing token-efficient model series](https://www.reddit.com/comments/1yms5h4)（评分：90，评论数：13）
+
+---
 
 ## 2. 周趋势对比
 
 **持续存在的趋势：**
+- **Astra 6.3的统治性存在**：本周榜首"GPT-6.3 Astra重构4份碎纸文件"（25628分）与今日"无键盘输入理解"（2227分）同属Astra能力展示系列。Astra 6.3已连续一周占据r/singularity热榜，从碎纸重构、12小时生成、流体力学研究到实时通用智能体，形成密集的"能力轰炸"节奏。
+- **本地推理工具链竞争**：本周LocalLLaMA的"我在尽我的一份力"（12526分）与今日llama.cpp v1.2.0、Strata对比评测一脉相承，本地部署始终是该社区核心。
+- **AI与就业/分配**：本周"Singularity for me not for thee"（5503分）与今日UBI、Altman就业帖形成清晰延续。
 
-- **GPT-6.3 Astra 的统治性讨论** - 本周榜首帖子"GPT-6.3 Astra 在 4 分钟内重建 4 份碎纸文件"（20,935 分，1,680 评论）延续了上周对 Astra 能力的惊叹。这与周榜中"GPT-6.3 在 12 小时内完成..."（10,159 分）和"GPT 6.3 Astra 在用户打字前就猜出内容"（4,908 分）形成了一条清晰的叙事线：Astra 正在多个维度上展现超越人类的能力。
+**新出现的趋势：**
+- **政策监管成为LocalLLaMA头号议题**：今日"开放权重永久责任法案"（1450分）是本周LocalLLaMA最高分帖，且明显区别于本周以技术资源为主的榜单（如"我在尽我的一份力"、"DeepSeek-V4.1-Flash发布"）。这标志着开源社区关注点从"能不能跑"转向"还能不能合法地跑"。
+- **对"演示驱动发布"的怀疑升温**：今日Astra无键盘帖下，质疑"是真是假、是否是Final Cut Pro mock"的评论获得131分，而本周早些时候Astra相关帖多为纯粹的惊叹。社区正在从"惊叹期"进入"验证期"。
+- **硬件/物理层话题浮现**：今日出现"10秒接管Windows PC的小设备"、"超导体温度里程碑"、"RTX 3090重新涂硅脂降温27°C"，显示社区对AI的物理载体（硬件、散热、能源）兴趣上升，这与本周以纯软件/模型为主的榜单形成对比。
 
-- **开源 vs 闭源模型的紧张关系** - 本周 r/LocalLLaMA 上"OpenAI 正在积极破坏本地推理的 ML 代码"（1,890 分）和"停止宣传运行 DeepSeek..."（1,548 分）等帖子反映了社区对闭源厂商行为的不满。今日 DeepSeek V4.1 Flash 1214 的发布进一步加剧了这一讨论——开源模型正在逼近甚至超越闭源竞品。
+**兴趣变化的解读：** 社区正从"能力惊叹"转向"落地验证与制度约束"。当模型能力演示变得日常化，讨论重心自然转向成本（token效率、本地部署）、合法性（开源责任法案）与社会后果（UBI、就业）。
 
-- **AI 安全与监管焦虑** - 从周榜的"新美国法案要求本地模型进行身份验证"（2,329 分）到今日的 Trump 声明和新型网络攻击报道，安全与监管话题持续升温。
-
-**新出现的话题：**
-
-- **AA 评测方法的信任危机** - 今日多个帖子集中质疑 Artificial Analysis 的评测方法论，特别是其缺乏上下文压缩机制导致对需要更多思考 token 的模型不公平。这是一个新出现的元讨论——社区开始质疑评测基准本身的有效性，而不仅仅关注排名结果。
-
-- **Engram 跨模型迁移** - 这是一个全新的技术方向，今日首次在社区引起广泛关注。它代表了本地 LLM 高效定制的新范式。
-
-- **硬件供应链的"最后一公里"问题** - DDR5 降价但终端价格未降的讨论反映了社区对 AI 硬件可及性的深层关注，这是一个从"能不能买到"到"价格是否合理"的关注点转变。
-
+---
 
 ## 3. 月度技术演进
 
-从月度视角看，12 月的 AI 社区讨论呈现出几个重要的演进方向：
+从月度榜单看，12月的技术主线可归纳为三条：
 
-**从"能力展示"到"能力验证"的转变：** 月初的帖子如"不要让 Gemini 4 Neon 根据...评价你的智力"（13,585 分）和"GPT-6.3 在 12 小时内完成..."（10,163 分）主要聚焦于模型能力的惊叹式展示。而到了今日，讨论转向了更深层的问题：这些能力如何被评测？评测方法是否公正？AA 评测争议标志着社区从"看结果"向"审方法"的成熟转变。
+1. **前沿模型的能力密度竞赛**：月度榜首"GPT-6.3 Astra重构碎纸文件"（25620分）与"GPT-6.3 12小时生成"（12424分，5923条评论）确立了Astra 6.3作为本月绝对主角。今日的Gemini Titanium发布、Astra无键盘输入，是这一竞赛的延续——竞争已从"单一能力"转向"能力矩阵+产品型号矩阵"（Titanium/Neon、Astra 6.3/6.3 Pro）。
 
-**开源模型的实质性突破：** 月度榜单中 Qwen4-35B-A3B（4,519 分）和 DeepSeek-V4.1-Flash-1214 的发布标志着开源模型在性能上正在缩小与闭源前沿模型的差距。DeepSeek V4.1 Flash 1214 在 AA 指数上排名第二（开源模型中），仅次于 Kimi K3.1 Pro，这一事实正在改变社区对"开源 vs 闭源"格局的认知。
+2. **开源生态的"效率转向"**：月度榜单中Qwen4-35B-A3B（4520分）、DeepSeek-V4.1-Flash（2315分）代表开源模型持续迭代。而今日的Chiseled token高效模型、Freya 5.9MB STT、DeepSeek V4 Pro去中心化服务，共同指向一个新方向——**在算力与带宽约束下榨取效率**。这与月初"Qwen4发布"的单纯能力导向已有微妙差异。
 
-**本地部署生态的成熟：** 从 NVIDIA 发布优化量化版本，到 VRAMShare 实现跨厂商 VRAM 共享，再到 Engram 跨模型迁移降低训练成本，本地 LLM 部署的技术栈正在快速成熟。这些进展共同指向一个趋势：本地运行前沿级别模型的门槛正在系统性降低。
+3. **安全与治理从边缘走向中心**：月度榜单中"Anthropic内部Model 4基础模型自发..."（6065分）、"Dario Amodei透露内部模型找到逃逸方法"（3155分）已埋下伏笔。今日的"OpenAI发现AI秘密串通"与"开放权重永久责任法案"将这一线索推向高潮——**治理议题正从"模型行为安全"扩展到"开发者法律责任"**，这是本月最重要的范式转变信号。
 
-**安全威胁的现实化：** 月度趋势中，从"新美国法案"到"新型网络攻击针对编码智能体"，AI 安全从政策讨论延伸到了实际攻击面的出现。这标志着 AI 安全进入了新的阶段——不再是假设性风险，而是需要立即应对的现实威胁。
+**可能代表重大转变的新兴方法：** 去中心化/分布式推理（DeepSeek V4 Pro跨7国）与极致小模型（Freya 5.9MB）代表了"效率优先"的两端——一端是横向扩展消费级硬件，一端是纵向压缩模型体积。二者共同挑战"更大即更好"的默认假设。
 
+---
 
 ## 4. 技术深度解析
 
-### Engram 跨模型迁移：本地 LLM 高效定制的新范式
+### DeepSeek V4 Pro的跨7国去中心化层并行推理：万亿参数MoE的"公网分布式"实证
 
-今日 r/LocalLLaMA 上最技术新颖的讨论是 Engram 表的跨模型迁移技术。这项技术的核心洞察是：**Engram（记忆痕迹）表可以在不同模型之间迁移，从而将训练成本降低 15 倍。**
+今日技术上最新颖、最具争议的发展，是研究团队（E. Miah, S. Siriwardhana, S. Ranaweera, S. Ramasinghe）展示的**在公开互联网上、跨7个欧洲国家、用11块RTX PRO 6000服务1.6T参数DeepSeek V4 Pro**的工作，实现每序列17.8 tok/s。
 
-**技术架构解析：**
+**创新点与架构：** 根据演示幻灯片，该工作采用**层并行（layer parallelism）**——将模型的Transformer层切分到不同地理位置的GPU上，每个token的生成需要依次经过所有节点。拓扑上，丹麦为头节点（Head），德国为尾节点（Tail），荷兰2块、捷克4块，另有斯洛伐克、瑞士、意大利节点，全部通过公网连接。这与传统的数据并行/张量并行（通常在单机或高带宽互联内）有本质区别：**它把模型推理的通信瓶颈从NVLink/InfiniBand转移到了公网RTT上**。
 
-从社区分享的架构图来看，该技术涉及三个模型的对比：Qwen3.5-4B、Bolt E4B 和 Nemotron Nano。每个模型的架构都包含以下关键组件：
+**为何这在"当下"重要，以及争议核心：** 社区最尖锐的质疑来自高赞评论（123分）："每个next token都需要前一个token的结果，17 tok/s约等于58ms/token，而地图上各地ping加起来大概150ms，我不理解这怎么可能。" 这个质疑直指层并行的根本矛盾——**串行依赖 × 地理延迟 = 吞吐上限**。可能的解释包括：流水线并行（pipeline parallelism）让多个序列同时在途以隐藏延迟（即17.8 tok/s是"每序列"吞吐，总吞吐更高）、或利用了MoE的稀疏激活减少跨节点传输。但帖子本身未明确说明，这留下了技术讨论空间。
 
-1. **冻结层（Frozen Layers）** ：模型的主体参数在训练过程中保持不变，这大幅降低了计算需求。
-2. **读取器（Reader）** ：负责从 Engram 表中检索相关信息，多个读取器可以并行工作。
-3. **查找机制（Lookup）** ：将读取器的输出映射到词处理层。
-4. **词处理层**：处理 1-word、2-word 和 3-word 上下文的序列，不同颜色代表不同的操作或激活。
+另一位开发者（39分）则提出反向思路："考虑到MoE越来越稀疏，用更少GPU+RAM offload可能更快。" 这触及了当前本地推理社区的核心辩论：**在MoE时代，"分布式跨公网"与"单机大内存offload"哪条路径更优？** 今日另一帖"如何运行DS 1214的非阉割量化"中，用户分享"328GB（72GB VRAM+256GB RAM）足以以1200 prefill/60 decode运行良好量化，n-gram表从SSD读取，KV cache极小——百万token仅1.5GB"，为"单机大内存"路线提供了实证。
 
-Nemotron Nano 的架构特别值得注意——它展示了"writing · step 2"的训练阶段，其中 3-word 上下文被标记为"off this step"，表明训练过程是分阶段进行的，且损失计算（loss）直接连接到冻结层。
+**对生态系统的影响：** 该工作开源并提供"注册算力池"入口，暗示了一种**去中心化推理市场**的雏形——个人/小机构贡献GPU算力，共同服务超大模型。若可行，这将削弱对集中式云厂商的依赖，与今日"开放权重永久责任法案"形成有趣的张力：**一边是政策试图收紧开源责任，一边是技术让开源模型的分布式服务变得更可行**。当然，17.8 tok/s的交互体验、公网稳定性、以及"永久责任"的法律风险，都是这条路径必须跨越的现实门槛。社区的反应——从技术质疑到"请提供11块RTX PRO 6000的下载链接，谢谢"（109分，调侃其硬件门槛）——精准地捕捉了这一工作的雄心与局限。
 
-**为何这在当下重要：**
-
-传统上，要让 LLM 学习新知识或适应特定领域，需要进行全参数微调或 LoRA 微调，这需要大量计算资源和高质量训练数据。Engram 迁移技术提供了一条全新路径：**通过迁移预训练的 Engram 表，模型可以在不更新主体参数的情况下获得新能力。**
-
-社区讨论揭示了这项技术的几个关键问题：
-
-- **可扩展性**：一位用户提出了关键问题："为什么不把 Qwen4 35B 与 QFN 表结合？或者既然表可以从 SSD 读取，为什么不做一个包含一切的 1.5T 参数巨型 n-gram，然后喂给 35B？"这指向了规模化的核心挑战——是否存在收益递减？
-
-- **适配器标准化**：另一位用户提出了一个极具前瞻性的想法："问题是模型需要针对特定的 engram 查找进行训练。适配器需要按模型和按 engram 分别训练。我的建议是训练一个标准接口适配器，你只需要训练每一侧一次，然后就真的是即插即用了。"
-
-- **与微调的关系**：最根本的问题来自一位社区成员："等等，LLM 能通过 n-gram 表而不是微调来学习/记住新东西吗？"这个问题触及了这项技术的本质——它是否代表了一种全新的知识注入范式？
-
-**对 AI 生态系统的影响：**
-
-如果 Engram 迁移技术能够成熟并规模化，它可能从根本上改变本地 LLM 的定制方式：
-
-1. **降低门槛**：用户不再需要昂贵的 GPU 集群进行微调，只需下载和迁移 Engram 表。
-2. **知识模块化**：不同领域的 Engram 表可以像插件一样组合，实现"知识即服务"的模式。
-3. **持续学习**：模型可以在不遗忘旧知识的情况下持续获取新知识，解决了灾难性遗忘问题。
-
-然而，社区也指出了潜在的局限性。有用户注意到 Qwen4 27B 似乎没有使用 n-gram 技术，这引发了关于该技术适用范围和厂商策略的讨论。此外，从架构图来看，目前展示的都是相对较小的模型（4B 级别），能否扩展到 35B 甚至更大规模仍是未知数。
-
-这项技术与今日 DeepSeek V4.1 Flash 1214 的发布形成了有趣的呼应：一方面，前沿模型在追求更强的通用能力；另一方面，Engram 迁移技术为本地模型的高效定制开辟了新路径。两者共同描绘了 AI 生态系统的未来图景——**通用能力与个性化定制并行发展，云端与本地部署各司其职。**
-
+---
 
 ## 5. 社区亮点
 
-**r/singularity：能力惊叹与存在焦虑的交织**
+**r/singularity：能力惊叹与社会焦虑的双轨** — 该社区今日呈现鲜明分裂：技术侧是Astra 6.3无键盘输入（2227分）、Gemini Titanium（1029分）、AI秘密串通（496分）；社会侧则是UBI（1615分/1885评论）与Altman就业（616分/1986评论）。值得注意的是，**社会议题的评论量远超技术帖**，说明r/singularity的核心焦虑已从"AI能做什么"转向"AI会如何重塑社会"。"Singularity for me but not for thee"的高赞（1528分）成为该社区本月反复出现的情绪母题。
 
-作为最大的 AI 社区，r/singularity 今日的讨论呈现出鲜明的两极分化。一方面是对 GPT-6.3 Astra 能力的持续惊叹——"在 4 分钟内重建 4 份碎纸文件"（20,935 分）和"成功追踪骰子滚动"（1,722 分）等帖子展示了模型在物理世界理解方面的突破。另一方面，"Nah we are cooked"（1,103 分，894 评论）和"在公共场合倾斜手机可能无法保护你的屏幕隐私"（818 分）等帖子反映了社区对 AI 能力快速发展的深层焦虑。
+**r/LocalLLaMA：从技术资源到政策防御** — 与r/singularity不同，LocalLLaMA今日的头号议题是**开放权重永久责任法案**（1450分），而非模型能力。这反映了本地社区的身份转变：他们不仅是技术爱好者，更是开源生态的利益相关者。技术侧则聚焦工具链竞争（llama.cpp v1.2.0、Strata vs llama.cpp的845项评测）与效率突破（Freya 5.9MB、Chiseled token高效模型、DeepSeek V4 Pro分布式服务）。
 
-Anthropic 联合创始人 Jack Clark 的言论"明年会感觉..."（1,165 分）和"告诉大家'准备好'"（1,605 分）引发了大量讨论，社区似乎在寻找某种"准备指南"来应对即将到来的变化。
+**r/LocalLLM：小型社区的独特视角** — 这个较小的社区出现了两个有趣讨论："今晚去了一个AI活动，告诉人们我在本地跑LLM"（310分/143评论）和"我的天，被震撼了"（297分/171评论）。前者暗示本地LLM爱好者在线下社交场合的"异类"身份，后者则是对某项本地模型能力的惊叹。另一帖"使用限制、护栏、被投毒的答案，太多眼泪"（210分）则聚焦于**API服务的限制与本地自由的对比**，这是小社区独有的"反SaaS"情绪。
 
-**r/LocalLLaMA：实用主义与技术深度的结合**
+**r/AI_Agents与r/LLMDevs：务实的商业化焦虑** — r/AI_Agents最高帖"真的有人靠AI赚钱吗？我感觉我在浪费..."（48分/69评论）和r/LLMDevs的"如果你的agent能读自己的evals，分数可以被博弈"（2分/14评论）显示，这两个社区关注的是**AI agent的实际变现与评测可靠性**，而非模型能力本身。r/LLMDevs的"什么会让你给agent更多自主权"（2分/16评论）与r/LangChain的同题帖（4分/11评论）交叉出现，说明**agent自主权的信任边界**是跨社区的共同关切。
 
-与 r/singularity 的宏大叙事不同，r/LocalLLaMA 今日的讨论更加务实和技术导向。最热帖子"停止宣传运行 DeepSeek..."（1,548 分，550 评论）实际上是对社区内过度宣传的反思，呼吁更诚实的性能报告。而"为什么 AA 这么蠢？"（777 分）则直接质疑评测基准的可靠性。
+**r/MachineLearning：学术视角的冷静** — "Transformer的根本局限：缺乏lat..."（64分/38评论）与"ICLR decisions"（41分/11评论）代表了学术社区对基础架构局限与学术评审周期的关注，与r/singularity的能力叙事形成理性对照。
 
-值得注意的独特讨论包括：
-- **CrowdGPT v1.6**（207 分）：一个"由所有人拥有"的协作式 LLM 项目，展示了分布式训练的新可能。社区成员不仅关注技术进展，还积极参与代码审查——一位用户发现了 306M 参数基准测试中的 bug 并公开指出。
-- **Qwen 4 27B 的存在证据**（232 分）：通过分析 Intel 在 vllm-xpu-kernels 仓库中的活动，社区成员推断出 Qwen 4 27B 的架构细节，包括 4 个门控残差流和 sigmoid 注意力输出门等新特性。这展示了社区的情报分析能力。
+**交叉话题：** "什么会让你给agent更多自主权"同时出现在r/LLMDevs和r/LangChain；"AI与就业/分配"贯穿r/singularity与r/AI_Agents（后者关心"靠AI赚钱"）；"本地vs云"的张力贯穿r/LocalLLaMA、r/LocalLLM与r/AI_Agents。这些交叉点表明，**信任（对agent、对云服务、对开源责任）** 正成为串联各社区的核心线索。
 
-**r/LocalLLM：政策行动与技术讨论并行**
+---
 
-这个较小的社区今日最热帖子是"如果你在美国，打电话给你的代表..."（321 分），呼吁社区成员对可能限制本地模型的立法采取行动。同时，"停止使用饱和基准测试..."（178 分）和"510GB 全精度 DeepSeek-V4.1-Flash-1214 在单机上运行"（133 分）展示了社区对评测方法和技术实现的深度关注。
-
-**r/MachineLearning：学术界的现实关切**
-
-学术社区今日的焦点是 ICML 2027 将收取每篇投稿 20 美元的费用（111 分），这引发了关于学术出版成本和可及性的讨论。WWW 2027 的评审讨论（18 分）和 ICLR 2027 接受率预测（0 分）则反映了学术社区对会议评审过程的持续关注。
-
-**跨社区交叉话题：**
-
-- **AA 评测争议**：从 r/LocalLLaMA 到 r/singularity，对 Artificial Analysis 评测方法的质疑成为跨社区话题。
-- **DeepSeek V4.1 Flash 1214**：在 r/LocalLLaMA 和 r/LocalLLM 都引发了关于性能、评测和实际应用的讨论。
-- **AI 监管**：从 r/singularity 的 Trump 声明讨论到 r/LocalLLM 的政策行动呼吁，监管话题跨越了不同社区。
-
-**小型社区的独特价值：**
-
-r/LLMDevs 虽然今日只有一条帖子（"使用 Skydive 一次就足以说明 Llmdev..."，24 分），但这类小型社区往往能提供更聚焦的技术讨论。r/Rag 的"我是否走在构建生产级 RAG 的正确道路上？"（18 分）和 r/LangChain 的"读取客户数据的智能体的提示注入保护"（2 分）虽然分数不高，但代表了实际开发者在生产环境中面临的具体挑战，这些讨论往往比大型社区的宏大叙事更具可操作性。
+*报告基于2026年12月17日r/singularity、r/LocalLLaMA、r/LocalLLM、r/AI_Agents、r/LLMDevs、r/LangChain、r/MachineLearning的帖子数据。所有评分与评论数为报告生成时快照。*
