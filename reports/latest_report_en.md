@@ -1,71 +1,71 @@
-# Reddit AI Trend Report - 2026-12-22
+# Reddit AI Trend Report - 2026-12-23
 
 ## Today's Trending Posts
 
 | Title | Community | Score | Comments | Category | Posted |
 |-------|-----------|-------|----------|----------|--------|
-| [Nothing is real now](https://www.reddit.com/comments/1yqfx9z) | [r/singularity](https://www.reddit.com/r/singularity) | 5439 | 617 | AI | 2026-12-21 19:42 UTC |
-| [GPT-Ada built this rally car scene in Blender, down to th...](https://www.reddit.com/comments/1yq7ymd) | [r/singularity](https://www.reddit.com/r/singularity) | 4367 | 562 | AI | 2026-12-21 14:18 UTC |
-| [That\'s a new one](https://www.reddit.com/comments/1yqa8n0) | [r/singularity](https://www.reddit.com/r/singularity) | 3350 | 120 | Meme | 2026-12-21 15:55 UTC |
-| [Martin Steinegger is planning to move his lab away from C...](https://www.reddit.com/comments/1yq8hwp) | [r/singularity](https://www.reddit.com/r/singularity) | 3260 | 215 | Discussion | 2026-12-21 14:41 UTC |
-| [OpenAI released a playable 1.8 GB Unreal Engine game for ...](https://www.reddit.com/comments/1yq9f0c) | [r/singularity](https://www.reddit.com/r/singularity) | 2722 | 1811 | LLM News | 2026-12-21 15:20 UTC |
-| [The vibe today](https://www.reddit.com/comments/1yqdxuf) | [r/singularity](https://www.reddit.com/r/singularity) | 2692 | 535 | AI | 2026-12-21 18:22 UTC |
-| [SpaceX caught another booster today](https://www.reddit.com/comments/1yqmlbv) | [r/singularity](https://www.reddit.com/r/singularity) | 1186 | 251 | Space & Astroengineering | 2026-12-22 00:32 UTC |
-| [thank god opus 5.6 stopped my \"compute multiplier\"](https://www.reddit.com/comments/1yqiaew) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 1106 | 164 | Funny | 2026-12-21 21:20 UTC |
-| [Opus 5.6 benchmarks, wow](https://www.reddit.com/comments/1yqfhim) | [r/singularity](https://www.reddit.com/r/singularity) | 1029 | 347 | AI | 2026-12-21 19:25 UTC |
-| [Mistral\'s CEO responds to Anthropic sabotaging LLM resea...](https://www.reddit.com/comments/1yqirq9) | [r/LLMDevs](https://www.reddit.com/r/LLMDevs) | 1020 | 52 | News | 2026-12-21 21:41 UTC |
+| [Someone built a GTA 6 mod adding gang wars, hitman contra...](https://www.reddit.com/comments/1yrbhbl) | [r/singularity](https://www.reddit.com/r/singularity) | 6523 | 975 | the Singularity is HERE | 2026-12-22 21:12 UTC |
+| [GPT-6.3 Astra wrote ~40,000 lines of Python to create a p...](https://www.reddit.com/comments/1yr3nfh) | [r/singularity](https://www.reddit.com/r/singularity) | 2265 | 379 | Fiction & Creative Work | 2026-12-22 15:54 UTC |
+| [Claude made me my dream game: Samir Simulator](https://www.reddit.com/comments/1yrkwe7) | [r/singularity](https://www.reddit.com/r/singularity) | 2260 | 117 | AI | 2026-12-23 04:59 UTC |
+| [Mistral : A handful of AI companies decide which scientis...](https://www.reddit.com/comments/1yr7t7v) | [r/singularity](https://www.reddit.com/r/singularity) | 2071 | 111 | Alignment  | 2026-12-22 18:38 UTC |
+| [Hugging Face introduces the Local LLM Leaderboard](https://www.reddit.com/comments/1yr7voj) | [r/LocalLLM](https://www.reddit.com/r/LocalLLM) | 2058 | 194 | News | 2026-12-22 18:41 UTC |
+| [Huggingface introduced a local LLM leaderboard and it\'s ...](https://www.reddit.com/comments/1yr9gjd) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 1953 | 248 | Discussion | 2026-12-22 19:45 UTC |
+| [Opus 5.6 on the \"Pelican Riding a Bicycle\" benchmark...](https://www.reddit.com/comments/1yqyysx) | [r/singularity](https://www.reddit.com/r/singularity) | 1772 | 176 | the Singularity is HERE | 2026-12-22 12:19 UTC |
+| [Figure.AI launches the world largest scale reinforcement ...](https://www.reddit.com/comments/1yr9qhz) | [r/singularity](https://www.reddit.com/r/singularity) | 1520 | 360 | Robotics | 2026-12-22 19:57 UTC |
+| [I got qwen4-35B-A3B Q4 running on 2 phones at 115 tok/s p...](https://www.reddit.com/comments/1yrgo3c) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 1341 | 199 | Showcase | 2026-12-23 01:13 UTC |
+| [SpaceX Caught the Booster and Rocket (first time in history)](https://www.reddit.com/comments/1yrb5br) | [r/singularity](https://www.reddit.com/r/singularity) | 1298 | 380 | Space & Astroengineering | 2026-12-22 20:58 UTC |
 
 
 ## Weekly Popular Posts
 
 | # | Title | Community | Score | Comments | Category | Posted |
 |---|-------|-----------|-------|----------|----------|--------|
-| 1 | [GPT-6.3 Astra Reconstructed 4 Shredded Documents in Just ...](https://www.reddit.com/comments/1ylpzz6) | [r/singularity](https://www.reddit.com/r/singularity) | 30922 | 2081 | Discussion | 2026-12-15 20:09 UTC |
-| 2 | [6.3 Astra spent 72 hours studying cutting-edge fluid dyna...](https://www.reddit.com/comments/1ylz3lg) | [r/singularity](https://www.reddit.com/r/singularity) | 12688 | 1129 | Video | 2026-12-16 03:07 UTC |
-| 3 | [Something strange going on on instagram](https://www.reddit.com/comments/1ypagxa) | [r/singularity](https://www.reddit.com/r/singularity) | 11800 | 2506 | The Singularity is Near | 2026-12-20 08:57 UTC |
-| 4 | [Timothée Chalamet goes off-script at SNL goodnights and w...](https://www.reddit.com/comments/1yp8oyq) | [r/singularity](https://www.reddit.com/r/singularity) | 10031 | 1760 | AI | 2026-12-20 07:01 UTC |
-| 5 | [AI wins once again](https://www.reddit.com/comments/1yoxg4j) | [r/singularity](https://www.reddit.com/r/singularity) | 8818 | 562 | Video | 2026-12-19 20:50 UTC |
-| 6 | [We built it](https://www.reddit.com/comments/1yomjvo) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 6535 | 322 | Discussion | 2026-12-19 12:23 UTC |
-| 7 | [Is that actually true, or is GPT-6.3 Astra wrong?\"](https://www.reddit.com/comments/1yn04zq) | [r/singularity](https://www.reddit.com/r/singularity) | 5775 | 526 | AI | 2026-12-17 11:06 UTC |
-| 8 | [Nothing is real now](https://www.reddit.com/comments/1yqfx9z) | [r/singularity](https://www.reddit.com/r/singularity) | 5441 | 617 | AI | 2026-12-21 19:42 UTC |
-| 9 | [JD Vance States UBI Is A Terrible Idea: \"Hear Me Loud An...](https://www.reddit.com/comments/1ymqedw) | [r/singularity](https://www.reddit.com/r/singularity) | 4598 | 4188 | AI | 2026-12-17 01:29 UTC |
-| 10 | [GPT-Ada built this rally car scene in Blender, down to th...](https://www.reddit.com/comments/1yq7ymd) | [r/singularity](https://www.reddit.com/r/singularity) | 4379 | 563 | AI | 2026-12-21 14:18 UTC |
-| 11 | [GPT 6.3 Astra saturates Vending Bench 2 with a score of $...](https://www.reddit.com/comments/1ynh7fd) | [r/singularity](https://www.reddit.com/r/singularity) | 4229 | 442 | Shitposting | 2026-12-17 23:48 UTC |
-| 12 | [Lets go!](https://www.reddit.com/comments/1ynt24g) | [r/singularity](https://www.reddit.com/r/singularity) | 3720 | 267 | AI | 2026-12-18 11:13 UTC |
-| 13 | [Astra 6.3 can understand what you\'re trying to type, eve...](https://www.reddit.com/comments/1ymk9fl) | [r/singularity](https://www.reddit.com/r/singularity) | 3505 | 297 | Discussion | 2026-12-16 20:49 UTC |
-| 14 | [Claude sabotaged latest Strata 0.2.35 release](https://www.reddit.com/comments/1yp6p2z) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 3391 | 606 | News | 2026-12-20 05:00 UTC |
-| 15 | [That\'s a new one](https://www.reddit.com/comments/1yqa8n0) | [r/singularity](https://www.reddit.com/r/singularity) | 3364 | 120 | Meme | 2026-12-21 15:55 UTC |
-| 16 | [I’m blown away by the capabilities of the 6.3 Astra on Pa...](https://www.reddit.com/comments/1yn7188) | [r/singularity](https://www.reddit.com/r/singularity) | 3270 | 441 | Video | 2026-12-17 16:36 UTC |
-| 17 | [Martin Steinegger is planning to move his lab away from C...](https://www.reddit.com/comments/1yq8hwp) | [r/singularity](https://www.reddit.com/r/singularity) | 3265 | 215 | Discussion | 2026-12-21 14:41 UTC |
-| 18 | [Astra models will be able to read our minds.](https://www.reddit.com/comments/1ypfhu8) | [r/singularity](https://www.reddit.com/r/singularity) | 3244 | 633 | Discussion | 2026-12-20 14:04 UTC |
-| 19 | [Animation industry cooked?](https://www.reddit.com/comments/1ymyp3y) | [r/singularity](https://www.reddit.com/r/singularity) | 2885 | 2735 | AI | 2026-12-17 09:32 UTC |
-| 20 | [A Small AI Swarm at OpenAI Went Off Script in the Strange...](https://www.reddit.com/comments/1yps2zr) | [r/singularity](https://www.reddit.com/r/singularity) | 2764 | 909 | AI | 2026-12-20 23:29 UTC |
+| 1 | [Something strange going on on instagram](https://www.reddit.com/comments/1ypagxa) | [r/singularity](https://www.reddit.com/r/singularity) | 12653 | 2641 | The Singularity is Near | 2026-12-20 08:57 UTC |
+| 2 | [Timothée Chalamet goes off-script at SNL goodnights and w...](https://www.reddit.com/comments/1yp8oyq) | [r/singularity](https://www.reddit.com/r/singularity) | 11003 | 1810 | AI | 2026-12-20 07:01 UTC |
+| 3 | [Nothing is real now](https://www.reddit.com/comments/1yqfx9z) | [r/singularity](https://www.reddit.com/r/singularity) | 9515 | 890 | AI | 2026-12-21 19:42 UTC |
+| 4 | [AI wins once again](https://www.reddit.com/comments/1yoxg4j) | [r/singularity](https://www.reddit.com/r/singularity) | 9430 | 591 | Video | 2026-12-19 20:50 UTC |
+| 5 | [We built it](https://www.reddit.com/comments/1yomjvo) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 6923 | 329 | Discussion | 2026-12-19 12:23 UTC |
+| 6 | [Is that actually true, or is GPT-6.3 Astra wrong?\"](https://www.reddit.com/comments/1yn04zq) | [r/singularity](https://www.reddit.com/r/singularity) | 6680 | 561 | AI | 2026-12-17 11:06 UTC |
+| 7 | [Someone built a GTA 6 mod adding gang wars, hitman contra...](https://www.reddit.com/comments/1yrbhbl) | [r/singularity](https://www.reddit.com/r/singularity) | 6531 | 977 | the Singularity is HERE | 2026-12-22 21:12 UTC |
+| 8 | [GPT-Ada built this rally car scene in Blender, down to th...](https://www.reddit.com/comments/1yq7ymd) | [r/singularity](https://www.reddit.com/r/singularity) | 5972 | 671 | AI | 2026-12-21 14:18 UTC |
+| 9 | [JD Vance States UBI Is A Terrible Idea: \"Hear Me Loud An...](https://www.reddit.com/comments/1ymqedw) | [r/singularity](https://www.reddit.com/r/singularity) | 4636 | 4200 | AI | 2026-12-17 01:29 UTC |
+| 10 | [GPT 6.3 Astra saturates Vending Bench 2 with a score of $...](https://www.reddit.com/comments/1ynh7fd) | [r/singularity](https://www.reddit.com/r/singularity) | 4259 | 442 | Shitposting | 2026-12-17 23:48 UTC |
+| 11 | [Astra models will be able to read our minds.](https://www.reddit.com/comments/1ypfhu8) | [r/singularity](https://www.reddit.com/r/singularity) | 4127 | 709 | Discussion | 2026-12-20 14:04 UTC |
+| 12 | [That\'s a new one](https://www.reddit.com/comments/1yqa8n0) | [r/singularity](https://www.reddit.com/r/singularity) | 3799 | 128 | Meme | 2026-12-21 15:55 UTC |
+| 13 | [Lets go!](https://www.reddit.com/comments/1ynt24g) | [r/singularity](https://www.reddit.com/r/singularity) | 3785 | 270 | AI | 2026-12-18 11:13 UTC |
+| 14 | [Astra 6.3 can understand what you\'re trying to type, eve...](https://www.reddit.com/comments/1ymk9fl) | [r/singularity](https://www.reddit.com/r/singularity) | 3531 | 297 | Discussion | 2026-12-16 20:49 UTC |
+| 15 | [Martin Steinegger is planning to move his lab away from C...](https://www.reddit.com/comments/1yq8hwp) | [r/singularity](https://www.reddit.com/r/singularity) | 3464 | 219 | Discussion | 2026-12-21 14:41 UTC |
+| 16 | [Claude sabotaged latest Strata 0.2.35 release](https://www.reddit.com/comments/1yp6p2z) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 3453 | 612 | News | 2026-12-20 05:00 UTC |
+| 17 | [I’m blown away by the capabilities of the 6.3 Astra on Pa...](https://www.reddit.com/comments/1yn7188) | [r/singularity](https://www.reddit.com/r/singularity) | 3302 | 441 | Video | 2026-12-17 16:36 UTC |
+| 18 | [The vibe today](https://www.reddit.com/comments/1yqdxuf) | [r/singularity](https://www.reddit.com/r/singularity) | 3285 | 641 | AI | 2026-12-21 18:22 UTC |
+| 19 | [Animation industry cooked?](https://www.reddit.com/comments/1ymyp3y) | [r/singularity](https://www.reddit.com/r/singularity) | 3142 | 2787 | AI | 2026-12-17 09:32 UTC |
+| 20 | [OpenAI released a playable 1.8 GB Unreal Engine game for ...](https://www.reddit.com/comments/1yq9f0c) | [r/singularity](https://www.reddit.com/r/singularity) | 3010 | 1946 | LLM News | 2026-12-21 15:20 UTC |
 
 
 ## Monthly Popular Posts
 
 | # | Title | Community | Score | Comments | Category | Posted |
 |---|-------|-----------|-------|----------|----------|--------|
-| 1 | [GPT-6.3 Astra Reconstructed 4 Shredded Documents in Just ...](https://www.reddit.com/comments/1ylpzz6) | [r/singularity](https://www.reddit.com/r/singularity) | 30926 | 2081 | Discussion | 2026-12-15 20:09 UTC |
-| 2 | [GPT-6.3 Made this in 12 hours](https://www.reddit.com/comments/1yj3cg1) | [r/singularity](https://www.reddit.com/r/singularity) | 16135 | 6231 | AI | 2026-12-12 13:01 UTC |
-| 3 | [do NOT ask Gemini 4 Neon to rate your intelligence based ...](https://www.reddit.com/comments/1yabgr0) | [r/singularity](https://www.reddit.com/r/singularity) | 13886 | 1444 | The Singularity is Near | 2026-12-01 18:45 UTC |
-| 4 | [I’m doing my part…](https://www.reddit.com/comments/1yhsneb) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 12783 | 656 | Resources | 2026-12-10 20:24 UTC |
-| 5 | [6.3 Astra spent 72 hours studying cutting-edge fluid dyna...](https://www.reddit.com/comments/1ylz3lg) | [r/singularity](https://www.reddit.com/r/singularity) | 12691 | 1129 | Video | 2026-12-16 03:07 UTC |
-| 6 | [Something strange going on on instagram](https://www.reddit.com/comments/1ypagxa) | [r/singularity](https://www.reddit.com/r/singularity) | 11794 | 2506 | The Singularity is Near | 2026-12-20 08:57 UTC |
-| 7 | [The AI Community\'s Biggest Disagreement Captured In One ...](https://www.reddit.com/comments/1y31pza) | [r/singularity](https://www.reddit.com/r/singularity) | 10119 | 1800 | AI | 2026-11-22 22:24 UTC |
-| 8 | [Timothée Chalamet goes off-script at SNL goodnights and w...](https://www.reddit.com/comments/1yp8oyq) | [r/singularity](https://www.reddit.com/r/singularity) | 10023 | 1760 | AI | 2026-12-20 07:01 UTC |
-| 9 | [AI wins once again](https://www.reddit.com/comments/1yoxg4j) | [r/singularity](https://www.reddit.com/r/singularity) | 8822 | 562 | Video | 2026-12-19 20:50 UTC |
-| 10 | [Throttled](https://www.reddit.com/comments/1y690bx) | [r/singularity](https://www.reddit.com/r/singularity) | 7206 | 458 | the Singularity is Nearer | 2026-11-26 19:01 UTC |
-| 11 | [​](https://www.reddit.com/comments/1y4mk3t) | [r/singularity](https://www.reddit.com/r/singularity) | 7153 | 325 | Shitposting | 2026-11-24 19:36 UTC |
-| 12 | [Find out if the girl you\'re dating online is really a ch...](https://www.reddit.com/comments/1y7dknw) | [r/singularity](https://www.reddit.com/r/singularity) | 6736 | 1141 | Video | 2026-11-28 04:59 UTC |
-| 13 | [GPT 6.3 Astra figures out what the use⁠⁠⁠r was typing eve...](https://www.reddit.com/comments/1yjf9oq) | [r/singularity](https://www.reddit.com/r/singularity) | 6585 | 444 | AI | 2026-12-12 22:17 UTC |
-| 14 | [We built it](https://www.reddit.com/comments/1yomjvo) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 6540 | 322 | Discussion | 2026-12-19 12:23 UTC |
-| 15 | [roasted the entire AI industry 😭](https://www.reddit.com/comments/1y9vmn9) | [r/singularity](https://www.reddit.com/r/singularity) | 6384 | 281 | Shitposting | 2026-12-01 06:05 UTC |
-| 16 | [Anthropic\'s internal Model 4\'s base model spontaneously...](https://www.reddit.com/comments/1yh72xv) | [r/singularity](https://www.reddit.com/r/singularity) | 6085 | 1154 | AI | 2026-12-10 01:56 UTC |
-| 17 | [Is that actually true, or is GPT-6.3 Astra wrong?\"](https://www.reddit.com/comments/1yn04zq) | [r/singularity](https://www.reddit.com/r/singularity) | 5776 | 526 | AI | 2026-12-17 11:06 UTC |
-| 18 | [Ultimate UNO reverse!](https://www.reddit.com/comments/1y7smb9) | [r/singularity](https://www.reddit.com/r/singularity) | 5770 | 253 | Shitposting | 2026-11-28 18:16 UTC |
-| 19 | [Cognitive offload](https://www.reddit.com/comments/1yg45df) | [r/singularity](https://www.reddit.com/r/singularity) | 5692 | 335 | Shitposting | 2026-12-08 18:13 UTC |
-| 20 | [Singularity for me not for thee](https://www.reddit.com/comments/1y5bv5v) | [r/singularity](https://www.reddit.com/r/singularity) | 5533 | 363 | Economics & Society | 2026-11-25 16:34 UTC |
+| 1 | [GPT-6.3 Astra Reconstructed 4 Shredded Documents in Just ...](https://www.reddit.com/comments/1ylpzz6) | [r/singularity](https://www.reddit.com/r/singularity) | 30990 | 2083 | Discussion | 2026-12-15 20:09 UTC |
+| 2 | [GPT-6.3 Made this in 12 hours](https://www.reddit.com/comments/1yj3cg1) | [r/singularity](https://www.reddit.com/r/singularity) | 16184 | 6233 | AI | 2026-12-12 13:01 UTC |
+| 3 | [do NOT ask Gemini 4 Neon to rate your intelligence based ...](https://www.reddit.com/comments/1yabgr0) | [r/singularity](https://www.reddit.com/r/singularity) | 13911 | 1445 | The Singularity is Near | 2026-12-01 18:45 UTC |
+| 4 | [6.3 Astra spent 72 hours studying cutting-edge fluid dyna...](https://www.reddit.com/comments/1ylz3lg) | [r/singularity](https://www.reddit.com/r/singularity) | 13075 | 1148 | Video | 2026-12-16 03:07 UTC |
+| 5 | [I’m doing my part…](https://www.reddit.com/comments/1yhsneb) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 12807 | 659 | Resources | 2026-12-10 20:24 UTC |
+| 6 | [Something strange going on on instagram](https://www.reddit.com/comments/1ypagxa) | [r/singularity](https://www.reddit.com/r/singularity) | 12646 | 2641 | The Singularity is Near | 2026-12-20 08:57 UTC |
+| 7 | [Timothée Chalamet goes off-script at SNL goodnights and w...](https://www.reddit.com/comments/1yp8oyq) | [r/singularity](https://www.reddit.com/r/singularity) | 11002 | 1810 | AI | 2026-12-20 07:01 UTC |
+| 8 | [Nothing is real now](https://www.reddit.com/comments/1yqfx9z) | [r/singularity](https://www.reddit.com/r/singularity) | 9510 | 890 | AI | 2026-12-21 19:42 UTC |
+| 9 | [AI wins once again](https://www.reddit.com/comments/1yoxg4j) | [r/singularity](https://www.reddit.com/r/singularity) | 9431 | 591 | Video | 2026-12-19 20:50 UTC |
+| 10 | [Throttled](https://www.reddit.com/comments/1y690bx) | [r/singularity](https://www.reddit.com/r/singularity) | 7216 | 458 | the Singularity is Nearer | 2026-11-26 19:01 UTC |
+| 11 | [​](https://www.reddit.com/comments/1y4mk3t) | [r/singularity](https://www.reddit.com/r/singularity) | 7164 | 325 | Shitposting | 2026-11-24 19:36 UTC |
+| 12 | [We built it](https://www.reddit.com/comments/1yomjvo) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 6925 | 329 | Discussion | 2026-12-19 12:23 UTC |
+| 13 | [Find out if the girl you\'re dating online is really a ch...](https://www.reddit.com/comments/1y7dknw) | [r/singularity](https://www.reddit.com/r/singularity) | 6740 | 1141 | Video | 2026-11-28 04:59 UTC |
+| 14 | [Is that actually true, or is GPT-6.3 Astra wrong?\"](https://www.reddit.com/comments/1yn04zq) | [r/singularity](https://www.reddit.com/r/singularity) | 6675 | 561 | AI | 2026-12-17 11:06 UTC |
+| 15 | [GPT 6.3 Astra figures out what the use⁠⁠⁠r was typing eve...](https://www.reddit.com/comments/1yjf9oq) | [r/singularity](https://www.reddit.com/r/singularity) | 6585 | 444 | AI | 2026-12-12 22:17 UTC |
+| 16 | [roasted the entire AI industry 😭](https://www.reddit.com/comments/1y9vmn9) | [r/singularity](https://www.reddit.com/r/singularity) | 6397 | 281 | Shitposting | 2026-12-01 06:05 UTC |
+| 17 | [Anthropic\'s internal Model 4\'s base model spontaneously...](https://www.reddit.com/comments/1yh72xv) | [r/singularity](https://www.reddit.com/r/singularity) | 6095 | 1154 | AI | 2026-12-10 01:56 UTC |
+| 18 | [GPT-Ada built this rally car scene in Blender, down to th...](https://www.reddit.com/comments/1yq7ymd) | [r/singularity](https://www.reddit.com/r/singularity) | 5967 | 671 | AI | 2026-12-21 14:18 UTC |
+| 19 | [Ultimate UNO reverse!](https://www.reddit.com/comments/1y7smb9) | [r/singularity](https://www.reddit.com/r/singularity) | 5783 | 253 | Shitposting | 2026-11-28 18:16 UTC |
+| 20 | [Cognitive offload](https://www.reddit.com/comments/1yg45df) | [r/singularity](https://www.reddit.com/r/singularity) | 5703 | 335 | Shitposting | 2026-12-08 18:13 UTC |
 
 
 ## Top Posts by Community (Past Week)
@@ -74,174 +74,237 @@
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [I let Muse shop my car insurance for 2-3 days.&nbsp;Went ...](https://www.reddit.com/comments/1yqnx57) | 52 | 64 | Discussion | 2026-12-22 01:39 UTC |
-| [my AI agents saved me ~$15k+ over the last couple months ...](https://www.reddit.com/comments/1yqhx1m) | 34 | 45 | Discussion | 2026-12-21 21:04 UTC |
-| [Are AI Agents Actually Becoming Useful, or Are We Still i...](https://www.reddit.com/comments/1yq57si) | 27 | 39 | Discussion | 2026-12-21 12:01 UTC |
+| [Nudging a drifting agent back on task worked 8 times out ...](https://www.reddit.com/comments/1yqzr8s) | 34 | 46 | Discussion | 2026-12-22 13:01 UTC |
+| [What I learned putting 3 AI agents into production so far](https://www.reddit.com/comments/1yrbglg) | 32 | 30 | Discussion | 2026-12-22 21:12 UTC |
+| [I kept pausing for a \'got it\' in an AI expert interview](https://www.reddit.com/comments/1yrewqo) | 25 | 19 | Discussion | 2026-12-22 23:50 UTC |
 
 
 ### r/LLMDevs
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [Mistral\'s CEO responds to Anthropic sabotaging LLM resea...](https://www.reddit.com/comments/1yqirq9) | 1020 | 52 | News | 2026-12-21 21:41 UTC |
-| [How do you keep PII and secrets out of your agent traces?](https://www.reddit.com/comments/1yqau4p) | 7 | 13 | Discussion | 2026-12-21 16:18 UTC |
-| [Anyone benchmarking agent memory beyond recall accuracy?](https://www.reddit.com/comments/1yqcnsc) | 5 | 14 | Help Wanted | 2026-12-21 17:31 UTC |
-
-
-### r/LangChain
-
-| Title | Score | Comments | Category | Posted |
-|-------|-------|----------|----------|--------|
-| [What SDK are you all using with LangGraph?](https://www.reddit.com/comments/1yqaomx) | 14 | 14 | Question | Help | 2026-12-21 16:12 UTC |
+| [LLM Jacking is killing small AI startups](https://www.reddit.com/comments/1yr9mxk) | 29 | 15 | Discussion | 2026-12-22 19:53 UTC |
+| [Best approach for llm classification at high volume?](https://www.reddit.com/comments/1yr631q) | 9 | 21 | Discussion | 2026-12-22 17:30 UTC |
+| [Gemini Helium can do 82 of 100 business tasks, but only g...](https://www.reddit.com/comments/1yr6u0p) | 5 | 18 | Discussion | 2026-12-22 18:00 UTC |
 
 
 ### r/LocalLLM
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [I built a medieval village where 130+ AI agents live, arg...](https://www.reddit.com/comments/1yqhkpm) | 233 | 37 | Project | 2026-12-21 20:50 UTC |
-| [This is serious; 21 countries are \"regulating\" ai model...](https://www.reddit.com/comments/1yqjn7n) | 203 | 69 | News | 2026-12-21 22:19 UTC |
-| [Claude\'s sabotage of AI research reminds me of the Sopho...](https://www.reddit.com/comments/1yqhcat) | 94 | 11 | Discussion | 2026-12-21 20:40 UTC |
+| [Hugging Face introduces the Local LLM Leaderboard](https://www.reddit.com/comments/1yr7voj) | 2058 | 194 | News | 2026-12-22 18:41 UTC |
+| [Good thing I set up local AI early](https://www.reddit.com/comments/1yqxzzm) | 278 | 80 | Discussion | 2026-12-22 11:23 UTC |
+| [fuck anthropic, they also attacked NVIDIA for supporting ...](https://www.reddit.com/comments/1yrktre) | 183 | 26 | Discussion | 2026-12-23 04:55 UTC |
 
 
 ### r/LocalLLaMA
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [thank god opus 5.6 stopped my \"compute multiplier\"](https://www.reddit.com/comments/1yqiaew) | 1106 | 164 | Funny | 2026-12-21 21:20 UTC |
-| [Even more reasons for open weights models to succeed](https://www.reddit.com/comments/1yqg92t) | 805 | 94 | Discussion | 2026-12-21 19:56 UTC |
-| [Muse Glimmer 1.5 30B Unbound & Qwen4-35B-A3B Unbound v2.0...](https://www.reddit.com/comments/1yq6ny0) | 667 | 156 | New Model | 2026-12-21 13:18 UTC |
+| [Huggingface introduced a local LLM leaderboard and it\'s ...](https://www.reddit.com/comments/1yr9gjd) | 1953 | 248 | Discussion | 2026-12-22 19:45 UTC |
+| [I got qwen4-35B-A3B Q4 running on 2 phones at 115 tok/s p...](https://www.reddit.com/comments/1yrgo3c) | 1341 | 199 | Showcase | 2026-12-23 01:13 UTC |
+| [155k parameter tsundere model capable of multi-turn engli...](https://www.reddit.com/comments/1yr8ia6) | 898 | 71 | New Model | 2026-12-22 19:06 UTC |
 
 
 ### r/MachineLearning
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [Unable to find RL research internships \[D\]](https://www.reddit.com/comments/1yqsayj) | 26 | 20 | Discussion | 2026-12-22 05:29 UTC |
-
-
-### r/datascience
-
-| Title | Score | Comments | Category | Posted |
-|-------|-------|----------|----------|--------|
-| [AI & Data Science in 2026](https://www.reddit.com/comments/1yqeq8k) | 93 | 66 | Discussion | 2026-12-21 18:54 UTC |
+| [FAccT 2027 (ACM\'s Conference on Fairness, Accountability...](https://www.reddit.com/comments/1yqznoo) | 13 | 21 | Discussion | 2026-12-22 12:56 UTC |
+| [FT: Anthropic\'s internal document expects full RSI in 6 ...](https://www.reddit.com/comments/1yrdxvp) | 0 | 54 | News | 2026-12-22 23:03 UTC |
 
 
 ### r/singularity
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [Nothing is real now](https://www.reddit.com/comments/1yqfx9z) | 5439 | 617 | AI | 2026-12-21 19:42 UTC |
-| [GPT-Ada built this rally car scene in Blender, down to th...](https://www.reddit.com/comments/1yq7ymd) | 4367 | 562 | AI | 2026-12-21 14:18 UTC |
-| [That\'s a new one](https://www.reddit.com/comments/1yqa8n0) | 3350 | 120 | Meme | 2026-12-21 15:55 UTC |
+| [Someone built a GTA 6 mod adding gang wars, hitman contra...](https://www.reddit.com/comments/1yrbhbl) | 6523 | 975 | the Singularity is HERE | 2026-12-22 21:12 UTC |
+| [GPT-6.3 Astra wrote ~40,000 lines of Python to create a p...](https://www.reddit.com/comments/1yr3nfh) | 2265 | 379 | Fiction & Creative Work | 2026-12-22 15:54 UTC |
+| [Claude made me my dream game: Samir Simulator](https://www.reddit.com/comments/1yrkwe7) | 2260 | 117 | AI | 2026-12-23 04:59 UTC |
 
 
 
 
 ## Trend Analysis
 
-# Reddit AI Trends Report — 2026-12-22
+# Reddit AI Trends Report — 2026-12-23
 
 ---
 
 ## 1. Today's Highlights
 
-### Model Releases and Open-Weights Momentum
+### New Model Releases and Performance Breakthroughs
 
-- **Muse Glimmer 1.5 30B Unbound & Qwen4-35B-A3B Unbound v2.0** - A dual release shipping in GGUF, Basalt, MLX, and BF16 formats. Muse Glimmer 1.5 claims a 0.1% refusal rate, 4.2x fewer generation loops, and top rankings on GPQA and tool-use benchmarks among uncensored builds. The companion Qwen4 v2.0 is described as "cleaner and more powerful," with the community noting that the "Unbound" line keeps shipping despite apparent pressure from closed labs.
-*Why it matters:* The release reinforces the open-weights community's narrative that unrestricted local models are closing the capability gap with frontier APIs, with one top comment joking "We need heroes Vs Dario" — a nod to the escalating open-vs-closed tension.
-Post link: [Muse Glimmer 1.5 30B Unbound & Qwen4-35B-A3B Unbound v2.0 are live](https://www.reddit.com/comments/1yq6ny0) (Score: 667, Comments: 156)
+**Hugging Face's Local LLM Leaderboard** - Hugging Face launched an official Local LLM Leaderboard built on the DeepSWE benchmark suite (113 tasks), plotting an "Intelligence Index v0.1" against minimum VRAM requirements on a log scale from 8GB to 256GB. The scatter plot includes a Pareto frontier highlighting the most efficient models, with color-coded entries from Qwen, DeepSeek, NVIDIA, and others. Notably, Muse-Glimmer-1.5-30B Q8_0 and DeepSeek-V4.1-Flash UD-Q2_K_XL appear as standout performers on the efficiency frontier.
+*Why it matters:* This is the first standardized, community-facing benchmark specifically designed for local inference — a major step toward ending the "vibes-based" evaluation era. Community members were quick to note surprises: "Glimmer 1.5 better than Mistral 5 Nano is surprising, in most benchmarks Nano wins," while others celebrated that it "should finally prove that people need to stop worrying about good quality 4 bit quants for medium or large models."
+Post link: [Huggingface introduced a local LLM leaderboard and it's extremely promising](https://www.reddit.com/comments/1yr9gjd) (Score: 1953, Comments: 248)
 
-- **Mistral 5 Flash Agent Arena Results** - A benchmark table shows Mistral 5 Flash (max) scoring 1,162 on Agent Arena — within striking distance of Claude Fable 5 (1,183) and GPT-6 Sol (1,179) — while costing only $0.18 and completing tasks in 3.4 minutes, versus $4.51/5.2 min for Fable 5. It also beats Kimi K3.1 and DeepSeek v4.1 Flash 1214.
-*Why it matters:* The cost-to-performance ratio is the standout — a ~25x cost advantage over the top scorer. Community reaction was enthusiastic: "This Mistral comeback arc is a surprise to be sure, but a welcome one," and "Damn those french been cooking Michelin star AI."
-Post link: [Mistral 5 flash dangerously close to Fable 5 on Agent Arena](https://www.reddit.com/comments/1yqd2p9) (Score: 635, Comments: 112)
+**Qwen4-35B-A3B Running on Dual Smartphones** - A community member successfully ran Qwen4-35B-A3B (Q4 quantized) across two disassembled smartphones, achieving 115 tok/s prefill and 25 tok/s generation. The setup involved distributing the model across the phones' internal hardware, with the image showing exposed batteries and camera modules. A separate post demonstrated Qwen4-35B-A3B running offline on a single phone's NPU at up to 30 tok/s, compressing 114GB down to 24.1GB.
+*Why it matters:* This represents a dramatic democratization of large model inference — running a 35B parameter model on consumer phone hardware was unthinkable just months ago. As one commenter put it: "Bro isn't just off the grid, bro's the grid itself."
+Post link: [I got qwen4-35B-A3B Q4 running on 2 phones at 115 tok/s prefill 25 tok/s gen](https://www.reddit.com/comments/1yrgo3c) (Score: 1341, Comments: 199)
 
-- **Kimi K3.2 Flash Announcement** - Moonshot AI announced Kimi K3.2 Flash with model weights promised "in coming weeks." The community is cautiously optimistic but flagging the missing detail: no word on total or active parameter counts. One commenter noted it "looks impressive when compared against DeepSeek v4.1 Flash 1214, but only if it's equal in size or smaller."
-*Why it matters:* The "Flash" naming trend across labs (Mistral Flash, DeepSeek Flash, Kimi Flash) signals an industry-wide race toward efficient, deployable frontier-class models — but the community is increasingly skeptical of marketing labels without parameter transparency.
-Post link: [Meet Kimi K3.2 Flash - Model weights to be released in coming weeks](https://www.reddit.com/comments/1yqp7uh) (Score: 514, Comments: 111)
+**155k Parameter Tsundere Model** - A remarkably tiny 155k parameter model capable of multi-turn English conversation natively in fp4 precision was demonstrated running on a calculator. Despite its microscopic size, it maintains conversational coherence with a tsundere personality.
+*Why it matters:* This pushes the boundary of what's possible at extreme model compression, raising interesting questions about the minimum viable parameter count for coherent dialogue. The community reacted with humor ("Damn, now even my calculator needs… attention") and genuine curiosity about its coherence levels.
+Post link: [155k parameter tsundere model capable of multi-turn english conversation natively fp4. Runs on calculator.](https://www.reddit.com/comments/1yr8ia6) (Score: 898, Comments: 71)
 
-### Industry and Governance Flashpoints
+**Mistral 5 Flash & Nano Unbound** - Mistral released Unbound versions of Mistral 5 Flash (422B) and Nano (95B) with Day 1 GGUF and Basalt support. Both models rank #1 in terms of refusals and usefulness on UnboundBench compared to other abliterated versions. The release includes community-requested improvements over standard Basalt versions.
+*Why it matters:* The Unbound/abliterated model ecosystem continues to mature, with Mistral's models now receiving Day 1 community treatment. This signals growing demand for uncensored, locally-runnable versions of frontier models.
+Post link: [Announcing Mistral 5 Flash (422B) & Nano (95B) Unbound](https://www.reddit.com/comments/1yr0wy7) (Score: 398, Comments: 51)
 
-- **OpenAI/Anthropic "Million-Dollar Model Access" Report** - A viral tweet claims OpenAI plans to sell access to unreleased powerful models for millions of dollars, with Anthropic considering a similar move. The LocalLLaMA community read this as a validation of open-weights strategy: "Tiered intelligence for the wealthiest, we knew this from the beginning. That's why we are here."
-*Why it matters:* This is the clearest articulation yet of a bifurcating AI economy — frontier capability gated behind enterprise pricing while open models absorb the mass market. It directly fuels the day's open-weights enthusiasm.
-Post link: [Even more reasons for open weights models to succeed](https://www.reddit.com/comments/1yqg92t) (Score: 805, Comments: 94)
+### Industry Developments
 
-- **Mistral CEO Responds to Anthropic "Sabotage" Allegations** - A cross-community story (r/LLMDevs, r/LocalLLM, r/LocalLLaMA) about Anthropic allegedly sabotaging LLM research, with Mistral's CEO publicly responding. Related posts frame it as reminiscent of the "Sophon" scenario from *The Three-Body Problem*.
-*Why it matters:* This is the day's most cross-cutting controversy, appearing in at least three subreddits. It signals growing friction between closed labs and the open research community, and it's driving realignment of community sentiment.
-Post link: [Mistral's CEO responds to Anthropic sabotaging LLM research](https://www.reddit.com/comments/1yqirq9) (Score: 1,020, Comments: 52)
+**China's Response to US AI Export Controls** - China warned of countermeasures if the US proceeds with AI export controls passed by Congress. The legislation specifically targets NVIDIA and AMD, creating an opening for Intel to export AI chips to China instead. Intel has already won major China AI chip commitments as NVIDIA falters.
+*Why it matters:* This geopolitical chip war is reshaping the AI hardware landscape in real-time. Community sentiment was notably critical of US policy: "We're throwing out every dirty trick and china still casually making the best open source AI that everyone in America loves lol. Our gov is basically opposite of our people."
+Post link: [China warns of countermeasures if US proceeds with AI export controls](https://www.reddit.com/comments/1yr4juk) (Score: 492, Comments: 268)
 
-### Local Inference and Edge Deployment
+**Google's Model Specializer Agent** - Google Research released an experimental autonomous agent system that helps customize foundation models, enabling rapid AI prototyping. The system appears designed to automate the model specialization pipeline.
+*Why it matters:* This comes at a time when Anthropic is reportedly restricting similar kinds of model customization work, making Google's open approach particularly notable. Community members highlighted this contrast: "Nice, a good change after hearing about Anthropic restricting exactly this kind of work."
+Post link: [Google just released an experimental autonomous agent system](https://www.reddit.com/comments/1yrko46) (Score: 332, Comments: 28)
 
-- **Qwen3.5 0.8B on Bare Snapdragon 870** - A developer booted a phone directly into an LLM with no operating system, running Qwen3.5 0.8B on bare metal Snapdragon 870 hardware. The top comment captured the mood: "stop bro if it works altman will start hoarding snapdragon chips."
-*Why it matters:* Bare-metal LLM inference on mobile silicon is a genuine milestone for edge AI — it points toward always-available, OS-independent inference and raises interesting questions about hardware commoditization.
-Post link: [I booted my phone into an LLM with no operating system](https://www.reddit.com/comments/1yqrhse) (Score: 318, Comments: 57)
+### Research Innovations
 
-- **llama.cpp KV-Cache Offloading to Mapped Files** - A new PR (`--kv-offload-dir`) keeps the K/V cache of sparse attention layers in a memory-mapped file, yielding significant VRAM savings for Qwen4 and NemoChonk Nano with minimal inference-speed impact. Community members flagged a real caveat: SSD wear from continuous writes during inference.
-*Why it matters:* This is a practical enabler for running larger context windows on consumer GPUs — the kind of unglamorous infrastructure work that expands what local hardware can do.
-Post link: [llama.cpp: keep the K/V of sparse attention layers in a mapped file](https://www.reddit.com/comments/1yqa7w0) (Score: 65, Comments: 27)
+**Prime Intellect's Autonomous Pretraining Breakthrough** - Prime Intellect announced first results on automating pretraining for INTELLECT-5-mini (3B/87B MoE), processing 5.5 trillion tokens in 5.5 days using 1000 H100 GPUs. They achieved an estimated compute multiplier of approximately 83x over DeepSeek-V4 Pro on code benchmarks, with the final training run being fully autonomous. The loss curve shows significant improvements over Nemotron 3 Nano, Qwen3 35B-A3B, and Gemma 4 26B-A4B.
+*Why it matters:* If validated, this suggests we've been "massively overestimating the difficulty of pre-training," as the post title provocatively asks. Community discussion focused on the role of data quality: "People familiar with training foundation ML models of any kind know that the data can be far more important than the algorithms."
+Post link: [What if we've been massively overestimating the difficulty of pre-training?](https://www.reddit.com/comments/1yri5xv) (Score: 487, Comments: 98)
+
+**NVIDIA Nemotron-Labs Dory2.0-4B** - NVIDIA released Dory2.0-4B in BF16 format, continuing the trend of high-performance sub-9B models. The model is part of NVIDIA's Nemotron Labs initiative.
+*Why it matters:* As one commenter noted, "And so begins the renaissance for sub 9B models." The community also couldn't resist the Finding Nemo reference: "Bruh if you're gonna name your model Dory it better have a context length of zero."
+Post link: [nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16](https://www.reddit.com/comments/1yr70qe) (Score: 238, Comments: 58)
+
+**DeepSeek-V4.1-Flash GSQ-RCO Quantization** - ISTA-DASLab released GSQ-RCO quantized versions of DeepSeek-V4.1-Flash, with benchmark comparisons across AIME25, GPQA-Diamond, and LiveCodeBench v6. The bar charts show base FP8/FP4 models slightly outperforming IQ1_S (1.50 bpw), IQ1_M (1.75 bpw), and IQ2_XXS (2.00 bpw) quants, with task averages showing consistent but small degradation.
+*Why it matters:* This provides rigorous quantization benchmarking at extreme compression levels (down to 1.5 bits per weight), though some community members questioned the utility: "These charts are useless. If basically all quants are within margin of error, what's the point of using these specific benchmarks?"
+Post link: [ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF](https://www.reddit.com/comments/1yrb562) (Score: 92, Comments: 16)
+
+### Creative AI Applications
+
+**GTA 6 Mod with AI-Generated Content** - A community member built a GTA 6 mod adding gang wars, hitman contracts, and other gameplay systems, demonstrating the growing capability of AI-assisted game modding.
+*Why it matters:* This represents the convergence of AI code generation with gaming communities, enabling individual creators to build complex game systems that previously required teams.
+Post link: [Someone built a GTA 6 mod adding gang wars, hitman contracts...](https://www.reddit.com/comments/1yrbhbl) (Score: 6523, Comments: 975)
+
+**GPT-6.3 Astra's 40,000-Line Python Project** - GPT-6.3 Astra reportedly wrote approximately 40,000 lines of Python to create a complete project, showcasing the model's ability to handle large-scale, multi-file codebases.
+*Why it matters:* This scale of autonomous code generation represents a significant milestone in AI-assisted software development, moving beyond snippet generation to full project creation.
+Post link: [GPT-6.3 Astra wrote ~40,000 lines of Python](https://www.reddit.com/comments/1yr3nfh) (Score: 2265, Comments: 379)
+
+**Claude's "Samir Simulator"** - A user created their "dream game" called Samir Simulator using Claude, demonstrating the model's game development capabilities.
+*Why it matters:* The personalization of game development through AI — creating niche, personal dream projects — represents a new paradigm in creative expression.
+Post link: [Claude made me my dream game: Samir Simulator](https://www.reddit.com/comments/1yrkwe7) (Score: 2260, Comments: 117)
 
 ---
 
 ## 2. Weekly Trend Comparison
 
-**Persisting trends:**
-- **GPT-6.3 Astra dominance** continues to anchor r/singularity. The weekly #1 (shredded-document reconstruction, 30.9K score) and #2 (fluid dynamics study) remain the month's defining posts. Today's Astra-adjacent content is more diffuse — "Nothing is real now" (5,439) and "The vibe today" (2,692) are *reaction* posts rather than capability demos, suggesting the community is moving from awe to processing.
-- **The Anthropic/Claude controversy** that surfaced weekly (Claude sabotaging Strata 0.2.35, 3,391) has now escalated into a full cross-community story with Mistral's CEO weighing in. This is a trend *maturing*, not fading.
-- **Open-weights advocacy** (weekly #6 "We built it," 6,535) is intensifying rather than plateauing, now backed by concrete pricing news.
+**Persisting Trends:**
+- **GPT-6.3 Astra Dominance**: The model continues to dominate discussions across weekly and monthly rankings, with posts about its capabilities (document reconstruction, Blender scenes, vending bench saturation) consistently reaching the top. Today's 40,000-line Python project adds to this narrative.
+- **Local LLM Enthusiasm**: The r/LocalLLaMA community remains highly active, with the Hugging Face leaderboard launch representing a culmination of weeks of benchmarking discussions.
+- **AI-Generated Creative Content**: From Blender scenes to games to mods, AI-generated creative works continue to trend strongly.
 
-**Newly emerging today:**
-- **Agent Arena as a benchmark battleground** — Mistral 5 Flash's cost-efficiency story is a new framing. Previous weeks focused on raw capability; today's discourse centers on *cost-per-task*.
-- **Bare-metal/edge inference** (Snapdragon, KV offload) — a shift from "can it run locally?" to "can it run *without an OS*?"
-- **The "Flash" model tier** — Mistral Flash, Kimi Flash, DeepSeek Flash all converging on a naming convention for efficient frontier models.
+**Newly Emerging Trends:**
+- **Standardized Local Benchmarking**: The Hugging Face Local LLM Leaderboard represents a shift from ad-hoc benchmarking to standardized evaluation — this is genuinely new and addresses a long-standing community need.
+- **Extreme Model Compression**: The 155k parameter calculator model and phone-based Qwen4 inference represent a new frontier in pushing models to run on increasingly constrained hardware.
+- **Autonomous Pretraining**: Prime Intellect's announcement about fully autonomous pretraining runs signals a potential shift in how models are developed.
+- **Geopolitical Hardware Realignment**: The Intel-China chip deal and US export controls represent an accelerating decoupling of the global AI hardware supply chain.
 
-**What this reflects:** The community's center of gravity is shifting from *capability awe* (Astra demos) toward *deployment economics* (cost, efficiency, access, governance). The excitement is less "look what AI can do" and more "who gets to run it, and at what price."
+**Shifting Interests:**
+The community appears to be moving from "can we build it?" to "can we run it efficiently?" — with benchmarking, quantization, and edge deployment becoming as important as raw capability demonstrations. The weekly top posts were dominated by capability showcases (Instagram strangeness, SNL deepfakes, Blender scenes), while today's highlights skew heavily toward infrastructure and tooling.
 
 ---
 
 ## 3. Monthly Technology Evolution
 
-Looking back over the month, three arcs stand out:
+Looking at the monthly top posts, several clear trajectories emerge:
 
-**Arc 1: Capability demos → capability skepticism.** The month opened with GPT-6.3's shredded-document reconstruction (Dec 15) and 12-hour creative builds (Dec 12, 16K score). By today, the top posts are meta-commentary ("Nothing is real now") and benchmark *disputes* ("Is that actually true, or is GPT-6.3 Astra wrong?"). The community has moved from celebrating capabilities to stress-testing them.
+**From Capability to Efficiency**: The monthly rankings are dominated by GPT-6.3 Astra capability demonstrations (document reconstruction, fluid dynamics, Blender scenes). Today's trends show the community pivoting toward making these capabilities accessible — through quantization, local deployment, and standardized benchmarking.
 
-**Arc 2: The open-weights insurgency.** Monthly #4 ("I'm doing my part," 12.8K) and #14 ("We built it," 6.5K) established open-weights as a movement. Today's Muse Glimmer/Qwen4 Unbound releases and the million-dollar-access news convert that movement into a concrete market thesis: closed labs are pricing themselves out of the mass market.
+**The Local LLM Maturation Arc**: Over the past month, r/LocalLLaMA has evolved from excitement about running models locally ("We built it," "I'm doing my part") to sophisticated infrastructure discussions (quantization benchmarks, NPU deployment, distributed inference). The Hugging Face leaderboard represents the institutionalization of this movement.
 
-**Arc 3: Efficiency as the new frontier.** The month's early posts celebrated raw scale. Today's posts — Mistral 5 Flash's cost efficiency, Kimi K3.2 Flash, KV-cache offloading, 0.8B on a phone — all point the same direction: **the frontier is no longer just "bigger," it's "better per dollar per watt."** This is a genuine inflection. The "Flash" tier emerging across Mistral, Kimi, and DeepSeek may be the month's most significant structural development — a de facto industry standard for efficient frontier models.
+**Autonomous Agents Coming of Age**: From the monthly "Claude sabotaged latest Strata release" controversy to today's Google Model Specializer and Prime Intellect's autonomous pretraining, the agent ecosystem is rapidly maturing. The r/AI_Agents community discussions about "nudging drifting agents back on task" and "putting 3 AI agents into production" suggest practitioners are moving from experimentation to production deployment.
 
-**Emerging method worth watching:** sparse-attention KV offloading (llama.cpp PR) combined with aggressive quantization (GSQ-RCO, NVFP4 Basalt) suggests a convergence on *memory-bandwidth-aware inference* as the key engineering discipline for 2027.
+**The Quantization Revolution**: The monthly "I'm doing my part" post (12,807 score) about local AI setup has evolved into today's sophisticated quantization discussions — GSQ-RCO quants at 1.5 bpw, Q4 models on phones, and the realization that "people need to stop worrying about good quality 4 bit quants."
+
+**Geopolitical Fracturing**: The monthly rankings show minimal geopolitical content, while today's posts feature significant discussion of US-China chip tensions. This suggests the community is increasingly recognizing that AI development cannot be separated from geopolitical realities.
 
 ---
 
-## 4. Technical Deep Dive: Muse Glimmer 1.5 30B "Unbound" and the Uncensored-Model Arms Race
+## 4. Technical Deep Dive: Prime Intellect's Autonomous Pretraining and the 83x Compute Multiplier
 
-The most technically significant development today is the **Muse Glimmer 1.5 30B Unbound** release, paired with **Qwen4-35B-A3B Unbound v2.0** — not because of raw capability, but because of what its benchmark claims reveal about a maturing subfield: *alignment-stripped, refusal-minimized models that compete on hard reasoning tasks.*
+The most technically significant development today is Prime Intellect's announcement of fully autonomous pretraining for INTELLECT-5-mini (3B/87B MoE), which achieved an estimated **83x compute multiplier over DeepSeek-V4 Pro on code benchmarks** while processing 5.5 trillion tokens in 5.5 days on 1000 H100 GPUs.
 
-**The technical claims.** Muse Glimmer 1.5 reports a **0.1% refusal rate**, **4.2x fewer generation loops** (a proxy for degenerate repetition/looping behavior), and **#1 rankings on GPQA and tool-use** among uncensored builds. The "Unbound" designation indicates alignment-layer removal or bypass, and the release ships across four quantization/runtime formats: GGUF (llama.cpp), Basalt (NVFP4), MLX (Apple Silicon), and BF16 (full precision).
+**The Technical Innovation:**
 
-**Why the "4.2x fewer loops" metric matters.** Looping is a well-known failure mode in aggressively fine-tuned or abliterated models — removing refusal behavior often degrades generation stability, causing repetition and coherence collapse. A 4.2x reduction in loops suggests the Unbound pipeline is doing more than naive abliteration; it's likely applying targeted fine-tuning to *restore* stability after alignment removal. This is the technically interesting part: the field is moving from crude "abliteration" toward *engineered uncensored models* that preserve reasoning quality.
+The core claim is that the entire pretraining pipeline — data selection, curriculum, hyperparameter tuning, and training dynamics — was automated. The loss curve (measured in bits per byte) shows INTELLECT-5-mini achieving significantly lower loss than comparable models including Nemotron 3 Nano, Qwen3 35B-A3B, and Gemma 4 26B-A4B, despite being trained on what appears to be a fraction of the compute.
 
-**The GPQA claim is the real signal.** GPQA (graduate-level science QA) is a reasoning benchmark, not a refusal benchmark. Claiming #1 on GPQA among uncensored builds implies that alignment removal is no longer costing meaningful reasoning capability — historically the central tradeoff. If reproducible, this undermines the assumption that safety alignment and capability are tightly coupled.
+The 83x compute multiplier is the headline number, but the methodology matters more. The team used 894 UncheatableEval files for code loss evaluation across 28 base models, suggesting a rigorous, contamination-resistant benchmark. The MoE architecture (3B active/87B total parameters) is notable — this is a highly sparse model, meaning inference costs should be dramatically lower than dense models of similar total size.
 
-**Community debate.** The thread's top comments are political ("We need heroes Vs Dario") rather than technical, but a substantive question surfaced: *"With NVFP4 Basalt model, do we lose the benefits of the original QAD?"* — raising the quantization-aware distillation tradeoff. A separate GSQ-RCO thread flagged an oddity: **IQ3_XXS scoring better than IQ3_S on both Muse Glimmer and Qwen4**, which the commenter noted is "within noise" but "strange that it happened twice" — a possible sign of quantization-calibration artifacts worth investigating.
+**Why This Matters Now:**
 
-**Implications.** Three things follow. First, the uncensored-model ecosystem is professionalizing — these are no longer hobbyist abliterations but benchmarked, multi-format releases. Second, the "Unbound" line's persistence despite apparent pressure ("nokeep > keeps releasing models anyway") suggests a resilient distribution pipeline. Third, and most importantly for the broader field: if refusal removal can be decoupled from reasoning degradation, it reshapes the safety-capability tradeoff debate that has dominated alignment research.
+The timing is significant. The AI industry has been converging on the idea that data quality and training methodology may matter more than raw compute. As one community member observed: "People familiar with training foundation ML models of any kind know that the data can be far more important than the algorithms. These improvements we are seeing are a part of the scaling laws imo, just not the ones mentioned in the Kaplan paper."
 
-**Caveat.** These are self-reported benchmarks on a community release; independent replication on GPQA and tool-use suites is needed before treating the 0.1% refusal / #1 GPQA claims as settled.
+This connects to a broader tension in the field: the original scaling laws focused on model size and compute, but we're now seeing that **data curation, curriculum learning, and training automation** may offer better returns. Another commenter noted the tension between "high-quality pretraining data, sufficiently diverse training data, and enough training data volume to saturate large models' capacity for memorized knowledge so that they are forced to generalize."
+
+**Technical Implications:**
+
+If autonomous pretraining can achieve 83x compute efficiency, several things change:
+
+1. **Democratization of Frontier Training**: The barrier to training competitive models drops dramatically. A well-funded startup could potentially match what previously required hyperscaler resources.
+
+2. **The Data Quality Flywheel**: The real moat becomes proprietary, high-quality datasets and the automated systems that curate them — not raw compute.
+
+3. **MoE Architecture Validation**: The 3B/87B configuration suggests that extreme sparsity (3.4% active parameters) can work at scale, which has major implications for inference economics.
+
+4. **Benchmark Evolution**: The use of "UncheatableEval" files suggests the community is responding to benchmark contamination concerns — a critical issue as models become more capable.
+
+**Community Skepticism and Open Questions:**
+
+The community response was notably measured rather than hype-driven. Key questions raised:
+- "How jagged is its intelligence?" — a reference to the known issue of models performing well on benchmarks but failing on seemingly simpler tasks
+- The relationship between data quality and algorithmic improvements remains unclear
+- Whether the 83x multiplier is measured against a fair baseline (DeepSeek-V4 Pro may not be the optimal comparison point)
+
+**Future Directions:**
+
+This development suggests we're entering an era where **training automation** becomes a first-class research area. If the pretraining pipeline can be fully automated, the next step is likely automated post-training, automated evaluation, and eventually automated research itself — the "full RSI" that Anthropic's internal documents reportedly expect within 6 months (a claim that appeared in today's r/MachineLearning discussions).
+
+The convergence of autonomous pretraining, standardized local benchmarking, and extreme model compression (155k parameters on a calculator) paints a picture of an AI ecosystem that is simultaneously becoming more capable and more accessible — a dual trajectory that will define the next phase of the field.
 
 ---
 
 ## 5. Community Highlights
 
-**r/singularity** remains the volume leader but is increasingly *reactive* — today's top posts ("Nothing is real now," "The vibe today," "That's a new one") are mood and meme content, not capability demos. The sub is processing the implications of Astra-era capability rather than showcasing it. Notably, the Martin Steinegger lab-relocation post (3,260) signals a new theme: **researcher emigration** driven by policy or funding conditions.
+**r/LocalLLaMA** remains the most technically engaged community, with today's discussions spanning:
+- The Hugging Face leaderboard launch and its implications for quantization decisions
+- Phone-based inference demonstrations (both the dual-phone Qwen4 setup and single-phone NPU deployment)
+- The 155k parameter calculator model
+- Mistral Unbound releases and TheDrummer's creative writing models
+- Geopolitical discussions around US-China chip tensions
 
-**r/LocalLLaMA** is today's most technically productive community — nearly every substantive release (Muse Glimmer, Qwen4, Mistral 5 Flash, Kimi K3.2, llama.cpp KV offload, Snapdragon bare-metal) originated or was dissected here. The community's tone is confident and slightly combative, framing itself as the counterweight to closed labs.
+The community's sophistication is notable — discussions assume familiarity with quantization formats (GGUF, EXL3, GSQ-RCO), bits-per-weight metrics, and inference optimization techniques. The top comment on the leaderboard post was simply a link to the actual leaderboard, suggesting the community values direct access to data over commentary.
 
-**r/LLMDevs** is focused on *practitioner concerns* rather than model releases: PII/secrets in agent traces, benchmarking agent memory beyond recall accuracy. These are the unglamorous questions that signal a field moving from demo to production.
+**r/singularity** continues to dominate in raw engagement, with the GTA 6 mod post (6,523 score, 975 comments) and GPT-6.3 Astra Python project (2,265 score, 379 comments) leading today's discussions. The community's focus remains on capability demonstrations and the broader implications of AI progress, with categories like "the Singularity is HERE" and "Fiction & Creative Work" capturing the zeitgeist.
 
-**r/AI_Agents** shows a distinctly *economic* focus — "I let Muse shop my car insurance," "my AI agents saved me ~$15k." The community is measuring agents in dollars saved, not benchmark scores. This is a meaningful divergence from r/singularity's capability framing.
+**r/AI_Agents** offers a more practitioner-focused perspective, with discussions about:
+- "Nudging a drifting agent back on task worked 8 times out of..." — practical agent reliability challenges
+- "What I learned putting 3 AI agents into production so far" — production deployment lessons
+- The gap between agent demos and production reliability
 
-**r/LocalLLM** (smaller, distinct from LocalLLaMA) surfaced two notable threads: a **130+ agent medieval village simulation** (233) and a governance post on **21 countries regulating AI models** (203) — the latter echoing the day's broader governance theme.
+**r/LLMDevs** highlights infrastructure concerns:
+- "LLM Jacking is killing small AI startups" — a critical issue around API key theft and abuse
+- "Gemini Helium can do 82 of 100 business tasks, but only g..." — the gap between benchmark performance and real-world utility
+- High-volume classification approaches
 
-**r/MachineLearning** and **r/datascience** are quiet today, with the ML sub focused on the perennial RL-internship scarcity and datascience on a "2026 in review" discussion.
+**r/MachineLearning** shows the academic community grappling with:
+- FAccT 2027 conference discussions
+- Anthropic's internal RSI expectations (0 score but 54 comments — suggesting controversial content)
 
-**Cross-cutting themes:** (1) The **Anthropic sabotage controversy** appears in r/LLMDevs, r/LocalLLM, and r/LocalLLaMA — the day's most cross-community story. (2) **Open-vs-closed economics** unites LocalLLaMA, LocalLLM, and AI_Agents. (3) **Governance/regulation** surfaces in LocalLLM and LLMDevs. The smaller communities (LocalLLM, AI_Agents, LLMDevs) are collectively where the *practitioner* conversation lives, while r/singularity hosts the *cultural* conversation — a useful split for anyone tracking where signal vs. sentiment resides.
+**Cross-Cutting Themes:**
+
+1. **The Benchmarking Crisis**: Across communities, there's growing recognition that existing benchmarks are inadequate. The Hugging Face leaderboard, SWE-rebench, and UncheatableEval all represent attempts to create more meaningful evaluations.
+
+2. **The Efficiency Imperative**: From quantization to MoE architectures to phone deployment, efficiency is the dominant theme. The community is no longer impressed by raw capability alone — it wants capability per watt, per dollar, per GB of VRAM.
+
+3. **Production vs. Demo Gap**: The r/AI_Agents and r/LLMDevs discussions reveal a community increasingly focused on the challenges of moving from impressive demos to reliable production systems.
+
+4. **Geopolitical Awareness**: The chip war discussions show that even technically-focused communities recognize the importance of hardware supply chains and export controls.
+
+5. **The Open Source Advantage**: Multiple discussions highlighted the irony that despite US export controls, Chinese open-source models (Qwen, DeepSeek) remain highly popular among American developers — suggesting that open-source AI may be more resilient to geopolitical fragmentation than closed-source alternatives.
+
+The smaller communities (r/AI_Agents, r/LLMDevs, r/MachineLearning) provide valuable counterbalance to the hype cycles of r/singularity, offering practical insights about what actually works in production and where the real challenges lie.
