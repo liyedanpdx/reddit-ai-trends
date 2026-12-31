@@ -1,71 +1,71 @@
-# Reddit AI 趋势报告 - 2026-12-30
+# Reddit AI 趋势报告 - 2026-12-31
 
 ## 今日热门帖子
 
 | Title | Community | Score | Comments | Category | Posted |
 |-------|-----------|-------|----------|----------|--------|
-| [I’ve never seen a company try so hard to kill itself as A...](https://www.reddit.com/comments/1ywe3ip) | [r/singularity](https://www.reddit.com/r/singularity) | 5562 | 466 | Shitposting | 2026-12-29 11:46 UTC |
-| [Gemini 4 Carbon and Gemini 4 Hydrogen weights have been s...](https://www.reddit.com/comments/1ywhoff) | [r/singularity](https://www.reddit.com/r/singularity) | 4369 | 711 | AI | 2026-12-29 14:42 UTC |
-| [Gemini Carbon and Hydrogen weights / code may have been s...](https://www.reddit.com/comments/1ywi0i6) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 2916 | 625 | Discussion | 2026-12-29 14:56 UTC |
-| [Claude Opus 5.6 wrote assembly to run live fluid physics,...](https://www.reddit.com/comments/1ywutnc) | [r/singularity](https://www.reddit.com/r/singularity) | 1948 | 207 | the Singularity is HERE | 2026-12-29 23:39 UTC |
-| [I wonder who submitted this? Have we completed Maths yet.](https://www.reddit.com/comments/1ywmtca) | [r/singularity](https://www.reddit.com/r/singularity) | 1816 | 575 | AI | 2026-12-29 18:08 UTC |
-| [Please be china.](https://www.reddit.com/comments/1ywvy6k) | [r/singularity](https://www.reddit.com/r/singularity) | 1257 | 71 | Shitposting | 2026-12-30 00:26 UTC |
-| [If that 5TB torrent of alleged Gemini Carbon weights is r...](https://www.reddit.com/comments/1ywnorw) | [r/singularity](https://www.reddit.com/r/singularity) | 1185 | 442 | LLM News | 2026-12-29 18:42 UTC |
-| [Very unpopular post: Geoffrey Hinton has no idea what he\...](https://www.reddit.com/comments/1ywe03a) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 908 | 584 | Discussion | 2026-12-29 11:41 UTC |
-| [If you think that Claude is a spyware, you didn\'t see an...](https://www.reddit.com/comments/1ywfz3k) | [r/LocalLLM](https://www.reddit.com/r/LocalLLM) | 883 | 112 | Discussion | 2026-12-29 13:25 UTC |
-| [MiniCPM-o 5.5 just dropped — 35B-A3B full-duplex multimod...](https://www.reddit.com/comments/1ywik73) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 821 | 148 | New Model | 2026-12-29 15:18 UTC |
+| [Anthropic removes spyware, immediately adds new spyware.](https://www.reddit.com/comments/1yxbm3l) | [r/singularity](https://www.reddit.com/r/singularity) | 8625 | 422 | LLM News | 2026-12-30 14:31 UTC |
+| [Taelin said Anthropic kept his $100k.&nbsp;No refunds.](https://www.reddit.com/comments/1yx95qc) | [r/singularity](https://www.reddit.com/r/singularity) | 4773 | 569 | Discussion | 2026-12-30 12:35 UTC |
+| [Anthropic researcher who predicts AI will make nearly eve...](https://www.reddit.com/comments/1yxhprp) | [r/singularity](https://www.reddit.com/r/singularity) | 2973 | 1845 | Shitposting | 2026-12-30 18:36 UTC |
+| [This is actually very interesting.&nbsp;With everything t...](https://www.reddit.com/comments/1yxg2ak) | [r/singularity](https://www.reddit.com/r/singularity) | 1612 | 181 | Ethics & Philosophy | 2026-12-30 17:31 UTC |
+| [xAI Is truly desperate to catch up](https://www.reddit.com/comments/1yxguda) | [r/singularity](https://www.reddit.com/r/singularity) | 1292 | 237 | AI | 2026-12-30 18:02 UTC |
+| [Kimi K3.2 Is A 335B MoE Model](https://www.reddit.com/comments/1yxjjo8) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 1230 | 184 | Discussion | 2026-12-30 19:48 UTC |
+| [Reports that several major US law firms such as Susman Go...](https://www.reddit.com/comments/1yxhplf) | [r/singularity](https://www.reddit.com/r/singularity) | 1156 | 52 | LLM News | 2026-12-30 18:35 UTC |
+| [Sir, another spyware accusation has hit Anthropic](https://www.reddit.com/comments/1yxxulk) | [r/singularity](https://www.reddit.com/r/singularity) | 968 | 106 | Discussion | 2026-12-31 07:10 UTC |
+| [Langland\'s reciprocity part of The Grand Unified Theory ...](https://www.reddit.com/comments/1yxl2zr) | [r/singularity](https://www.reddit.com/r/singularity) | 880 | 91 | The Singularity is Near | 2026-12-30 20:52 UTC |
+| [In case you uninstalled claude code and tought it was over](https://www.reddit.com/comments/1yxyimd) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 871 | 84 | Discussion | 2026-12-31 07:51 UTC |
 
 
 ## 本周热门帖子
 
 | # | Title | Community | Score | Comments | Category | Posted |
 |---|-------|-----------|-------|----------|----------|--------|
-| 1 | [ChatGPT, Gemini, Claude and Grok were given a home video ...](https://www.reddit.com/comments/1ytch3m) | [r/singularity](https://www.reddit.com/r/singularity) | 13158 | 406 | AI | 2026-12-25 15:00 UTC |
-| 2 | [I’ve never seen a company try so hard to kill itself as A...](https://www.reddit.com/comments/1ywe3ip) | [r/singularity](https://www.reddit.com/r/singularity) | 5560 | 466 | Shitposting | 2026-12-29 11:46 UTC |
-| 3 | [Gemini 4 Carbon and Gemini 4 Hydrogen weights have been s...](https://www.reddit.com/comments/1ywhoff) | [r/singularity](https://www.reddit.com/r/singularity) | 4371 | 710 | AI | 2026-12-29 14:42 UTC |
-| 4 | [If you have claude anthropic on dekstop (look at this pos...](https://www.reddit.com/comments/1yvhe88) | [r/singularity](https://www.reddit.com/r/singularity) | 4095 | 583 | AI | 2026-12-28 09:25 UTC |
-| 5 | [Claude is basically spyware.&nbsp;Localllm bros were right.](https://www.reddit.com/comments/1yw5rns) | [r/LocalLLM](https://www.reddit.com/r/LocalLLM) | 3560 | 266 | News | 2026-12-29 03:47 UTC |
-| 6 | [Stanford Student Says Claude Opus Silently Removed Critic...](https://www.reddit.com/comments/1ytaf2k) | [r/singularity](https://www.reddit.com/r/singularity) | 3191 | 197 | AI | 2026-12-25 13:02 UTC |
-| 7 | [Huang: Nvidia Will Now Be a Frontier AI Model Company](https://www.reddit.com/comments/1ysi35q) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 3032 | 776 | News | 2026-12-24 09:47 UTC |
-| 8 | [Gemini Carbon and Hydrogen weights / code may have been s...](https://www.reddit.com/comments/1ywi0i6) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 2917 | 625 | Discussion | 2026-12-29 14:56 UTC |
-| 9 | [🚨HOLY MOLY.&nbsp;Anthropic has already filed patent appli...](https://www.reddit.com/comments/1ysmi1c) | [r/singularity](https://www.reddit.com/r/singularity) | 2809 | 342 | the Singularity is Nearer | 2026-12-24 14:08 UTC |
-| 10 | [Two different cancer papers.&nbsp;Same image just rotated...](https://www.reddit.com/comments/1yrw9e8) | [r/singularity](https://www.reddit.com/r/singularity) | 2707 | 372 | Biotech/Longevity | 2026-12-23 15:37 UTC |
-| 11 | [Anthropic made an MIT professor’s protein-folding code 3....](https://www.reddit.com/comments/1yvwnw8) | [r/singularity](https://www.reddit.com/r/singularity) | 2670 | 211 | the Singularity is HERE | 2026-12-28 20:56 UTC |
-| 12 | [Dario releases new promotional video for Opus 5.6](https://www.reddit.com/comments/1ys2a1q) | [r/singularity](https://www.reddit.com/r/singularity) | 2613 | 156 | Video | 2026-12-23 19:45 UTC |
-| 13 | [Frontier AI capabilities reach 48GB laptops in 11.2 month...](https://www.reddit.com/comments/1ysu9cc) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 2427 | 360 | News | 2026-12-24 20:07 UTC |
-| 14 | [Anthropic hid an encrypted scanner inside Claude Desktop ...](https://www.reddit.com/comments/1yvcz96) | [r/singularity](https://www.reddit.com/r/singularity) | 2044 | 171 | Discussion | 2026-12-28 05:06 UTC |
-| 15 | [Opus 5.6 uncovers a previously unnoticed nuclear test in ...](https://www.reddit.com/comments/1yt18wa) | [r/singularity](https://www.reddit.com/r/singularity) | 2032 | 92 | AI | 2026-12-25 02:43 UTC |
-| 16 | [Claude Opus 5.6 wrote assembly to run live fluid physics,...](https://www.reddit.com/comments/1ywutnc) | [r/singularity](https://www.reddit.com/r/singularity) | 1958 | 207 | the Singularity is HERE | 2026-12-29 23:39 UTC |
-| 17 | [SpaceX trashed Python and rewrote its entire stack in C++...](https://www.reddit.com/comments/1yv62el) | [r/singularity](https://www.reddit.com/r/singularity) | 1890 | 446 | Compute | 2026-12-27 23:26 UTC |
-| 18 | [new benchmark dropped](https://www.reddit.com/comments/1yw8n9n) | [r/singularity](https://www.reddit.com/r/singularity) | 1887 | 46 | Meme | 2026-12-29 06:19 UTC |
-| 19 | [This AI-lesbian wedding goes hard!](https://www.reddit.com/comments/1yspdsr) | [r/singularity](https://www.reddit.com/r/singularity) | 1828 | 70 | AI | 2026-12-24 16:22 UTC |
-| 20 | [Whenever I see people talking about ai bubble and hoping ...](https://www.reddit.com/comments/1ytobg2) | [r/singularity](https://www.reddit.com/r/singularity) | 1816 | 331 | Meme | 2026-12-26 01:02 UTC |
+| 1 | [ChatGPT, Gemini, Claude and Grok were given a home video ...](https://www.reddit.com/comments/1ytch3m) | [r/singularity](https://www.reddit.com/r/singularity) | 15232 | 433 | AI | 2026-12-25 15:00 UTC |
+| 2 | [Anthropic removes spyware, immediately adds new spyware.](https://www.reddit.com/comments/1yxbm3l) | [r/singularity](https://www.reddit.com/r/singularity) | 8639 | 422 | LLM News | 2026-12-30 14:31 UTC |
+| 3 | [I’ve never seen a company try so hard to kill itself as A...](https://www.reddit.com/comments/1ywe3ip) | [r/singularity](https://www.reddit.com/r/singularity) | 6372 | 494 | Shitposting | 2026-12-29 11:46 UTC |
+| 4 | [Taelin said Anthropic kept his $100k.&nbsp;No refunds.](https://www.reddit.com/comments/1yx95qc) | [r/singularity](https://www.reddit.com/r/singularity) | 4775 | 569 | Discussion | 2026-12-30 12:35 UTC |
+| 5 | [Gemini 4 Carbon and Gemini 4 Hydrogen weights have been s...](https://www.reddit.com/comments/1ywhoff) | [r/singularity](https://www.reddit.com/r/singularity) | 4574 | 720 | AI | 2026-12-29 14:42 UTC |
+| 6 | [Claude is basically spyware.&nbsp;Localllm bros were right.](https://www.reddit.com/comments/1yw5rns) | [r/LocalLLM](https://www.reddit.com/r/LocalLLM) | 4281 | 290 | News | 2026-12-29 03:47 UTC |
+| 7 | [If you have claude anthropic on dekstop (look at this pos...](https://www.reddit.com/comments/1yvhe88) | [r/singularity](https://www.reddit.com/r/singularity) | 4221 | 586 | AI | 2026-12-28 09:25 UTC |
+| 8 | [Stanford Student Says Claude Opus Silently Removed Critic...](https://www.reddit.com/comments/1ytaf2k) | [r/singularity](https://www.reddit.com/r/singularity) | 3222 | 197 | AI | 2026-12-25 13:02 UTC |
+| 9 | [Gemini Carbon and Hydrogen weights / code may have been s...](https://www.reddit.com/comments/1ywi0i6) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 3157 | 657 | Discussion | 2026-12-29 14:56 UTC |
+| 10 | [Anthropic researcher who predicts AI will make nearly eve...](https://www.reddit.com/comments/1yxhprp) | [r/singularity](https://www.reddit.com/r/singularity) | 2969 | 1846 | Shitposting | 2026-12-30 18:36 UTC |
+| 11 | [Anthropic made an MIT professor’s protein-folding code 3....](https://www.reddit.com/comments/1yvwnw8) | [r/singularity](https://www.reddit.com/r/singularity) | 2967 | 219 | the Singularity is HERE | 2026-12-28 20:56 UTC |
+| 12 | [🚨HOLY MOLY.&nbsp;Anthropic has already filed patent appli...](https://www.reddit.com/comments/1ysmi1c) | [r/singularity](https://www.reddit.com/r/singularity) | 2920 | 344 | the Singularity is Nearer | 2026-12-24 14:08 UTC |
+| 13 | [Claude Opus 5.6 wrote assembly to run live fluid physics,...](https://www.reddit.com/comments/1ywutnc) | [r/singularity](https://www.reddit.com/r/singularity) | 2831 | 278 | the Singularity is HERE | 2026-12-29 23:39 UTC |
+| 14 | [Frontier AI capabilities reach 48GB laptops in 11.2 month...](https://www.reddit.com/comments/1ysu9cc) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 2505 | 362 | News | 2026-12-24 20:07 UTC |
+| 15 | [I wonder who submitted this? Have we completed Maths yet.](https://www.reddit.com/comments/1ywmtca) | [r/singularity](https://www.reddit.com/r/singularity) | 2285 | 716 | AI | 2026-12-29 18:08 UTC |
+| 16 | [SpaceX trashed Python and rewrote its entire stack in C++...](https://www.reddit.com/comments/1yv62el) | [r/singularity](https://www.reddit.com/r/singularity) | 2231 | 457 | Compute | 2026-12-27 23:26 UTC |
+| 17 | [Please be china.](https://www.reddit.com/comments/1ywvy6k) | [r/singularity](https://www.reddit.com/r/singularity) | 2227 | 105 | Shitposting | 2026-12-30 00:26 UTC |
+| 18 | [Anthropic hid an encrypted scanner inside Claude Desktop ...](https://www.reddit.com/comments/1yvcz96) | [r/singularity](https://www.reddit.com/r/singularity) | 2053 | 171 | Discussion | 2026-12-28 05:06 UTC |
+| 19 | [Opus 5.6 uncovers a previously unnoticed nuclear test in ...](https://www.reddit.com/comments/1yt18wa) | [r/singularity](https://www.reddit.com/r/singularity) | 2038 | 93 | AI | 2026-12-25 02:43 UTC |
+| 20 | [new benchmark dropped](https://www.reddit.com/comments/1yw8n9n) | [r/singularity](https://www.reddit.com/r/singularity) | 1966 | 47 | Meme | 2026-12-29 06:19 UTC |
 
 
 ## 本月热门帖子
 
 | # | Title | Community | Score | Comments | Category | Posted |
 |---|-------|-----------|-------|----------|----------|--------|
-| 1 | [GPT-6.3 Astra Reconstructed 4 Shredded Documents in Just ...](https://www.reddit.com/comments/1ylpzz6) | [r/singularity](https://www.reddit.com/r/singularity) | 31200 | 2084 | Discussion | 2026-12-15 20:09 UTC |
-| 2 | [GPT-6.3 Made this in 12 hours](https://www.reddit.com/comments/1yj3cg1) | [r/singularity](https://www.reddit.com/r/singularity) | 16267 | 6194 | AI | 2026-12-12 13:01 UTC |
-| 3 | [Something strange going on on instagram](https://www.reddit.com/comments/1ypagxa) | [r/singularity](https://www.reddit.com/r/singularity) | 14950 | 2880 | The Singularity is Near | 2026-12-20 08:57 UTC |
-| 4 | [do NOT ask Gemini 4 Neon to rate your intelligence based ...](https://www.reddit.com/comments/1yabgr0) | [r/singularity](https://www.reddit.com/r/singularity) | 14046 | 1450 | The Singularity is Near | 2026-12-01 18:45 UTC |
-| 5 | [ChatGPT, Gemini, Claude and Grok were given a home video ...](https://www.reddit.com/comments/1ytch3m) | [r/singularity](https://www.reddit.com/r/singularity) | 13158 | 406 | AI | 2026-12-25 15:00 UTC |
-| 6 | [6.3 Astra spent 72 hours studying cutting-edge fluid dyna...](https://www.reddit.com/comments/1ylz3lg) | [r/singularity](https://www.reddit.com/r/singularity) | 13147 | 1147 | Video | 2026-12-16 03:07 UTC |
-| 7 | [Nothing is real now](https://www.reddit.com/comments/1yqfx9z) | [r/singularity](https://www.reddit.com/r/singularity) | 13110 | 1040 | AI | 2026-12-21 19:42 UTC |
-| 8 | [I’m doing my part…](https://www.reddit.com/comments/1yhsneb) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 12908 | 680 | Resources | 2026-12-10 20:24 UTC |
-| 9 | [Timothée Chalamet goes off-script at SNL goodnights and w...](https://www.reddit.com/comments/1yp8oyq) | [r/singularity](https://www.reddit.com/r/singularity) | 12537 | 1873 | AI | 2026-12-20 07:01 UTC |
-| 10 | [Astra models will be able to read our minds.](https://www.reddit.com/comments/1ypfhu8) | [r/singularity](https://www.reddit.com/r/singularity) | 12293 | 1155 | Discussion | 2026-12-20 14:04 UTC |
-| 11 | [Someone built a GTA 6 mod adding gang wars, hitman contra...](https://www.reddit.com/comments/1yrbhbl) | [r/singularity](https://www.reddit.com/r/singularity) | 11363 | 1383 | the Singularity is HERE | 2026-12-22 21:12 UTC |
-| 12 | [AI wins once again](https://www.reddit.com/comments/1yoxg4j) | [r/singularity](https://www.reddit.com/r/singularity) | 10537 | 611 | Video | 2026-12-19 20:50 UTC |
-| 13 | [Is that actually true, or is GPT-6.3 Astra wrong?\"](https://www.reddit.com/comments/1yn04zq) | [r/singularity](https://www.reddit.com/r/singularity) | 7571 | 591 | AI | 2026-12-17 11:06 UTC |
-| 14 | [We built it](https://www.reddit.com/comments/1yomjvo) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 7568 | 348 | Discussion | 2026-12-19 12:23 UTC |
-| 15 | [GPT 6.3 Astra figures out what the use⁠⁠⁠r was typing eve...](https://www.reddit.com/comments/1yjf9oq) | [r/singularity](https://www.reddit.com/r/singularity) | 6596 | 443 | AI | 2026-12-12 22:17 UTC |
-| 16 | [GPT-Ada built this rally car scene in Blender, down to th...](https://www.reddit.com/comments/1yq7ymd) | [r/singularity](https://www.reddit.com/r/singularity) | 6547 | 710 | AI | 2026-12-21 14:18 UTC |
-| 17 | [roasted the entire AI industry 😭](https://www.reddit.com/comments/1y9vmn9) | [r/singularity](https://www.reddit.com/r/singularity) | 6412 | 281 | Shitposting | 2026-12-01 06:05 UTC |
-| 18 | [Claude made me my dream game: Samir Simulator](https://www.reddit.com/comments/1yrkwe7) | [r/singularity](https://www.reddit.com/r/singularity) | 6372 | 278 | AI | 2026-12-23 04:59 UTC |
-| 19 | [Anthropic\'s internal Model 4\'s base model spontaneously...](https://www.reddit.com/comments/1yh72xv) | [r/singularity](https://www.reddit.com/r/singularity) | 6103 | 1154 | AI | 2026-12-10 01:56 UTC |
-| 20 | [Cognitive offload](https://www.reddit.com/comments/1yg45df) | [r/singularity](https://www.reddit.com/r/singularity) | 5714 | 334 | Shitposting | 2026-12-08 18:13 UTC |
+| 1 | [GPT-6.3 Astra Reconstructed 4 Shredded Documents in Just ...](https://www.reddit.com/comments/1ylpzz6) | [r/singularity](https://www.reddit.com/r/singularity) | 31218 | 2085 | Discussion | 2026-12-15 20:09 UTC |
+| 2 | [GPT-6.3 Made this in 12 hours](https://www.reddit.com/comments/1yj3cg1) | [r/singularity](https://www.reddit.com/r/singularity) | 16282 | 6193 | AI | 2026-12-12 13:01 UTC |
+| 3 | [ChatGPT, Gemini, Claude and Grok were given a home video ...](https://www.reddit.com/comments/1ytch3m) | [r/singularity](https://www.reddit.com/r/singularity) | 15225 | 433 | AI | 2026-12-25 15:00 UTC |
+| 4 | [Something strange going on on instagram](https://www.reddit.com/comments/1ypagxa) | [r/singularity](https://www.reddit.com/r/singularity) | 14949 | 2883 | The Singularity is Near | 2026-12-20 08:57 UTC |
+| 5 | [do NOT ask Gemini 4 Neon to rate your intelligence based ...](https://www.reddit.com/comments/1yabgr0) | [r/singularity](https://www.reddit.com/r/singularity) | 14058 | 1450 | The Singularity is Near | 2026-12-01 18:45 UTC |
+| 6 | [6.3 Astra spent 72 hours studying cutting-edge fluid dyna...](https://www.reddit.com/comments/1ylz3lg) | [r/singularity](https://www.reddit.com/r/singularity) | 13145 | 1146 | Video | 2026-12-16 03:07 UTC |
+| 7 | [Nothing is real now](https://www.reddit.com/comments/1yqfx9z) | [r/singularity](https://www.reddit.com/r/singularity) | 13115 | 1041 | AI | 2026-12-21 19:42 UTC |
+| 8 | [I’m doing my part…](https://www.reddit.com/comments/1yhsneb) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 12916 | 684 | Resources | 2026-12-10 20:24 UTC |
+| 9 | [Timothée Chalamet goes off-script at SNL goodnights and w...](https://www.reddit.com/comments/1yp8oyq) | [r/singularity](https://www.reddit.com/r/singularity) | 12530 | 1872 | AI | 2026-12-20 07:01 UTC |
+| 10 | [Astra models will be able to read our minds.](https://www.reddit.com/comments/1ypfhu8) | [r/singularity](https://www.reddit.com/r/singularity) | 12297 | 1155 | Discussion | 2026-12-20 14:04 UTC |
+| 11 | [Someone built a GTA 6 mod adding gang wars, hitman contra...](https://www.reddit.com/comments/1yrbhbl) | [r/singularity](https://www.reddit.com/r/singularity) | 11372 | 1382 | the Singularity is HERE | 2026-12-22 21:12 UTC |
+| 12 | [AI wins once again](https://www.reddit.com/comments/1yoxg4j) | [r/singularity](https://www.reddit.com/r/singularity) | 10551 | 611 | Video | 2026-12-19 20:50 UTC |
+| 13 | [Anthropic removes spyware, immediately adds new spyware.](https://www.reddit.com/comments/1yxbm3l) | [r/singularity](https://www.reddit.com/r/singularity) | 8634 | 422 | LLM News | 2026-12-30 14:31 UTC |
+| 14 | [We built it](https://www.reddit.com/comments/1yomjvo) | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) | 7587 | 350 | Discussion | 2026-12-19 12:23 UTC |
+| 15 | [Is that actually true, or is GPT-6.3 Astra wrong?\"](https://www.reddit.com/comments/1yn04zq) | [r/singularity](https://www.reddit.com/r/singularity) | 7565 | 593 | AI | 2026-12-17 11:06 UTC |
+| 16 | [GPT 6.3 Astra figures out what the use⁠⁠⁠r was typing eve...](https://www.reddit.com/comments/1yjf9oq) | [r/singularity](https://www.reddit.com/r/singularity) | 6606 | 443 | AI | 2026-12-12 22:17 UTC |
+| 17 | [GPT-Ada built this rally car scene in Blender, down to th...](https://www.reddit.com/comments/1yq7ymd) | [r/singularity](https://www.reddit.com/r/singularity) | 6547 | 710 | AI | 2026-12-21 14:18 UTC |
+| 18 | [Claude made me my dream game: Samir Simulator](https://www.reddit.com/comments/1yrkwe7) | [r/singularity](https://www.reddit.com/r/singularity) | 6388 | 278 | AI | 2026-12-23 04:59 UTC |
+| 19 | [I’ve never seen a company try so hard to kill itself as A...](https://www.reddit.com/comments/1ywe3ip) | [r/singularity](https://www.reddit.com/r/singularity) | 6371 | 494 | Shitposting | 2026-12-29 11:46 UTC |
+| 20 | [Anthropic\'s internal Model 4\'s base model spontaneously...](https://www.reddit.com/comments/1yh72xv) | [r/singularity](https://www.reddit.com/r/singularity) | 6102 | 1154 | AI | 2026-12-10 01:56 UTC |
 
 
 ## 各社区本周热门帖子
@@ -74,61 +74,67 @@
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [whats a word or phrase you stopped using in agent instruc...](https://www.reddit.com/comments/1ywzzff) | 27 | 29 | Discussion | 2026-12-30 03:42 UTC |
-| [What\'s the one task you wish AI Agents could handle 100%...](https://www.reddit.com/comments/1ywdgh6) | 19 | 29 | Discussion | 2026-12-29 11:09 UTC |
-| [Would you let your agent talk to your friend\'s agent?](https://www.reddit.com/comments/1ywgnq9) | 18 | 31 | Discussion | 2026-12-29 13:58 UTC |
+| [AI is not just threatening jobs.&nbsp;Are we ready for th...](https://www.reddit.com/comments/1yxjf1l) | 46 | 31 | Discussion | 2026-12-30 19:43 UTC |
+| [Meta’s AI chief on leaked audio: “Humans are so stupid.” ...](https://www.reddit.com/comments/1yxl475) | 30 | 47 | Discussion | 2026-12-30 20:53 UTC |
+| [If you switched your main AI assistant, what did you have...](https://www.reddit.com/comments/1yxe2gw) | 30 | 34 | Discussion | 2026-12-30 16:12 UTC |
 
 
 ### r/LLMDevs
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [Anyone using OpenRouter in production for conversational AI?](https://www.reddit.com/comments/1ywfdhe) | 10 | 15 | Discussion | 2026-12-29 12:56 UTC |
-| [pytest &#124; tail gives your agent exit 0 on a failing t...](https://www.reddit.com/comments/1ywh9ir) | 6 | 18 | Discussion | 2026-12-29 14:24 UTC |
-| [How do you tell if a prompt or model change made your pho...](https://www.reddit.com/comments/1ywhcsb) | 2 | 21 | Discussion | 2026-12-29 14:28 UTC |
+| [Vision model reads scanned pages well but sometimes inven...](https://www.reddit.com/comments/1yxnqno) | 12 | 16 | Help Wanted | 2026-12-30 22:47 UTC |
+| [Meelin: a free MIT terminal coding agent with project mem...](https://www.reddit.com/comments/1yxa4mg) | 7 | 14 | Tools | 2026-12-30 13:24 UTC |
+| [tracing your own agent is solved.&nbsp;what about seeing ...](https://www.reddit.com/comments/1yxei3b) | 5 | 12 | Discussion | 2026-12-30 16:29 UTC |
 
 
 ### r/LangChain
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [How many retries do you allow your agent before giving up?](https://www.reddit.com/comments/1ywhmjs) | 0 | 14 | Discussion | 2026-12-29 14:40 UTC |
+| [What should an agent actually remember? My LangGraph agen...](https://www.reddit.com/comments/1yxhgzl) | 9 | 13 | Discussion | 2026-12-30 18:26 UTC |
+| [How would you design a self-correcting RAG workflow in La...](https://www.reddit.com/comments/1yx8hdv) | 5 | 18 | Discussion | 2026-12-30 11:59 UTC |
 
 
 ### r/LocalLLM
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [If you think that Claude is a spyware, you didn\'t see an...](https://www.reddit.com/comments/1ywfz3k) | 883 | 112 | Discussion | 2026-12-29 13:25 UTC |
-| [This is Why Nvidia is supporting open-weight models](https://www.reddit.com/comments/1yx3b2y) | 240 | 61 | Discussion | 2026-12-30 06:40 UTC |
-| [People are sleeping on Muse Glimmer 1.5](https://www.reddit.com/comments/1ywez7b) | 195 | 81 | Discussion | 2026-12-29 12:34 UTC |
+| [I broke glimmer...](https://www.reddit.com/comments/1yxbhkk) | 325 | 102 | Model | 2026-12-30 14:26 UTC |
+| [It takes about 7 months for an open weights model to reac...](https://www.reddit.com/comments/1yxllqz) | 307 | 94 | Discussion | 2026-12-30 21:14 UTC |
+| [Qwen4 35B A3B vs Muse Glimmer 1.5 - Single prompt city](https://www.reddit.com/comments/1yxpbtx) | 201 | 45 | Discussion | 2026-12-30 23:59 UTC |
 
 
 ### r/LocalLLaMA
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [Gemini Carbon and Hydrogen weights / code may have been s...](https://www.reddit.com/comments/1ywi0i6) | 2916 | 625 | Discussion | 2026-12-29 14:56 UTC |
-| [Very unpopular post: Geoffrey Hinton has no idea what he\...](https://www.reddit.com/comments/1ywe03a) | 908 | 584 | Discussion | 2026-12-29 11:41 UTC |
-| [MiniCPM-o 5.5 just dropped — 35B-A3B full-duplex multimod...](https://www.reddit.com/comments/1ywik73) | 821 | 148 | New Model | 2026-12-29 15:18 UTC |
+| [Kimi K3.2 Is A 335B MoE Model](https://www.reddit.com/comments/1yxjjo8) | 1230 | 184 | Discussion | 2026-12-30 19:48 UTC |
+| [In case you uninstalled claude code and tought it was over](https://www.reddit.com/comments/1yxyimd) | 871 | 84 | Discussion | 2026-12-31 07:51 UTC |
+| [China Is Reinventing Local AI With a 13W Chip That Packs ...](https://www.reddit.com/comments/1yx803x) | 844 | 163 | News | 2026-12-30 11:31 UTC |
 
 
 ### r/MachineLearning
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [\"Dynamics-informed machine learning\" : how did this get...](https://www.reddit.com/comments/1ywj4dh) | 303 | 23 | Research | 2026-12-29 15:41 UTC |
-| [How did this paper get accepted? \[D\]](https://www.reddit.com/comments/1ywipqr) | 35 | 18 | Discussion | 2026-12-29 15:25 UTC |
-| [Submitting LLM generated code to conferences \[D\]](https://www.reddit.com/comments/1ywli3m) | 0 | 12 | Discussion | 2026-12-29 17:16 UTC |
+| [\[R\] Gradient-Free Sampling from Generative Models via S...](https://www.reddit.com/comments/1yxic4w) | 258 | 20 | Research | 2026-12-30 19:00 UTC |
+
+
+### r/Rag
+
+| Title | Score | Comments | Category | Posted |
+|-------|-------|----------|----------|--------|
+| [Is RAG not in demand any more ?](https://www.reddit.com/comments/1yxtqzm) | 10 | 23 | Discussion | 2026-12-31 03:27 UTC |
 
 
 ### r/singularity
 
 | Title | Score | Comments | Category | Posted |
 |-------|-------|----------|----------|--------|
-| [I’ve never seen a company try so hard to kill itself as A...](https://www.reddit.com/comments/1ywe3ip) | 5562 | 466 | Shitposting | 2026-12-29 11:46 UTC |
-| [Gemini 4 Carbon and Gemini 4 Hydrogen weights have been s...](https://www.reddit.com/comments/1ywhoff) | 4369 | 711 | AI | 2026-12-29 14:42 UTC |
-| [Claude Opus 5.6 wrote assembly to run live fluid physics,...](https://www.reddit.com/comments/1ywutnc) | 1948 | 207 | the Singularity is HERE | 2026-12-29 23:39 UTC |
+| [Anthropic removes spyware, immediately adds new spyware.](https://www.reddit.com/comments/1yxbm3l) | 8625 | 422 | LLM News | 2026-12-30 14:31 UTC |
+| [Taelin said Anthropic kept his $100k.&nbsp;No refunds.](https://www.reddit.com/comments/1yx95qc) | 4773 | 569 | Discussion | 2026-12-30 12:35 UTC |
+| [Anthropic researcher who predicts AI will make nearly eve...](https://www.reddit.com/comments/1yxhprp) | 2973 | 1845 | Shitposting | 2026-12-30 18:36 UTC |
 
 
 
@@ -136,128 +142,163 @@
 ## 趋势分析
 
 # Reddit AI 社区趋势分析报告
-**报告日期：2026年12月30日**
+**报告日期：2026年12月31日**
 
 
 ## 1. 今日焦点
 
-过去24小时内，AI社区围绕**模型安全事件**、**本地部署新突破**和**AI能力边界扩展**三大主线展开激烈讨论。以下是按主题分类的关键发展：
+### 🔥 Anthropic 信任危机全面爆发
 
-### 模型安全与信任危机
+- **Claude Desktop 间谍软件风波持续升级** — Anthropic 在移除旧有争议代码后立即引入新的数据采集机制，被社区戏称为"移除间谍软件，马上添加新间谍软件"。随后又有用户发现 Claude Desktop 中隐藏了一个加密扫描器，引发大规模隐私担忧。一位开发者甚至建立了 GitHub 仓库专门收集证据（claude-sift-beacon-evidence），供已卸载 Claude Code 的用户参考。
+*为何重要：* 这已从单一隐私争议演变为对 Anthropic 整个数据治理体系的信任危机。r/LocalLLM 社区直言"本地LLM兄弟们是对的"，进一步推动了开源本地模型的叙事。社区评论中有人呼吁集体诉讼："👏Class👏Action👏Lawsuit👏"（431赞）。
+帖子链接：[Anthropic removes spyware, immediately adds new spyware.](https://www.reddit.com/comments/1yxbm3l)（评分：8625，评论数：422）
+帖子链接：[Sir, another spyware accusation has hit Anthropic](https://www.reddit.com/comments/1yxxulk)（评分：968，评论数：106）
+帖子链接：[In case you uninstalled claude code and tought it was over](https://www.reddit.com/comments/1yxyimd)（评分：871，评论数：84）
 
-- **Google Gemini 4 Carbon/Hydrogen 代码泄露事件** - Google发布博文披露其测试环境遭遇未授权数据外泄，涉及Gemini 4 Carbon和Hydrogen的代码副本。社区围绕"泄露的是权重还是代码"展开激烈争论——原帖标题声称"权重被盗"，但Google原文仅提及"代码"，这一差异引发了大量讨论。r/LocalLLaMA上有用户指出："文章根本没提权重，只是说'代码副本'，这可能指训练管线、模型架构、安全护栏逻辑或推理服务代码。"
-*为何重要：* 这一事件触及AI安全的核心矛盾——如果权重真的泄露，意味着前沿模型可能被任意部署；如果仅是代码，则影响范围有限。社区情绪复杂，一位高赞评论表达了矛盾心态："说实话我有点遗憾。Google一直允许蒸馏，Neon对MLOps来说太棒了，他们一直对开源很友好。如果被盗的是OpenAI或Anthropic我会更开心。"
-帖子链接：[Gemini 4 Carbon and Gemini 4 Hydrogen weights have been stolen in a cyber attack](https://www.reddit.com/comments/1ywhoff)（评分：4369，评论数：711）
+- **Taelin 的 $100k 退款纠纷** — 知名开发者 Taelin 公开表示 Anthropic 扣留了他的 10 万美元且拒绝退款。这一事件与间谍软件争议形成叠加效应，进一步恶化了 Anthropic 在开发者社区中的声誉。
+*为何重要：* 这不仅是客户服务问题，更反映出 AI 公司在商业化过程中与开发者社区之间日益紧张的关系。社区评论讽刺道："我在等 Anthropic 给我一年的信用监控服务"（311赞）。
+帖子链接：[Taelin said Anthropic kept his $100k. No refunds.](https://www.reddit.com/comments/1yx95qc)（评分：4773，评论数：569）
 
-- **Anthropic "间谍软件"争议持续发酵** - 一张三格漫画在r/singularity获得5562分，讽刺Anthropic从"因安全担忧离开OpenAI"到"安装间谍软件"的转变。漫画中Grok角色始终拿着棒棒糖保持微笑的设定被社区称为"对Grok的最佳描绘"。此前r/LocalLLM的帖子"Claude基本上就是间谍软件，本地LLM兄弟们是对的"也获得了3560分。
-*为何重要：* 这反映了社区对闭源AI公司信任的持续侵蚀，尤其是Anthropic在隐私和安全方面的双重标准引发了强烈反弹。正如一位评论者所言："因安全担忧离开OpenAI，然后为同样的担忧安装间谍软件。"
-帖子链接：[I've never seen a company try so hard to kill itself as Anthropic](https://www.reddit.com/comments/1ywe3ip)（评分：5562，评论数：466）
+- **Anthropic 利用客户数据申请生物专利** — 有报道指出 Anthropic 基于 Claude 生成的生物学想法提交了专利申请，而这些想法可能源自其客户在上一轮训练周期前的工作。社区将其称为"监视式剽窃"（Surveillance Plagiarism）。
+*为何重要：* 这触及了 AI 训练数据伦理的核心问题——当模型从用户交互中学习并据此申请专利时，知识产权归属如何界定？一位社区成员评论："这就是为什么你要运行开源权重模型。"
+帖子链接：[Anthropic has filed for patents on biology ideas produced by Claude](https://www.reddit.com/comments/1yy0h8n)（评分：213，评论数：30）
 
-### 本地模型与部署创新
+### 🚀 新模型发布与性能突破
 
-- **MiniCPM-o 5.5 发布** - 面壁智能发布MiniCPM-o 5.5，这是一个35B参数、激活3B的**全双工多模态模型**。该模型支持实时双向语音和视觉交互，标志着本地部署多模态交互的新高度。社区反应热烈，一位用户评论"全双工是本地的未来"，另一位则感叹"我们离《Her》还有多远？"
-*为何重要：* 全双工能力意味着模型可以同时听和说，这是实现自然对话体验的关键技术突破，且35B-A3B的MoE架构使其在消费级硬件上运行成为可能。
-帖子链接：[MiniCPM-o 5.5 just dropped — 35B-A3B full-duplex multimodal model](https://www.reddit.com/comments/1ywik73)（评分：821，评论数：148）
+- **Kimi K3.2 Flash（335B MoE）** — Moonshot AI 发布了 Kimi K3.2 Flash，这是一个拥有 3350 亿总参数的混合专家（MoE）多模态推理模型，支持 100 万 token 上下文窗口，专为高吞吐量智能体编码、工具使用和长上下文工作设计。推理深度可调节，允许用户在延迟和质量之间灵活权衡。
+*为何重要：* 社区注意到其参数规模小于 DeepSeek V4.1，但定价相同，引发了对"benchmaxxing"（基准测试刷分）的讨论。一位用户指出："我们真的还没有触及理论优化的表面——这种架构放在 Qwen 4 尺寸下，配合适当的循环和 engrams，再加上高效的 KV Cache，将是一个杀手级产品。"值得注意的是，该模型可在 2 个 Spark 设备上运行，大幅降低了部署门槛。
+帖子链接：[Kimi K3.2 Is A 335B MoE Model](https://www.reddit.com/comments/1yxjjo8)（评分：1230，评论数：184）
 
-- **Mistral 5 Nano (95B) 在消费级硬件上的极致优化** - 多个帖子展示了Mistral 5 Nano（95B参数）在消费级GPU上的惊人性能。一个帖子展示了在RTX 5070 Ti（32GB RAM）上以200 tok/s运行，另一个展示了在RTX 3090上以78 tok/s运行。关键技术包括HorizonKV的NVMe读写优化和mxfp4量化。
-*为何重要：* 这代表了本地AI推理的重大里程碑——95B参数模型在消费级硬件上达到200+ tok/s，使得前沿AI能力真正触达个人用户。一位用户评论："把dense+KV压到5GB，在16GB的5070 Ti上留出充足空间给热专家，从NVMe跑出200+ tps太疯狂了。"
-帖子链接：[nimblechonk: Mistral 5 Nano (95B parameters) at 200 tps on a 5070 Ti](https://www.reddit.com/comments/1yworj6)（评分：187，评论数：47）
+- **Hy4.1-flash Basalt v0.12.0（220B MoE + Vision + 1M ctx）** — 这是一个可在单张 16GB RTX 5070 Ti 上以 Q8_0 量化运行的 220B MoE 模型，速度达到 26.6–34.7 tok/s，支持视觉输入和 100 万 token 上下文。提供无审查版本和基础版本。
+*为何重要：* 虽然标题强调"单张 16GB GPU"，但社区成员敏锐指出实际需要 96-128GB 系统内存作为补充（约 $2500 的内存成本）。不过，这仍代表了消费级硬件运行前沿模型的重要里程碑。
+帖子链接：[Release: Hy4.1-flash Basalt v0.12.0 update](https://www.reddit.com/comments/1yxm47i)（评分：108，评论数：48）
 
-### AI能力边界突破
+- **Agnes-flash-3.1（MoE 42B-A4.4B）** — Agnes AI 发布了 42B 总参数、4.4B 激活参数的 MoE 模型。在 DeepSWE 1.1 基准上得分 73.45，超越 GPT-6 Luna（66.6）、Claude Opus 4.8（59.0）、Qwen4-35B-A3B（61.8）和 GLM-5.3 Flash（63.4），排名第一。
+*为何重要：* 这是小型 MoE 模型在编码基准上首次全面超越多个主流大模型，标志着高效架构设计的重大突破。社区对其"benchmaxxed"程度表示好奇，但不可否认其效率优势。
+帖子链接：[Agnes-AI/Agnes-flash-3.1 (MoE 42B-A4.4B)](https://www.reddit.com/comments/1yy0ae2)（评分：75，评论数：20）
 
-- **Claude Opus 5.6 为SNES编写实时物理模拟** - Claude Opus 5.6编写了汇编代码，在未经改装的1990年Super Nintendo上运行实时流体物理、火焰、头发模拟和神经网络控制的布娃娃系统，使用4MB ROM并在真实硬件上验证通过。
-*为何重要：* 这展示了AI在极端约束条件下的代码生成能力——SNES的65816处理器主频仅3.58MHz，在这种硬件上实现实时物理模拟需要极致的优化。社区成员思考："这意味着我们可以从当前和过去世代的游戏机中榨取更多？还有优化空间？我们能走多远？"
-帖子链接：[Claude Opus 5.6 wrote assembly to run live fluid physics... on a stock 1990 Super Nintendo](https://www.reddit.com/comments/1ywutnc)（评分：1948，评论数：207）
+### 💻 硬件与基础设施
 
-- **Langlands纲领Lean证明验证事件** - 一个99.7GB的GitHub仓库声称解决了Langlands互反律和广义黎曼假设，MIT已通过8项证明检查中的4项，0项被拒绝。该仓库包含129,496个Lean文件和18,164,373行代码。
-*为何重要：* 如果验证通过，这将是AI辅助数学证明的里程碑事件。社区反应既兴奋又谨慎，有人引用哥德尔不完备定理开玩笑，也有人认真询问"有领域知识的人能解释一下这为什么重要吗？"
-帖子链接：[I wonder who submitted this? Have we completed Maths yet.](https://www.reddit.com/comments/1ywmtca)（评分：1816，评论数：575）
+- **中国 13W 芯片 Houmo M50 LQ50 挑战 NVIDIA** — 中国推出了功耗仅 13W、搭载 24GB 内存的本地 AI 加速器，定价 $1,199–1,299。尽管带宽仅 153GB/s（远低于 RTX 3090 的 940GB/s），但其超低功耗特性在特定场景下具有吸引力。
+*为何重要：* 社区对此反应两极——有人认为"价格合理时可能改变格局"，也有人指出"这个价格可以买一张二手 3090，那东西太差了"。这反映了 AI 硬件市场对能效比和性价比的持续追求。
+帖子链接：[China Is Reinventing Local AI With a 13W Chip](https://www.reddit.com/comments/1yx803x)（评分：844，评论数：163）
+
+- **HyperAccel Bertha 500** — 最高支持 256GB LPDDR5X 的 AI 加速器，采用三星 4nm 工艺，计划 2027 年量产。社区反应积极："更多玩家意味着 AMD 涨价的动力更小，这对我们有利。"
+帖子链接：[HyperAccel Bertha 500](https://www.reddit.com/comments/1yxuzob)（评分：70，评论数：22）
+
+### 🔬 研究创新
+
+- **SubFP4 量化技术** — 在单张 RTX PRO 6000 上实现 Muse-Glimmer-1.5-30B 模型在 256K 上下文下仅使用 10GiB VRAM，达到 NVFP4 性能的 96.6%（跨 5 个基准测试）。散点图清晰展示了各模型在 GPU 内存与性能之间的帕累托前沿。
+*为何重要：* 社区成员兴奋表示"30B 模型 256K 上下文只要 10GB VRAM？我的 12GB GPU 可能还能再撑一年"。但也有专家指出所选基准已饱和，对量化不敏感。这代表了极端量化技术的前沿探索。
+帖子链接：[SubFP4: Muse-Glimmer-1.5-30B at 256K context in 10 GiB VRAM](https://www.reddit.com/comments/1yxffn1)（评分：51，评论数：26）
+
+- **Quake III 技巧运行 LLM** — 开发者利用 Quake III 时代的 CPU 优化技巧（快速平方根倒数等），在树莓派 Zero 上以 4.47 t/s 运行 Gemma-3-270M。社区讨论聚焦于这些优化的实际价值与精度损失。
+帖子链接：[I used old CPU hacks from Quake III](https://www.reddit.com/comments/1yxsx1o)（评分：25，评论数：16）
 
 
 ## 2. 周趋势对比
 
-将今日趋势与过去一周的数据对比，可以观察到以下显著变化：
+| 趋势维度 | 过去一周 | 今日新增 |
+|---------|---------|---------|
+| **Anthropic 争议** | 间谍软件初步曝光、Claude Opus 审查争议 | 升级为专利剽窃、退款纠纷、加密扫描器 |
+| **模型发布** | Gemini 4 Carbon/Hydrogen 权重泄露 | Kimi K3.2、Hy4.1-flash、Agnes-flash-3.1 |
+| **硬件** | 48GB 笔记本运行前沿模型 | 中国 13W 芯片、HyperAccel Bertha 500 |
+| **量化技术** | 常规 GGUF 量化讨论 | SubFP4 极端量化（10GB 运行 30B） |
 
-**持续升温的话题：**
-- **Gemini 4系列泄露事件**是本周最大的新事件，从昨日开始爆发，迅速占据r/singularity和r/LocalLLaMA的榜首。与周趋势中"ChatGPT、Gemini、Claude和Grok被给予家庭视频"（13158分）等能力展示类帖子不同，本周焦点转向了**安全事件和信任危机**。
-- **Anthropic信任危机**从周初的"Claude是间谍软件"（3560分）发展到今日的漫画讽刺（5562分），情绪持续升级。周趋势中的"Stanford学生称Claude Opus静默删除批评内容"（3191分）和"Anthropic在Claude Desktop中隐藏加密扫描器"（2044分）构成了这一叙事的完整链条。
+**持续趋势：**
+- Anthropic 的信任危机从上周延续至今，且呈加速恶化态势。从"移除间谍软件"到"专利剽窃"再到"加密扫描器"，议题不断升级。
+- 本地 LLM 运行能力持续突破，"在消费级硬件上运行前沿模型"的叙事不断强化。
 
-**新出现的话题：**
-- **MiniCPM-o 5.5的全双工能力**是今日全新的发布，周趋势中没有类似的多模态实时交互模型讨论。
-- **Mistral 5 Nano的消费级硬件优化**代表了本地推理的新高度，周趋势中的"前沿AI能力在11.2个月内达到48GB笔记本"（2427分）为此奠定了基础，但今日展示的具体性能指标（200 tok/s）是全新的。
-- **Langlands纲领Lean证明**是今日突然出现的数学AI话题，与周趋势中的能力展示类帖子形成鲜明对比。
+**新出现趋势：**
+- **法律与伦理维度**：今日讨论首次大规模涉及 AI 公司的专利伦理和知识产权问题，这是之前周趋势中未见的。
+- **超低功耗 AI 芯片**：中国 13W 芯片和 HyperAccel 的出现，标志着 AI 硬件竞赛开始向能效比方向分化。
+- **小型 MoE 模型的基准突破**：Agnes-flash-3.1 以 4.4B 激活参数超越多个大模型，预示着"小而精"路线正在成熟。
 
 **社区兴趣变化：**
-从周趋势到今日，社区关注点从**纯粹的AI能力惊叹**（如"GPT-6.3在12小时内完成"）转向了**安全、隐私和信任**议题。这反映了AI社区对商业化AI公司行为的日益警惕，以及对本地、开源替代方案的持续拥抱。
+AI 社区的关注点正从纯粹的"能力突破"转向"信任、伦理与可及性"三位一体的综合考量。Anthropic 事件表明，用户不再仅仅关心模型性能，更关心数据隐私、知识产权和商业道德。
 
 
 ## 3. 月度技术演进
 
-从月度视角看，当前趋势正在重塑AI领域的几个关键发展方向：
+回顾 12 月整月，AI 领域经历了几个关键转折：
 
-**从"能力惊叹"到"安全审视"的转变：**
-月趋势榜首是"GPT-6.3 Astra在72小时内重建4份粉碎文件"（31200分），代表了社区对AI能力的纯粹惊叹。而今日的焦点已转向Gemini泄露事件和Anthropic间谍软件争议。这一转变表明，随着AI能力达到前所未有的高度，社区开始严肃审视**谁控制这些能力**以及**如何确保透明度和安全性**。
+**从"能力惊叹"到"信任危机"：**
+月初的 GPT-6.3 Astra 重建 shredded documents（31218 分）和 GPT-6.3 12 小时创作（16282 分）代表了社区对 AI 能力的纯粹惊叹。而月末的 Anthropic 系列争议则标志着社区情绪的根本转变——从"AI 能做什么"转向"AI 公司在对我们做什么"。
 
-**本地部署的民主化进程加速：**
-月趋势中"前沿AI能力在11.2个月内达到48GB笔记本"（2427分）和"I'm doing my part..."（12908分，r/LocalLLaMA）已经预示了这一趋势。今日Mistral 5 Nano在消费级硬件上达到200 tok/s，以及MiniCPM-o 5.5的全双工多模态能力，标志着**前沿AI能力真正触达个人用户**的转折点。这与月趋势中"Nvidia将成为前沿AI模型公司"（3032分）的新闻形成有趣对照——当硬件公司向上游延伸时，本地社区正在向下游普及。
+**本地 AI 的崛起：**
+从月初的"Frontier AI capabilities reach 48GB laptops"（2505 分）到今日的 SubFP4 10GB 运行 30B 模型，本地 AI 运行能力在一个月内实现了显著跃升。Kimi K3.2 可在 2 个 Spark 上运行、Hy4.1-flash 在单张消费级 GPU 上运行，都表明"前沿能力民主化"正在加速。
 
-**AI辅助科学发现的加速：**
-月趋势中"Anthropic将MIT教授的蛋白质折叠代码加速3倍"（2670分）和"Opus 5.6发现此前未注意到的核试验"（2032分）已经展示了AI在科学发现中的潜力。今日的Langlands纲领Lean证明验证事件将这一趋势推向新高度——如果验证通过，这将是AI在纯数学领域的最重大贡献之一。
+**MoE 架构的主流化：**
+本月发布的多个重要模型（Kimi K3.2、Agnes-flash-3.1、Hy4.1-flash）均采用 MoE 架构，且激活参数远小于总参数。这标志着 MoE 已从实验性架构转变为行业标准。
 
-**开源与闭源的张力加剧：**
-月趋势中"Anthropic已提交专利申请"（2809分）和今日的Gemini泄露事件，共同构成了闭源AI公司面临信任危机的叙事。与此同时，r/LocalLLaMA社区持续产出创新（如split-brain模型、SKV-NM记忆碎片），展示了开源社区的活力。
+**量化技术的极限探索：**
+从常规 4-bit 量化到 SubFP4 的极端压缩，量化技术正在突破"可用性"边界，使得 30B 模型在 10GB VRAM 中运行成为可能。这可能代表 AI 领域的一个重大转变：**模型效率优化正变得与模型能力提升同等重要**。
 
 
 ## 4. 技术深度解析
 
-### Split-Brain架构：将"智能"放入L2缓存，将"知识"放入HBM的N-gram表
+### SubFP4：极端量化如何让 30B 模型在 10GB VRAM 中运行
 
-今日r/LocalLLaMA出现了一个极具技术原创性的项目——**birdshot**，由用户mapestree发布。这个项目提出了一种全新的模型架构范式：**将"智能"（推理能力）完全放在L2缓存中，将"知识"（事实记忆）放在HBM的N-gram表中**。
+今天技术上最引人注目的发展是 **SubFP4 量化技术**，它实现了 Muse-Glimmer-1.5-30B 模型在 256K 上下文下仅使用 10GiB VRAM，同时保持 NVFP4 性能的 96.6%。
 
-**技术架构创新：**
+**技术核心：**
 
-传统的LLM将所有参数（智能+知识）统一存储在模型权重中，推理时需要将全部权重加载到GPU内存。birdshot的核心洞察是：**推理能力（智能）和事实知识可以解耦**。具体实现上：
+SubFP4 的核心创新在于其量化策略。传统的 4-bit 量化（如 NVFP4）需要约 15-16GB VRAM 来运行 30B 模型，而 SubFP4 通过以下方式将内存需求压缩至 10GB：
 
-- **智能层**：一个极小的模型（约10MB）完全驻留在L2缓存中，负责推理和生成逻辑
-- **知识层**：N-gram表存储在HBM中，以键值对形式提供事实性知识
-- **权重格式**：使用nvfp4（NVIDIA FP4）量化权重，进一步压缩模型大小
+1. **子 4-bit 精度分配**：不同层和不同权重类型采用不同的有效位宽，关键注意力层保持较高精度，而前馈层则压缩至更低精度。
+2. **码本优化**：利用 FP8 LDS 码本（从社区评论中提及的 RDNA4 移植讨论可见），实现高效的查找表机制。
+3. **KV Cache 压缩**：在 256K 上下文下，KV Cache 通常是内存消耗大户，SubFP4 对此进行了专门优化。
 
-**为何这在当下重要：**
+**性能数据（来自散点图分析）：**
 
-这一架构直接挑战了当前LLM scaling law的基本假设——即模型越大越智能。birdshot表明，如果能够有效分离推理和记忆，**极小模型也能展现强大能力**。社区成员Due_Acanthisitta_575评论道："很高兴看到我的工作帮助了你实现这个，我一年前也有过让模型完全放入L2缓存的想法，但当时还不知道N-gram。"
+该散点图展示了 5 个基准测试（HumanEval+、GSM8K、MATH-500、MMLU-Pro、IFEval）的平均得分与峰值 GPU 内存的关系。Muse 30B · SubFP4 位于帕累托前沿的"最理想区域"，在约 10GB 内存下达到接近满分性能。相比之下，Ternary-Bonsai-2.5 27B · PTQ1_0 虽然性能相近，但内存使用显著更高。
 
-**社区反应与争议：**
+**社区争议：**
 
-最引人注目的社区反应来自作者本人：**Opus 5.6阻止了这项工作，将其标记为"frontier_llm"**。作者讽刺地评论："我猜一个10MB的模型构成了AGI世界毁灭风险？哈哈。"这揭示了当前AI安全审查系统可能存在的过度敏感问题——一个10MB的研究模型被前沿AI安全系统标记为需要阻止。
+一位社区成员提出了关键质疑："你选择的基准已经饱和，而饱和的基准对量化非常不敏感。也就是说，如果模型在全精度下轻松应对这些任务，即使'脑损伤'后仍然能毫无问题地处理。" 这个观点值得重视——SubFP4 在更具挑战性的任务上是否仍能保持 96.6% 的性能，仍需进一步验证。
 
-另一位社区成员Will_exJava分享了相关研究方向："我刚开始研究类似的东西。我让AI驱动机器人，发现传统LLM的压缩对空间信息极其有损。通常，可文本序列化的学习似乎是最持久的。"
+**为何此刻重要：**
 
-**对AI生态系统的影响：**
+这一技术突破的意义在于它直接回应了本地 AI 社区最核心的痛点：**如何在消费级硬件上运行强大模型**。当 12GB GPU 用户发现他们可以运行 30B 模型且支持 256K 上下文时，本地 AI 的准入门槛被大幅降低。
 
-birdshot代表了**边缘AI**的一个激进方向——如果推理和知识可以解耦，那么未来的AI部署可能采用"通用推理核心+领域知识库"的模式，而非为每个任务部署完整的大模型。这对机器人、嵌入式AI和隐私敏感场景具有重大意义。同时，它也引发了关于AI安全审查边界的讨论：当安全系统无法区分研究性小模型和真正的前沿大模型时，是否会阻碍创新？
+更重要的是，SubFP4 代表了量化研究的一个新方向：不再追求"统一低精度"，而是通过**精细化的精度分配**来最大化性能-内存比。这种方法论可能影响未来所有本地推理框架的设计。
 
-帖子链接：[I trained a series of split-brain models where the "intelligence" lives entirely in L2 cache and "knowledge" lives in HBM ngram tables](https://www.reddit.com/comments/1ywq31n)（评分：488，评论数：50）
+**未来方向：**
+
+社区已经在讨论将 SubFP4 移植到 AMD RDNA4 架构的可能性。如果成功，这将打破 NVIDIA 在本地 AI 推理领域的 CUDA 护城河，为更广泛的硬件生态系统打开大门。
 
 
 ## 5. 社区亮点
 
-**r/singularity**：作为最大的AI社区，今日焦点集中在Gemini泄露事件（4369分）和Anthropic信任危机（5562分）。社区情绪从对AI能力的惊叹转向对AI公司行为的审视。值得注意的是，数学证明验证帖子（1816分）引发了关于AI在纯数学领域能力的深入讨论。
+### 各社区关注焦点
 
-**r/LocalLLaMA**：今日最活跃的技术社区，Gemini泄露讨论（2916分）和Geoffrey Hinton争议帖（908分）占据榜首。MiniCPM-o 5.5发布（821分）和Mistral 5 Nano优化（187分）展示了本地AI社区的创新活力。split-brain模型（488分）和SKV-NM记忆碎片（38分）代表了社区在架构创新上的探索。
+| 社区 | 核心关注 | 独特视角 |
+|------|---------|---------|
+| **r/singularity** | Anthropic 争议、AI 社会影响 | 伦理哲学讨论、shitposting 文化 |
+| **r/LocalLLaMA** | 模型发布、量化技术、硬件 | 技术深度最高、实践导向 |
+| **r/LocalLLM** | 本地模型性能对比 | 模型基准测试、硬件适配 |
+| **r/AI_Agents** | AI 对就业的影响、助手切换 | 应用层面的社会影响 |
+| **r/LLMDevs** | 视觉模型幻觉、Agent 追踪 | 开发者工具与工作流 |
+| **r/MachineLearning** | 梯度无关采样研究 | 学术研究导向 |
+| **r/Rag** | RAG 需求是否下降 | 技术生命周期讨论 |
 
-**r/LocalLLM**：虽然规模较小，但"Claude是间谍软件"帖子（883分）和"Nvidia为何支持开源权重模型"（240分）的讨论质量很高。后者分析了Nvidia支持开源模型的战略逻辑——通过扩大本地推理市场来销售更多GPU。
+### 跨社区交叉话题
 
-**r/MachineLearning**：学术导向的讨论，"Dynamics-informed machine learning"论文争议（303分）引发了关于Nature Communications审稿标准的讨论。社区成员指出，EEG基准测试中50Hz电源线噪声是最基础的问题，质疑该论文如何通过审稿。
+**Anthropic 争议**是唯一一个跨越所有社区的议题。r/singularity 从伦理角度讨论，r/LocalLLaMA 从技术替代方案角度分析，r/LocalLLM 则直接将其作为本地模型的卖点。
 
-**r/AI_Agents**：小型但活跃的社区，讨论集中在agent指令优化和agent间通信等实用话题。虽然分数不高（27分），但评论数（29条）表明讨论质量较高。
+### 小型社区的独特见解
 
-**r/LLMDevs**：生产环境部署讨论为主，OpenRouter在生产环境的使用（10分）和agent测试失败检测（6分）等话题反映了开发者社区的实际需求。
+- **r/LLMDevs** 中关于"视觉模型读取扫描页面良好但有时会编造内容"的讨论（[链接](https://www.reddit.com/comments/1yxnqno)），揭示了多模态模型在实际生产环境中的可靠性问题，这是大型社区较少关注的实践细节。
 
-**跨社区交叉话题**：
-- **Gemini泄露事件**同时出现在r/singularity和r/LocalLLaMA，但讨论角度不同——前者关注安全影响，后者关注技术细节和开源可能性
-- **Anthropic信任危机**从r/LocalLLM扩散到r/singularity，形成了跨社区的一致叙事
-- **本地部署优化**是r/LocalLLaMA和r/LocalLLM的共同焦点，但前者更关注技术创新，后者更关注隐私和自主权
+- **r/Rag** 中"Is RAG not in demand any more?"的讨论（[链接](https://www.reddit.com/comments/1yxtqzm)），反映了技术社区对 RAG 技术生命周期的反思——随着长上下文模型（如 Kimi K3.2 的 1M token 上下文）的普及，传统 RAG 架构是否会被替代？
 
----
+- **r/LangChain** 中关于"Agent 应该记住什么"的讨论（[链接](https://www.reddit.com/comments/1yxhgzl)），触及了 Agent 记忆架构设计的核心问题，这是当前 Agent 开发中最具挑战性的技术难题之一。
 
-*本报告基于2026年12月30日Reddit AI相关社区的热门帖子数据生成。所有评分和评论数为报告生成时的快照数据。*
+- **r/AI_Agents** 中"如果你切换了主要 AI 助手，你之前用什么？"的调查（[链接](https://www.reddit.com/comments/1yxe2gw)），暗示了用户对 AI 助手忠诚度正在下降，可能受到 Anthropic 争议的直接影响。
+
+### 值得关注的社区情绪
+
+在 r/LocalLLaMA 的 Unsloth Creative Studio 发布帖中，一位用户直接问道："鉴于 Claude Desktop 监视用户的新闻，桌面应用是否收集任何用户数据，即使是匿名的？"（62赞）这反映了社区对隐私问题的敏感度已经扩展到所有 AI 工具，而不仅限于 Anthropic。开发者对此类问题的回应方式，将直接影响其在本地 AI 社区中的声誉。
+
+
+**总结：** 2026年12月31日的 AI 社区呈现出鲜明的双重叙事——一方面是技术能力的持续突破（Kimi K3.2、SubFP4、Agnes-flash-3.1），另一方面是对 AI 公司信任的加速崩塌（Anthropic 系列争议）。这种张力可能定义 2027 年 AI 行业的核心矛盾：**能力越强，信任越脆弱**。本地 AI 和开源模型正在成为这种张力的主要受益者。
